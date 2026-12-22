@@ -1828,5 +1828,725 @@
         ]
       }
     ]
+  }, {
+    "id": "PAE-009",
+    "titulo": "PAE en adulto postoperado de apendicectomía por apendicitis aguda",
+    "patologia": "Apendicitis aguda (postoperatorio inmediato en URPA)",
+    "area": "Cirugía / URPA",
+    "perfilPaciente": "Adulto masculino de 28 años postoperado de apendicectomía de emergencia en URPA (caso anonimizado)",
+    "signosVitales": "T° 36.5 °C · FR 20 rpm · FC 76 lpm · PA 100/60 mmHg · SpO₂ 97 % (FiO₂ 21 %)",
+    "resumen": "Paciente postoperado de emergencia por apendicitis aguda con riesgo de peritonitis. En recuperación con dolor abdominal en zona quirúrgica, herida reciente y limitación de la movilidad física.",
+    "diagnosticosMedicos": [
+      "Apendicitis aguda",
+      "Postoperatorio inmediato de apendicectomía de emergencia",
+      "Riesgo inminente de peritonitis (resuelto quirúrgicamente)"
+    ],
+    "palabrasClave": [
+      "apendicitis",
+      "apendicectomia",
+      "cirugia",
+      "URPA",
+      "postoperatorio",
+      "dolor agudo",
+      "herida quirurgica",
+      "integridad cutanea",
+      "movilidad fisica",
+      "metamizol",
+      "ceftriaxona",
+      "peritonitis"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Agentes lesivos físicos (cirugía)",
+        "evidenciadoPor": "Abdomen doloroso a la palpación",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Dolor referido"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Fomento de la comodidad física",
+            "actividades": [
+              "Evaluar exhaustivamente el dolor del paciente, incluyendo localización, características, inicio, duración, frecuencia, calidad, intensidad o severidad, factores desencadenantes y factores que alivian o agravan el dolor.",
+              "Observar y registrar las manifestaciones no verbales de dolor, como expresiones faciales, cambios en la postura o comportamiento.",
+              "Administrar analgésicos según la prescripción médica (metamizol 1 g) y evaluar su eficacia en el alivio del dolor.",
+              "Aplicar medidas no farmacológicas para el alivio del dolor, como técnicas de relajación, cambios de posición y aplicación de calor o frío, según corresponda.",
+              "Educar al paciente sobre la naturaleza del dolor postoperatorio, las opciones de manejo disponibles y la importancia de comunicar cualquier cambio en la intensidad o características del dolor.",
+              "Monitorear regularmente los signos vitales del paciente, prestando especial atención a cambios que puedan indicar aumento del dolor o efectos secundarios de los analgésicos."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00046",
+        "etiqueta": "Deterioro de la integridad cutánea",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Procedimiento invasivo (apendicectomía)",
+        "evidenciadoPor": "Presencia de herida quirúrgica en el abdomen",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "011102 Aproximación cutánea",
+              "021102 Aproximación de los bordes de la herida"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3590",
+            "intervencion": "Vigilancia de la piel",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "L Control de la piel/heridas",
+            "actividades": [
+              "Evaluar diariamente la herida quirúrgica, observando signos de infección como enrojecimiento, calor, edema, exudado o aumento del dolor.",
+              "Mantener la herida quirúrgica limpia y seca, realizando curaciones según protocolo establecido y utilizando técnicas asépticas.",
+              "Aplicar apósitos adecuados que protejan la herida de contaminantes externos y absorban exudados, cambiándolos según la saturación o indicaciones del protocolo.",
+              "Fomentar una nutrición adecuada, rica en proteínas, vitaminas y minerales, para apoyar el proceso de cicatrización de la piel.",
+              "Educar al paciente sobre la importancia de la higiene personal y el cuidado de la herida, incluyendo la identificación de signos de infección y la necesidad de informar cualquier cambio.",
+              "Revisar periódicamente la piel circundante a la herida para detectar posibles maceraciones o lesiones secundarias, implementando medidas preventivas si es necesario."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad/reposo",
+        "clase": "2 Actividad/ejercicio",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Dolor postquirúrgico",
+        "evidenciadoPor": "Dificultad para realizar actividades básicas como levantarse o cambiar de posición sin asistencia",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "062108 Ambulación"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0221",
+            "intervencion": "Terapia de ejercicios: ambulación",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "A Control de actividad y ejercicio",
+            "actividades": [
+              "Aconsejar al paciente que use un calzado que facilite la deambulación y evite lesiones.",
+              "Instruir al paciente y/o cuidador acerca de las técnicas de traslado y deambulación segura.",
+              "Ayudar al paciente a establecer aumentos de distancia realistas para la deambulación.",
+              "Fomentar una deambulación independiente dentro de los límites de seguridad.",
+              "Aplicar o proporcionar dispositivos de ayuda (bastón, muletas, andador) para la deambulación si el paciente tiene inestabilidad.",
+              "Ayudar al paciente con la deambulación inicial, si es necesario."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00286",
+        "etiqueta": "Riesgo de infección de la herida quirúrgica",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Procedimientos invasivos",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1902",
+            "resultado": "Control del riesgo de infección",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "T Control del riesgo",
+            "indicadores": [
+              "031902 Reconoce factores de riesgo",
+              "051902 Desarrolla estrategias de control del riesgo"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Control de riesgos",
+            "actividades": [
+              "Observar los signos y síntomas de infección sistémica y localizada, como fiebre, enrojecimiento, calor, edema, exudado o aumento del dolor en la zona de la herida quirúrgica.",
+              "Mantener una técnica aséptica durante los cuidados de la herida, incluyendo el uso de guantes estériles y material adecuado para las curaciones.",
+              "Limitar el número de visitas al paciente, especialmente de personas con enfermedades transmisibles, y controlar las condiciones de higiene de los visitantes.",
+              "Enseñar al paciente y a su familia sobre la importancia de la higiene de manos antes y después de tocar la herida o el apósito, y sobre cómo realizar una correcta higiene de manos.",
+              "Inspeccionar diariamente la herida quirúrgica en busca de signos de infección, documentando cualquier hallazgo y comunicándolo al equipo de salud.",
+              "Administrar antibióticos profilácticos (ceftriaxona 2 g) según la prescripción médica y monitorear al paciente para detectar posibles efectos secundarios o reacciones adversas."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-010",
+    "titulo": "PAE en adulto mayor institucionalizado con epilepsia crónica",
+    "patologia": "Epilepsia crónica y deterioro funcional en geriatría",
+    "area": "Geriatría / Medicina Interna",
+    "perfilPaciente": "Adulto mayor masculino de 79 años residente en centro geriátrico, en situación de abandono familiar, con epilepsia crónica controlada y dependencia funcional parcial (caso anonimizado)",
+    "signosVitales": "PA 100/70 mmHg · FC 77 lpm · FR 18 rpm · T° 36.2 °C · Peso 56 kg · Talla 1.65 m · IMC 20.6 · Glucosa 88 mg/dL · Urea 39 mg/dL · Cr 1.1 mg/dL · Hto 38 %",
+    "resumen": "Abordaje geriátrico integral de 13 diagnósticos (10 reales y 3 de riesgo) centrado en movilidad, dolor crónico osteoarticular, comunicación verbal, sueño, ansiedad, autocuidado, interacción social, afrontamiento, prevención de caídas, infección y glucemia.",
+    "diagnosticosMedicos": [
+      "Epilepsia no especificada (CIE-10: G40.9)",
+      "Dolor osteoarticular crónico",
+      "Hipertensión arterial en tratamiento",
+      "Alteración del lenguaje y dificultad para la marcha"
+    ],
+    "palabrasClave": [
+      "geriatria",
+      "adulto mayor",
+      "asilo",
+      "epilepsia",
+      "acido valproico",
+      "budesonida",
+      "movilidad",
+      "baston",
+      "dolor cronico",
+      "comunicacion verbal",
+      "sueño",
+      "ansiedad",
+      "autocuidado",
+      "interaccion social",
+      "afrontamiento",
+      "caidas",
+      "infeccion",
+      "glucemia"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad/reposo",
+        "clase": "2 Actividad/ejercicio",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Disminución de la fuerza muscular, dolor osteoarticular crónico y deterioro neurológico secundario a epilepsia",
+        "evidenciadoPor": "Marcha inestable, uso parcial del bastón, dificultad para desplazarse y realizar actividades básicas",
+        "noc": [
+          {
+            "codigo": "0222",
+            "resultado": "Marcha",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "022201 Estabilidad de la marcha",
+              "022202 Equilibrio al caminar",
+              "022208 Base de apoyo"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Ayudar al paciente a moverse de la cama a la silla o de la silla a la cama utilizando técnicas seguras.",
+              "Supervisar el uso adecuado del bastón durante la transferencia y marcha.",
+              "Establecer una rutina diaria de movilización asistida que respete el ritmo del paciente.",
+              "Evaluar signos de fatiga, dolor o inestabilidad durante cada transferencia."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00133",
+        "etiqueta": "Dolor crónico",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Proceso degenerativo osteoarticular, envejecimiento y cambios estructurales articulares",
+        "evidenciadoPor": "Dolor persistente en caderas y rodillas, gesticulación de malestar y rechazo ocasional al movimiento",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud y calidad de vida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Intensidad del dolor referido",
+              "210229 Vocalización negativa"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1415",
+            "intervencion": "Manejo del dolor: crónico",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Identificar y registrar los factores que aumentan o alivian el dolor del paciente.",
+              "Fomentar el uso de técnicas no farmacológicas para el alivio del dolor (posición cómoda, calor local, ejercicios suaves).",
+              "Ayudar al paciente a adoptar posiciones corporales que disminuyan el dolor.",
+              "Monitorear de forma regular la intensidad, localización y características del dolor utilizando escalas validadas.",
+              "Brindar apoyo emocional durante los episodios de dolor, ofreciendo compañía, escucha activa y tranquilidad."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00051",
+        "etiqueta": "Deterioro de la comunicación verbal",
+        "dominio": "5 Percepción/cognición",
+        "clase": "2 Comunicación",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Alteración neurológica por epilepsia, deterioro cognitivo leve e hipoacusia leve",
+        "evidenciadoPor": "Uso de gestos y mímica para comunicarse, expresión verbal limitada y ansiedad por no ser comprendido",
+        "noc": [
+          {
+            "codigo": "0902",
+            "resultado": "Comunicación",
+            "dominio": "2 Salud fisiológica",
+            "clase": "J Neurocognitiva",
+            "indicadores": [
+              "090202 Utiliza el lenguaje oral",
+              "090208 Intercambia mensajes con los demás de forma precisa"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4976",
+            "intervencion": "Mejora de la comunicación: déficit del habla",
+            "dominio": "3 Conductual",
+            "clase": "Q Mejora de la comunicación",
+            "actividades": [
+              "Fomentar la comunicación no verbal (gestos, expresiones faciales, señas simples).",
+              "Establecer contacto visual y hablar de frente, con un tono calmado y ritmo lento.",
+              "Utilizar ayudas visuales o pictogramas simples para reforzar la comprensión.",
+              "Respetar el tiempo necesario del paciente para responder, evitando interrumpirlo.",
+              "Reforzar positivamente cualquier intento de comunicación, verbal o no verbal."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00337",
+        "etiqueta": "Patrón de sueño ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "1 Sueño/descanso",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Ansiedad leve, desorientación temporal y ambiente institucional poco familiar",
+        "evidenciadoPor": "Sueño fragmentado, despertares nocturnos con confusión y fatiga diurna",
+        "noc": [
+          {
+            "codigo": "0004",
+            "resultado": "Sueño",
+            "dominio": "1 Salud funcional",
+            "clase": "A Mantenimiento de la energía",
+            "indicadores": [
+              "000403 Patrón de sueño",
+              "000404 Calidad del sueño",
+              "000405 Eficacia del sueño"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1850",
+            "intervencion": "Mejora del sueño",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "F Facilitación del autocuidado",
+            "actividades": [
+              "Establecer una rutina nocturna consistente que promueva un entorno tranquilo antes de dormir.",
+              "Evitar la administración de líquidos y alimentos estimulantes después de las 18:00 horas.",
+              "Fomentar la exposición a la luz natural durante el día y evitar luz intensa por la noche.",
+              "Identificar y reducir factores ambientales que interfieran con el sueño (ruido, temperatura, iluminación).",
+              "Promover actividades tranquilas antes de acostarse (lectura suave, música relajante, oración)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00400",
+        "etiqueta": "Ansiedad",
+        "dominio": "9 Afrontamiento/tolerancia al estrés",
+        "clase": "2 Respuestas de afrontamiento",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Dificultad para comunicarse, abandono afectivo y pérdida de relaciones significativas",
+        "evidenciadoPor": "Llanto silencioso, tensión facial y agitación leve al no poder expresarse",
+        "noc": [
+          {
+            "codigo": "1211",
+            "resultado": "Nivel de ansiedad",
+            "dominio": "3 Salud psicosocial",
+            "clase": "M Bienestar psicológico",
+            "indicadores": [
+              "121104 Angustia"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5820",
+            "intervencion": "Disminución de la ansiedad",
+            "dominio": "3 Conductual",
+            "clase": "T Favorecimiento del confort psicológico",
+            "actividades": [
+              "Permanecer con el paciente durante los episodios de ansiedad para transmitir seguridad.",
+              "Escuchar con atención sus preocupaciones y validar sus emociones sin emitir juicios.",
+              "Fomentar la participación en actividades recreativas o espirituales significativas para él.",
+              "Proporcionar información clara, sencilla y repetida cuando sea necesario, sobre su entorno y rutina diaria.",
+              "Aplicar técnicas simples de relajación (respiración lenta, ambiente tranquilo, música suave)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00328",
+        "etiqueta": "Disminución de la capacidad de alimentación",
+        "dominio": "1 Promoción de la salud",
+        "clase": "2 Autocuidado",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Debilidad física, edentulismo parcial y disminución del apetito",
+        "evidenciadoPor": "Come lentamente, requiere estímulo para alimentarse y necesita apoyo parcial para masticar",
+        "noc": [
+          {
+            "codigo": "0303",
+            "resultado": "Conducta de autocuidado: comer",
+            "dominio": "1 Salud funcional",
+            "clase": "D Autocuidado",
+            "indicadores": [
+              "030326 Se lleva la comida a la boca con un cubierto",
+              "030328 Se lleva la comida a la boca",
+              "030329 Manipula la comida en la boca",
+              "030330 Mastica la comida"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1050",
+            "intervencion": "Alimentación",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Supervisar y asistir parcialmente durante la alimentación, respetando el ritmo del paciente.",
+              "Estimular verbalmente al paciente para iniciar y continuar la ingesta durante las comidas.",
+              "Verificar la adecuada adaptación y uso de la prótesis dental antes de cada comida.",
+              "Proporcionar alimentos fáciles de masticar y con textura adecuada a sus capacidades orales.",
+              "Registrar la cantidad de alimento ingerido y observar señales de fatiga o rechazo durante la comida."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00327",
+        "etiqueta": "Disminución de la capacidad para vestirse",
+        "dominio": "1 Promoción de la salud",
+        "clase": "2 Autocuidado",
+        "prioridad": "Baja",
+        "estado": "completo",
+        "relacionadoCon": "Disminución de la fuerza muscular y deterioro neuromuscular",
+        "evidenciadoPor": "Requiere ayuda para cambiarse de ropa y dificultad para abotonarse o calzarse",
+        "noc": [
+          {
+            "codigo": "0302",
+            "resultado": "Conducta de autocuidado: vestir",
+            "dominio": "1 Salud funcional",
+            "clase": "D Autocuidado",
+            "indicadores": [
+              "030221 Se pone ropa en la parte superior del cuerpo",
+              "030222 Se pone ropa en la parte inferior del cuerpo",
+              "030226 Se pone los calcetines",
+              "030227 Se pone los zapatos"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1630",
+            "intervencion": "Vestir",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "F Facilitación del autocuidado",
+            "actividades": [
+              "Ayudar al paciente a vestirse en el momento oportuno, respetando su ritmo y capacidad.",
+              "Fomentar la participación activa del paciente durante el proceso de vestido.",
+              "Seleccionar ropa cómoda y fácil de poner (ropa con velcro, botones grandes, telas suaves).",
+              "Ofrecer opciones limitadas de ropa para que el paciente elija, promoviendo su autonomía.",
+              "Evaluar signos de fatiga, dolor articular o frustración durante el proceso y adaptarse a sus necesidades."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00052",
+        "etiqueta": "Deterioro de la interacción social",
+        "dominio": "7 Rol/relaciones",
+        "clase": "3 Interacciones sociales",
+        "prioridad": "Baja",
+        "estado": "completo",
+        "relacionadoCon": "Abandono familiar e institucionalización prolongada",
+        "evidenciadoPor": "Prefiere estar solo, no participa en actividades, se muestra retraído y triste",
+        "noc": [
+          {
+            "codigo": "1503",
+            "resultado": "Implicación social",
+            "dominio": "3 Salud psicosocial",
+            "clase": "P Interacción social",
+            "indicadores": [
+              "150314 Conecta a diario con los demás",
+              "150317 Establece nuevas relaciones"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5100",
+            "intervencion": "Mejora de la socialización",
+            "dominio": "3 Conductual",
+            "clase": "Q Mejora de la comunicación",
+            "actividades": [
+              "Identificar actividades grupales que puedan ser de interés del paciente (religiosas, artísticas o recreativas).",
+              "Estimular la participación progresiva en eventos grupales, sin forzar su asistencia.",
+              "Facilitar oportunidades de interacción significativa con otros residentes y cuidadores.",
+              "Conversar diariamente con el paciente sobre temas de su interés personal o histórico.",
+              "Reconocer y reforzar positivamente cada esfuerzo de interacción del paciente."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00405",
+        "etiqueta": "Afrontamiento desadaptivo",
+        "dominio": "9 Afrontamiento/tolerancia al estrés",
+        "clase": "2 Respuestas de afrontamiento",
+        "prioridad": "Baja",
+        "estado": "completo",
+        "relacionadoCon": "Reconocimiento de estado emocional vulnerable y apertura al apoyo del personal",
+        "evidenciadoPor": "Acepta compañía emocional, participa ocasionalmente en actividades y se muestra más tranquilo al ser atendido",
+        "noc": [
+          {
+            "codigo": "1302",
+            "resultado": "Afrontamiento",
+            "dominio": "3 Salud psicosocial",
+            "clase": "N Adaptación psicosocial",
+            "indicadores": [
+              "130224 Manifiesta confianza en sí mismo",
+              "130203 Manifiesta sensación de control",
+              "130208 Se adapta a los cambios de la vida"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5230",
+            "intervencion": "Mejora del afrontamiento",
+            "dominio": "3 Conductual",
+            "clase": "R Ayuda para el afrontamiento",
+            "actividades": [
+              "Fomentar la expresión verbal o gestual de sentimientos, preocupaciones y temores.",
+              "Identificar, junto al paciente, estrategias de afrontamiento que le hayan sido útiles en el pasado.",
+              "Ofrecer apoyo emocional constante, mostrando interés genuino por su bienestar.",
+              "Reforzar positivamente cada manifestación de adaptación saludable o de toma de decisiones.",
+              "Incluir al paciente en pequeñas decisiones sobre su rutina diaria (horarios, actividades, ropa)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00329",
+        "etiqueta": "Disminución de la capacidad para ir al baño",
+        "dominio": "1 Promoción de la salud",
+        "clase": "2 Autocuidado",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Debilidad en miembros inferiores y alteración del equilibrio y coordinación",
+        "evidenciadoPor": "Requiere acompañamiento para ir al baño, marcha inestable y riesgo de caídas durante la eliminación",
+        "noc": [
+          {
+            "codigo": "0301",
+            "resultado": "Conducta de autocuidado: baño",
+            "dominio": "1 Salud funcional",
+            "clase": "D Autocuidado",
+            "indicadores": [
+              "030126 Se lava la cara",
+              "030127 Se lava la parte superior del cuerpo",
+              "030128 Se lava la parte inferior del cuerpo",
+              "030129 Se lava la zona perineal",
+              "030130 Se seca el cuerpo"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1800",
+            "intervencion": "Ayuda con el autocuidado",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "F Facilitación del autocuidado",
+            "actividades": [
+              "Asistir al paciente en el traslado hacia y desde el inodoro, garantizando su seguridad.",
+              "Establecer horarios regulares para la eliminación, evitando la incontinencia funcional.",
+              "Fomentar la participación activa del paciente en el proceso, según su tolerancia y capacidad.",
+              "Verificar condiciones del entorno (accesibilidad, iluminación, apoyos físicos) para facilitar el uso del inodoro.",
+              "Supervisar signos de fatiga, dificultad postural o riesgo de caída durante el proceso."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00303",
+        "etiqueta": "Riesgo de caídas en adultos",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesiones físicas",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Edad avanzada, marcha inestable, debilidad muscular y negativa ocasional al uso del bastón",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1909",
+            "resultado": "Conducta de prevención de caídas",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "HH Seguridad",
+            "indicadores": [
+              "190923 Pide ayuda"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6490",
+            "intervencion": "Prevención de caídas",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Supervisar al paciente durante la deambulación, especialmente en horarios nocturnos.",
+              "Fomentar el uso constante del bastón y reforzar su correcto empleo.",
+              "Eliminar obstáculos físicos en su entorno inmediato (alfombras sueltas, mobiliario inestable, pisos húmedos).",
+              "Valorar signos de debilidad, fatiga o alteraciones del equilibrio antes de cada movilización.",
+              "Enseñar al paciente y cuidadores institucionales sobre medidas preventivas adaptadas a su realidad."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Edad avanzada, desnutrición subclínica, movilidad limitada y uso de prótesis dental mal adaptada",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070207 Temperatura corporal",
+              "070225 Nivel de energía"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Mantener una higiene oral adecuada, incluyendo la limpieza diaria de la prótesis dental.",
+              "Observar signos y síntomas precoces de infección (fiebre, inflamación, cambio en el estado general).",
+              "Aplicar medidas de higiene de manos antes y después de cada contacto con el paciente.",
+              "Asegurar que la habitación y objetos de uso frecuente estén limpios y desinfectados.",
+              "Vigilar el estado nutricional e hidratación para fortalecer las defensas naturales."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00489",
+        "etiqueta": "Riesgo de autogestión del patrón de glucemia",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Patrón alimentario irregular, apetito disminuido y necesidad de estímulo para alimentarse",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "2300",
+            "resultado": "Control de la glucemia",
+            "dominio": "2 Salud fisiológica",
+            "clase": "AA Respuesta terapéutica",
+            "indicadores": [
+              "230001 Concentración sanguínea de glucosa"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1160",
+            "intervencion": "Monitorización nutricional",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Registrar diariamente la cantidad de alimentos consumidos y su tolerancia.",
+              "Vigilar signos de hipoglucemia, como temblores, sudoración o letargo.",
+              "Verificar regularmente los niveles de glucosa capilar según indicación médica.",
+              "Evaluar las preferencias alimentarias del paciente para facilitar una mejor adherencia a la dieta.",
+              "Coordinar con el equipo interdisciplinario la revisión de la dieta según estado funcional y peso."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
