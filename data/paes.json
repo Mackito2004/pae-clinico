@@ -891,5 +891,215 @@
         ]
       }
     ]
+  }, {
+    "id": "PAE-005",
+    "titulo": "PAE en adulto con cetoacidosis diabética en UCI",
+    "patologia": "Cetoacidosis diabética (CAD)",
+    "area": "UCI / Emergencia",
+    "perfilPaciente": "Adulto masculino de 31 años con DM2 sin adherencia terapéutica (caso anonimizado)",
+    "signosVitales": "FC 110 lpm · pH 7.04 · HCO₃ 9 mEq/L · PaCO₂ 34 mmHg · PaO₂ 214 mmHg (VM AC, FiO₂ 50 %, PEEP 8.9) · PVC 14 cmH₂O · llenado capilar >3 s · Ramsay 6 · oliguria (0.7 mL/kg/h)",
+    "resumen": "Paciente crítico con glicemia >500 mg/dL, acidosis metabólica grave, ventilación mecánica asistida-controlada, injuria renal aguda (Cr 6.27 mg/dL, BUN 59 mg/dL), edema bilateral y riesgo infeccioso.",
+    "diagnosticosMedicos": [
+      "Cetoacidosis diabética (CAD)",
+      "Acidosis metabólica grave",
+      "Diabetes mellitus tipo 2 descompensada",
+      "Lesión renal aguda",
+      "Úlcera por presión grado I en zona sacra"
+    ],
+    "palabrasClave": [
+      "cetoacidosis",
+      "CAD",
+      "diabetes",
+      "DM2",
+      "acidosis metabolica",
+      "hiperglucemia",
+      "insulina",
+      "UCI",
+      "ventilacion mecanica",
+      "oliguria",
+      "edema",
+      "PVC",
+      "Kussmaul",
+      "cateter venoso central"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00030",
+        "etiqueta": "Deterioro del intercambio gaseoso",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "4 Función respiratoria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Desequilibrio en la ventilación/perfusión",
+        "evidenciadoPor": "Gasometría arterial anormal: hipoxemia (PaO₂: 214 mmHg por VM), acidosis (pH: 7.04), hipocapnia compensatoria (PaCO₂: 34 mmHg), HCO₃: 9 mEq/L; taquicardia de 110 lpm",
+        "noc": [
+          {
+            "codigo": "0402",
+            "resultado": "Función respiratoria: intercambio gaseoso",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "040208 Presión parcial de oxígeno en la sangre",
+              "040209 Presión parcial de dióxido de carbono",
+              "040210 pH arterial",
+              "040211 Saturación de oxígeno"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1910",
+            "intervencion": "Manejo del equilibrio ácido-base",
+            "actividades": [
+              "Monitorizar tendencias del pH arterial, PaO₂ y HCO₃.",
+              "Monitorizar gasometría arterial.",
+              "Monitorizar estado hemodinámico (PVC, PAM), que en el usuario tienden a elevarse y disminuirse respectivamente."
+            ]
+          },
+          {
+            "codigo": "1911",
+            "intervencion": "Manejo del equilibrio ácido-base: acidosis metabólica",
+            "actividades": [
+              "Mantener vía aérea permeable.",
+              "Monitorizar causa del déficit de HCO₃ (cetoacidosis diabética) o exceso de iones de hidrógeno.",
+              "Monitorizar signos y síntomas de empeoramiento del exceso de H⁺ (pH urinario <6, HCO₃ <23 mEq/L, hipopotasemia asociada y déficit de CO₂).",
+              "Administrar pauta prescrita de insulina (IAR IV 2 mL/h).",
+              "Monitorizar determinantes de aporte tisular de O₂ (presiones parciales, saturación y hemoglobina).",
+              "Mantener reposo en cama.",
+              "Monitorizar manifestaciones cardiopulmonares de empeoramiento (hipotensión, hipoxia, arritmias).",
+              "Reducir consumo de O₂ mediante ventilación mecánica y sedoanalgesia."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00026",
+        "etiqueta": "Volumen de líquidos excesivo",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Compromiso de mecanismos reguladores",
+        "evidenciadoPor": "Presencia de azoemia, edema, PVC elevada y oliguria",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio hídrico",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Líquidos y electrólitos (G)",
+            "indicadores": [
+              "060107 Balance de entradas y salidas en 24 horas",
+              "060109 Peso corporal estable",
+              "060118 Electrólitos séricos",
+              "060132 Hidratación cutánea"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "actividades": [
+              "Realizar un registro preciso de ingesta y eliminación (usuario con tendencia a balances positivos).",
+              "Monitorizar el estado hemodinámico (PVC elevada, PAM).",
+              "Monitorizar signos vitales.",
+              "Observar signos de retención de líquidos.",
+              "Evaluar la ubicación y extensión del edema.",
+              "Monitorizar signos y síntomas de empeoramiento de la retención de líquidos (crepitantes, respiración rápida y superficial, edema palpebral)."
+            ]
+          },
+          {
+            "codigo": "4130",
+            "intervencion": "Monitorización de líquidos",
+            "actividades": [
+              "Observar color y cantidad de la orina (usuario con oliguria).",
+              "Llevar un registro preciso de entradas y salidas (infusión IV, líquidos administrados con medicación, orina, pérdidas insensibles).",
+              "Comprobar los niveles de electrolitos en suero y orina."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00016",
+        "etiqueta": "Deterioro de la eliminación urinaria",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "1 Función urinaria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Multicausalidad (como efecto secundario de la patología base)",
+        "evidenciadoPor": "Oliguria y balance hídrico positivo",
+        "noc": [
+          {
+            "codigo": "0503",
+            "resultado": "Eliminación urinaria",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Eliminación (F)",
+            "indicadores": [
+              "050301 Patrón de eliminación",
+              "050303 Cantidad de orina",
+              "050304 Color de la orina",
+              "050307 Ingesta de líquidos"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "actividades": [
+              "Calcular balance hídrico cada hora: ingresos y egresos.",
+              "Evaluar signos de sobrecarga o déficit hídrico (edema, PVC, peso, diuresis).",
+              "Monitorizar creatinina y BUN diariamente.",
+              "Verificar permeabilidad del catéter urinario y aseo del meato urinario.",
+              "Observar características de la orina (sedimentos, color, olor).",
+              "Administrar líquidos intravenosos según indicación médica.",
+              "Documentar evolución de la función renal y comunicar deterioros."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Procedimientos invasivos y ruptura de barrera cutánea",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1924",
+            "resultado": "Control del riesgo: proceso infeccioso",
+            "dominio": "Conocimiento y conducta de salud (IV)",
+            "clase": "Control del riesgo (T)",
+            "indicadores": [
+              "192405 Identifica los signos y síntomas de infección",
+              "192409 Monitoriza el entorno para detectar factores de riesgo"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "actividades": [
+              "Realizar higiene de manos antes y después de cada procedimiento.",
+              "Aplicar asepsia rigurosa en el manejo de catéter venoso central y dispositivos.",
+              "Vigilar signos locales de infección: enrojecimiento, secreción, fiebre.",
+              "Asear piel perineal y áreas con secreción diariamente.",
+              "Cambiar apósitos según protocolo institucional.",
+              "Usar equipos de protección personal (EPP) adecuado.",
+              "Fomentar control glucémico estricto (monitoreo horario de glucemia).",
+              "Coordinar con infectología si se detectan signos de sepsis."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
