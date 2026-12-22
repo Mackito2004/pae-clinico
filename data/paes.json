@@ -1526,5 +1526,154 @@
         ]
       }
     ]
+  }, {
+    "id": "PAE-007",
+    "titulo": "PAE en niño con síndrome nefrótico",
+    "patologia": "Síndrome nefrótico pediátrico",
+    "area": "Pediatría",
+    "perfilPaciente": "Paciente pediátrico con síndrome nefrótico en tratamiento con corticoides (prednisona) y edema generalizado (caso anonimizado)",
+    "signosVitales": "Edema en cara, extremidades y abdomen (ascitis), aumento súbito de peso, oliguria, orina espumosa con proteinuria y fiebre ocasional",
+    "resumen": "Caso pediátrico centrado en el manejo de la sobrecarga hídrica por hipoalbuminemia, la alteración de la eliminación urinaria con proteinuria y la prevención de infecciones por inmunosupresión secundaria a pérdida de inmunoglobulinas y corticoterapia.",
+    "diagnosticosMedicos": [
+      "Síndrome nefrótico",
+      "Hipoalbuminemia con edema generalizado (ascitis)",
+      "Proteinuria e inmunosupresión secundaria a corticoterapia"
+    ],
+    "palabrasClave": [
+      "pediatria",
+      "sindrome nefrotico",
+      "nefrotico",
+      "edema",
+      "ascitis",
+      "hipoalbuminemia",
+      "proteinuria",
+      "oliguria",
+      "orina espumosa",
+      "prednisona",
+      "corticoides",
+      "inmunosupresion",
+      "diureticos",
+      "balance hidrico"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00026",
+        "etiqueta": "Volumen de líquidos excesivo",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Hipoalbuminemia secundaria al síndrome nefrótico, disminución de la presión oncótica plasmática y retención de líquidos por alteración en el filtrado glomerular",
+        "evidenciadoPor": "Presencia de edemas en cara, extremidades y abdomen (ascitis), aumento de peso en corto tiempo, mucosas edematosas y piel tensa",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio hídrico",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Líquidos y electrólitos (G)",
+            "indicadores": [
+              "060107 Balance de entradas y salidas en 24 horas",
+              "060126 Función renal",
+              "060127 Diuresis"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Controlar y registrar el balance hídrico cada 8 horas (entradas y salidas).",
+              "Pesar al paciente diariamente en la misma balanza y a la misma hora.",
+              "Observar y registrar la localización y extensión del edema (facial, extremidades, abdomen).",
+              "Restringir la ingesta de líquidos según prescripción médica y educar a la madre sobre la importancia de cumplirla.",
+              "Colocar al paciente en posición semifowler o Fowler alta en caso de dificultad respiratoria.",
+              "Coordinar con el equipo médico la administración de diuréticos y vigilar sus efectos (diuresis, electrolitos séricos, presión arterial)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00016",
+        "etiqueta": "Eliminación urinaria deteriorada",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "1 Función urinaria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración en la permeabilidad glomerular y retención de líquidos asociada al síndrome nefrótico",
+        "evidenciadoPor": "Oliguria referida por el cuidador, disminución del volumen urinario en 24 horas, orina espumosa, cambios en el color y densidad urinaria, y examen de laboratorio con proteinuria",
+        "noc": [
+          {
+            "codigo": "0503",
+            "resultado": "Eliminación urinaria",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Eliminación (F)",
+            "indicadores": [
+              "050301 Patrón de eliminación",
+              "050303 Cantidad de orina",
+              "050305 Partículas visibles en la orina"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0590",
+            "intervencion": "Manejo de la eliminación urinaria",
+            "dominio": "1 Fisiológico",
+            "clase": "B Manejo de la evacuación",
+            "actividades": [
+              "Controlar la frecuencia, cantidad, color y características de la orina en cada micción.",
+              "Registrar el volumen urinario en 24 horas y comparar con el balance hídrico diario.",
+              "Fomentar el reposo en cama en la fase aguda del síndrome nefrótico.",
+              "Educar a la madre para que notifique cambios en la orina (espuma, sangre, disminución marcada).",
+              "Vigilar signos de sobrecarga hídrica asociados a oliguria (edemas en párpados, extremidades, ascitis, disnea).",
+              "Coordinar con el equipo médico la recolección de orina de 24 horas para análisis de proteinuria."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Inmunosupresión secundaria a la pérdida de inmunoglobulinas en orina y al tratamiento con corticoides (prednisona)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Respuesta inmune (H)",
+            "indicadores": [
+              "070207 Temperatura corporal"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos antes y después del contacto con el paciente y educar a la madre sobre la importancia de esta medida.",
+              "Mantener técnicas asépticas en la administración de medicamentos, cambios de venoclisis y procedimientos invasivos.",
+              "Controlar la temperatura corporal cada 4 horas y observar signos de infección (escalofríos, sudoración, taquicardia).",
+              "Restringir el contacto con personas con infecciones respiratorias o cuadros virales dentro de la sala de hospitalización.",
+              "Mantener el entorno hospitalario limpio, desinfectando superficies cercanas al niño (barandas, mesa de noche, juguetes).",
+              "Educar a la madre sobre la importancia de no automedicar antibióticos y comunicar cualquier signo de infección (tos, fiebre, orina turbia)."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
