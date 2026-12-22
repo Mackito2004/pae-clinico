@@ -3270,5 +3270,465 @@
         ]
       }
     ]
+  }, [
+  {
+    "id": "PAE-014",
+    "titulo": "PAE en emergencia: insuficiencia respiratoria aguda mixta y comorbilidades",
+    "patologia": "Insuficiencia respiratoria aguda mixta (IRA)",
+    "area": "Emergencia / Medicina",
+    "perfilPaciente": "Adulta mayor femenina de 70 años, ama de casa, procedente de Moyobamba, con neumonía, EPID, asma secundaria a HTA, falla cardíaca crónica y obesidad grado I (caso anonimizado)",
+    "signosVitales": "PA 126/62 mmHg (tarde 124/60, noche 128/64) · PAM 83–85 mmHg · FC 84 lpm · FR 17–20 rpm · T° 36.8 °C · SpO₂ 84 % sin O₂ / 90–92 % con FiO₂ 60 % · Flujo urinario 0.2 ml/kg/h · Balance hídrico -950 ml · Leucocitos 13 800/mm³ · Hb 11.8 g/dL · Glucemia 170 mg/dL",
+    "resumen": "Paciente adulta mayor en observación de emergencia por insuficiencia respiratoria aguda mixta con disnea en reposo, tiraje intercostal, sibilancias y crépitos bilaterales, oliguria y balance hídrico negativo. Plan de cuidados con 5 diagnósticos NANDA (3 reales y 2 de riesgo) enfocados en oxigenación, equilibrio hídrico, movilidad, prevención de lesiones por presión y prevención de caídas.",
+    "diagnosticosMedicos": [
+      "Insuficiencia respiratoria aguda mixta",
+      "Neumonía en tratamiento",
+      "Enfermedad pulmonar intersticial difusa (EPID)",
+      "Asma secundaria a hipertensión arterial",
+      "Falla cardíaca congestiva",
+      "Cardiopatía hipertensiva",
+      "Obesidad grado I"
+    ],
+    "palabrasClave": [
+      "emergencia",
+      "IRA",
+      "insuficiencia respiratoria aguda",
+      "neumonia",
+      "EPID",
+      "falla cardiaca",
+      "patron respiratorio ineficaz",
+      "volumen de liquidos inadecuado",
+      "movilidad fisica",
+      "lesiones por presion",
+      "caidas",
+      "ceftriaxona",
+      "enoxaparina",
+      "furosemida",
+      "salbutamol",
+      "ipratropio"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00032",
+        "etiqueta": "Patrón respiratorio ineficaz",
+        "dominio": "3 Eliminación / intercambio",
+        "clase": "4 Intercambio de gases",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Enfermedad pulmonar intersticial difusa, neumonía, falla cardíaca crónica, uso de musculatura accesoria",
+        "evidenciadoPor": "Disnea a mínimos esfuerzos, tiraje intercostal, sibilancias y crépitos bilaterales, SpO₂ < 92 % con FiO₂ al 60 %, uso de oxígeno de alto flujo",
+        "noc": [
+          {
+            "codigo": "0410",
+            "resultado": "Función respiratoria: permeabilidad de las vías respiratorias",
+            "dominio": "2 Salud fisiológica",
+            "clase": "E Cardiopulmonar",
+            "indicadores": [
+              "041004 Frecuencia respiratoria",
+              "041005 Ritmo respiratorio",
+              "041018 Uso de músculos accesorios"
+            ],
+            "escala": "Desviación grave (1) a Sin desviación (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3390",
+            "intervencion": "Ayuda a la ventilación",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Verificar posición semi-Fowler permanente (30°–45°) para facilitar la expansión pulmonar y reducir el trabajo respiratorio.",
+              "Controlar y registrar frecuencia respiratoria, patrón y uso de musculatura accesoria cada 2–4 h.",
+              "Evaluar saturación de oxígeno (SpO₂) con y sin oxígeno suplementario cada turno, documentando las variaciones.",
+              "Supervisar la correcta colocación y funcionamiento de la mascarilla con reservorio (sellado, flujos, válvulas) cada turno.",
+              "Coordinar con médico y fisioterapia respiratoria la administración de nebulizaciones según prescripción (salbutamol/ipratropio).",
+              "Educar a la paciente y familia sobre la importancia del uso continuo del oxígeno y evitar el retiro no autorizado del dispositivo."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00421",
+        "etiqueta": "Volumen de líquidos inadecuado",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Diuresis disminuida, pérdida insensible por taquipnea, consumo reducido de líquidos",
+        "evidenciadoPor": "Balance hídrico negativo de -950 ml, flujo urinario de 0.2 ml/kg/h, mucosa oral seca, labios deshidratados, sed aumentada",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio hídrico",
+            "dominio": "2 Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
+            "indicadores": [
+              "060117 Humedad de las membranas mucosas",
+              "060127 Diuresis",
+              "060135 Ingesta de líquidos"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Monitorear y registrar estrictamente el balance hídrico cada 8 h, considerando todos los ingresos (VO, EV, fármacos) y egresos (diuresis, sudoración, pérdidas insensibles).",
+              "Controlar signos de deshidratación: mucosas, turgencia cutánea, llenado capilar, color de orina, cada turno.",
+              "Verificar la tolerancia y cumplimiento de la ingesta oral prescrita, estimulando la hidratación voluntaria cada 2 h si está consciente.",
+              "Valorar signos de hipoperfusión tisular sistémica: taquicardia, hipotensión, llenado capilar enlentecido, piel fría o pálida.",
+              "Coordinar con el médico tratante el ajuste del plan de hidratación según balance diario y parámetros clínicos.",
+              "Educar a la paciente y cuidador sobre la importancia de la ingesta fraccionada de líquidos y el reconocimiento de signos de deshidratación."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad / reposo",
+        "clase": "2 Actividad / ejercicio",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Debilidad muscular generalizada, disnea a esfuerzos leves, hipoxemia, dolor lumbar",
+        "evidenciadoPor": "Dificultad para deambular, necesidad de asistencia para vestirse y bañarse, postración, dependencia parcial para autocuidado",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "020804 Movimiento articular",
+              "020805 Realización del traslado"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Evaluar diariamente la capacidad de la paciente para transferirse de la cama a la silla con o sin ayuda.",
+              "Asistir físicamente a la paciente para sentarse en el borde de la cama cada 4–6 h, si está estable hemodinámicamente.",
+              "Coordinar con otro personal el uso de técnica de dos personas para transferencias seguras cuando se indique, evitando esfuerzos unilaterales.",
+              "Colocar la cama en posición semi-Fowler y ajustar la altura antes de cada traslado para optimizar biomecánica y facilitar la cooperación del paciente.",
+              "Fomentar la participación del paciente en las transferencias según tolerancia, motivando el uso de los brazos o piernas para impulsarse.",
+              "Educar al familiar acompañante sobre cómo apoyar al paciente en transferencias básicas sin comprometer su seguridad."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00304",
+        "etiqueta": "Riesgo de lesión por presión en adultos",
+        "dominio": "11 Seguridad / protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Postración prolongada, disminución de la movilidad, edad mayor, alteración de la perfusión tisular",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110113 Integridad de la piel",
+              "110115 Lesiones cutáneas"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Cambiar de posición a la paciente cada 2 horas, alternando decúbito lateral derecho, izquierdo y posición semi-Fowler.",
+              "Colocar almohadas en zonas de apoyo (sacro, talones, codos, espalda) para mantener alineación corporal y redistribución del peso.",
+              "Inspeccionar la piel en cada cambio de posición, especialmente en sacro, glúteos, talones y omóplatos, identificando enrojecimiento o lesiones incipientes.",
+              "Documentar en hoja de enfermería cada cambio postural realizado y observaciones de la integridad cutánea.",
+              "Informar al equipo médico si se identifica enrojecimiento persistente, edema, piel macerada o zonas con pérdida de integridad.",
+              "Educar al familiar acompañante sobre la importancia del cambio de posición y cómo colaborar con seguridad."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00303",
+        "etiqueta": "Riesgo de caídas en adultos",
+        "dominio": "11 Seguridad / protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Debilidad generalizada, mareos al incorporarse, uso de diazepam, dependencia parcial en la marcha",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1909",
+            "resultado": "Conducta de prevención de caídas",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "HH Seguridad",
+            "indicadores": [
+              "190923 Pide ayuda"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6490",
+            "intervencion": "Prevención de caídas",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Identificar a la paciente con brazalete de riesgo de caída y señalización visible en la cabecera de la cama.",
+              "Asegurar que la cama esté siempre en posición baja, con barandas laterales elevadas (solo si está orientada) y frenos de seguridad activados.",
+              "Supervisar cada traslado cama-silla-baño, realizando las movilizaciones de forma lenta, asegurando estabilidad hemodinámica previa.",
+              "Evaluar efectos de medicamentos que predisponen a caídas (ej. diazepam), y vigilar signos de somnolencia, aturdimiento o incoordinación.",
+              "Colocar el timbre de llamado y objetos personales al alcance de la paciente para evitar que se levante sola.",
+              "Orientar al familiar sobre la importancia de no movilizar sola a la paciente y solicitar apoyo del personal ante cualquier necesidad."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-015",
+    "titulo": "PAE en emergencia: hemorragia subaracnoidea aneurismática Fisher III",
+    "patologia": "Hemorragia subaracnoidea (HSA) Fisher III",
+    "area": "Emergencia / Neurología",
+    "perfilPaciente": "Adulta mayor temprana femenina de 58 años, ama de casa, procedente de Cutervo/Rioja, con aneurisma de carótida izquierda, trastorno de ansiedad generalizada y episodio depresivo grave (caso anonimizado)",
+    "signosVitales": "PA 129/74–137/91 mmHg · PAM 92–106 mmHg · FC 70–81 lpm · FR 20–22 rpm · T° 36.5–37.2 °C · SpO₂ 96–99 % (FiO₂ 21 %) · Glasgow 15/15 · Leucocitos 13 400/mm³ · Hb 11.1 g/dL · Hto 33 % · Glucosa 103 mg/dL · Albúmina 3.2 g/dL",
+    "resumen": "Paciente en observación de emergencia por hemorragia subaracnoidea Fisher III con cefalea holocraneana intensa (EVA 7/10–10/10), postración, eritema sacro etapa I y comorbilidad psiquiátrica. Plan de cuidados con 5 diagnósticos NANDA enfocados en dolor agudo, nutrición, movilidad, ansiedad y prevención de lesiones por presión.",
+    "diagnosticosMedicos": [
+      "Hemorragia subaracnoidea (HSA) secundaria a aneurisma de carótida izquierda, Fisher III",
+      "Trastorno de ansiedad generalizada (F41.1)",
+      "Episodio depresivo grave sin síntomas psicóticos (F32.0)"
+    ],
+    "palabrasClave": [
+      "emergencia",
+      "HSA",
+      "hemorragia subaracnoidea",
+      "aneurisma",
+      "Fisher III",
+      "dolor agudo",
+      "cefalea",
+      "nutricion",
+      "movilidad fisica",
+      "ansiedad",
+      "lesiones por presion",
+      "metamizol",
+      "ketorolaco",
+      "solucion salina"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Hemorragia subaracnoidea, aneurisma cerebral, estimulación meníngea",
+        "evidenciadoPor": "Verbalización de dolor intenso tipo pulsátil EVA 7/10, localizado en toda la cabeza, postura inmóvil por temor a empeorar el dolor, insomnio, ansiedad asociada",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Informe del dolor",
+              "210202 Señales no verbales de dolor",
+              "210203 Respuesta fisiológica al dolor"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Fomento del confort físico",
+            "actividades": [
+              "Valorar la localización, características, duración e intensidad del dolor utilizando la escala EVA cada turno.",
+              "Administrar la analgesia prescrita (ej. metamizol EV) según indicación médica, controlando signos vitales antes y después.",
+              "Favorecer un ambiente tranquilo, con iluminación tenue y bajo estímulo sonoro para disminuir la percepción del dolor.",
+              "Realizar cambios posturales suaves y progresivos, utilizando almohadas para sostener la cabeza y cuello, previa coordinación con el paciente.",
+              "Brindar apoyo emocional y permanecer disponible para escuchar verbalizaciones del paciente relacionadas al dolor y su ansiedad."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "etiqueta": "Ingesta nutricional inadecuada",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Disminución del apetito, dificultad para masticar, estado catabólico por enfermedad aguda",
+        "evidenciadoPor": "Ingesta menor al 75 % del volumen prescrito, albúmina sérica de 3.2 g/dL, pérdida de piezas dentales posteriores, refiere poco apetito",
+        "noc": [
+          {
+            "codigo": "1008",
+            "resultado": "Estado nutricional: ingestión alimentaria y de líquidos",
+            "dominio": "2 Salud fisiológica",
+            "clase": "K Digestión y nutrición",
+            "indicadores": [
+              "100807 Ingesta oral de alimentos",
+              "100809 Ingesta oral de líquidos"
+            ],
+            "escala": "Desviación grave (1) a Sin desviación (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "intervencion": "Manejo de la nutrición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Valorar el patrón de ingesta diaria, incluyendo tipo de dieta recibida, cantidad tolerada y horario de alimentación.",
+              "Coordinar con nutrición para el ajuste de dieta blanda o hipercalórica en caso de masticación ineficaz y baja ingesta oral.",
+              "Asistir o supervisar la alimentación de la paciente en cada turno, favoreciendo una posición cómoda y segura, especialmente en caso de debilidad o mareos.",
+              "Registrar la cantidad exacta ingerida por la paciente tras cada comida, clasificando en porcentaje (100 %, 75 %, 50 %, 25 %, 0 %).",
+              "Estimular verbalmente a la paciente para que complete su alimentación, brindando información clara sobre los beneficios nutricionales para su recuperación."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad / reposo",
+        "clase": "2 Actividad / ejercicio",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Debilidad muscular, fatiga, dolor cefálico persistente",
+        "evidenciadoPor": "Paciente postrada, dependencia total para la movilización y el autocuidado, fuerza muscular disminuida en extremidades inferiores",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "020804 Movimiento articular",
+              "020805 Realización del traslado"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Evaluar la capacidad física de la paciente para realizar transferencias, considerando fuerza muscular, equilibrio y coordinación.",
+              "Explicar el procedimiento de movilización antes de cada transferencia, adaptando el lenguaje al nivel de comprensión de la paciente.",
+              "Asistir a la paciente en los cambios posturales en cama cada 2 horas, utilizando técnicas de movilización segura y materiales de apoyo como almohadas.",
+              "Coordinar con el personal de apoyo para realizar transferencias cama-silla en el turno de la mañana, empleando técnicas ergonómicas para evitar lesiones tanto del paciente como del personal.",
+              "Registrar el tipo de ayuda requerida para las transferencias (mínima, moderada o total), así como la respuesta del paciente en cada intervención."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00400",
+        "etiqueta": "Ansiedad",
+        "dominio": "9 Afrontamiento / tolerancia al estrés",
+        "clase": "2 Respuestas de afrontamiento",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Miedo al pronóstico neurológico, incertidumbre sobre cirugía y referencia, pérdida de independencia",
+        "evidenciadoPor": "Verbalización de preocupación constante, insomnio, expresión de temor, diagnóstico psicológico: trastorno de ansiedad generalizada (F41.1)",
+        "noc": [
+          {
+            "codigo": "1210",
+            "resultado": "Respuesta de ansiedad",
+            "dominio": "3 Salud psicosocial",
+            "clase": "M Bienestar psicológico",
+            "indicadores": [
+              "121001 Inquietud",
+              "121002 Aumento de la tensión muscular",
+              "121008 Conductas de preocupación",
+              "121011 Aumento del apego o necesidad de compañía"
+            ],
+            "escala": "Grave (1) a Ninguna (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5820",
+            "intervencion": "Disminución de la ansiedad",
+            "dominio": "3 Conductual",
+            "clase": "T Favorecimiento del confort psicológico",
+            "actividades": [
+              "Escuchar activamente a la paciente y permitir que exprese libremente sus miedos, dudas o preocupaciones sobre su diagnóstico.",
+              "Brindar información clara y sencilla sobre los procedimientos, horarios y cuidados que recibirá durante su estancia hospitalaria.",
+              "Enseñar técnicas de respiración diafragmática o relajación guiada, acompañando a la paciente en su ejecución si lo permite.",
+              "Evitar conversaciones alarmantes o sobre otros pacientes en su presencia y mantener un ambiente tranquilo y con baja estimulación sensorial.",
+              "Involucrar a un familiar o persona significativa en los momentos permitidos para brindar soporte emocional directo a la paciente."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00304",
+        "etiqueta": "Riesgo de lesión por presión en el adulto",
+        "dominio": "11 Seguridad / protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Inmovilidad prolongada, debilidad física, perfusión tisular disminuida",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110113 Integridad de la piel",
+              "110115 Lesiones cutáneas"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Programar y ejecutar cambios de posición cada 2 horas, priorizando las zonas de mayor presión (sacro, talones, escápulas, codos).",
+              "Utilizar almohadas y cojines de espuma para mantener alineación corporal adecuada y reducir fricción y cizallamiento.",
+              "Registrar en la hoja de cuidados la hora, posición adoptada y respuesta del paciente tras cada cambio de posición.",
+              "Educar a la paciente (si está orientada) y a los familiares sobre la importancia de los cambios de posición en la prevención de escaras.",
+              "Evaluar la piel en cada cambio postural, prestando atención a zonas enrojecidas o con pérdida de integridad, e informar hallazgos al equipo multidisciplinario."
+            ]
+          }
+        ]
+      }
+    ]
   }
+]
 ]
