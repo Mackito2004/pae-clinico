@@ -2773,5 +2773,502 @@
         ]
       }
     ]
+  }, {
+    "id": "PAE-012",
+    "titulo": "PAE en emergencia: TEC moderado y politraumatismo",
+    "patologia": "Traumatismo encéfalo craneano (TEC) moderado y politraumatismo",
+    "area": "Emergencia / Traumatología",
+    "perfilPaciente": "Adulto masculino de 39 años, procedente de Pardo Miguel (Rioja), con antecedente de serología VIH reactiva (caso anonimizado)",
+    "signosVitales": "PA 110/70 mmHg (noche 112/74 mmHg) · PAM 83–87 mmHg · FC 120 lpm (noche 115 lpm) · FR 30 rpm (noche 28 rpm) · T° 37.4 °C (pico 37.8 °C) · SpO₂ 97 % (FiO₂ 21 %) · Glasgow 11/15 · Hb 8.9 g/dL · Leucocitos 18 580/mm³ · Glucosa 171 mg/dL · Urea 33 mg/dL · Cr 1.29 mg/dL",
+    "resumen": "Paciente admitido en Emergencia por accidente de tránsito con pérdida transitoria de conciencia, herida frontal suturada, hematoma palpebral izquierdo, fracturas múltiples (radio, cúbito y tibia izquierdos), crisis convulsiva postraumática y VIH reactivo. Plan de cuidados enfocado en el control del dolor agudo, integridad cutánea, movilidad física, prevención de infecciones y prevención de lesiones por presión.",
+    "diagnosticosMedicos": [
+      "Traumatismo encéfalo craneano (TEC) moderado",
+      "Politraumatismo con múltiples fracturas (radio, cúbito y tibia izquierdos)",
+      "Estado postconvulsivo",
+      "Estado febril de origen a determinar",
+      "Serología reactiva para VIH"
+    ],
+    "palabrasClave": [
+      "emergencia",
+      "TEC",
+      "TEC moderado",
+      "traumatismo encefalocraneano",
+      "politraumatismo",
+      "fracturas",
+      "Glasgow",
+      "convulsion",
+      "VIH",
+      "manitol",
+      "fenitoina",
+      "cefazolina",
+      "enoxaparina",
+      "diazepam",
+      "paracetamol",
+      "dolor agudo",
+      "integridad cutanea",
+      "lesiones por presion"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Lesión tisular secundaria a fracturas múltiples y contusión craneal",
+        "evidenciadoPor": "Verbalización de dolor 7/10, expresión facial de molestia, dificultad para dormir y moverse",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Dolor referido"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Fomento de la comodidad física",
+            "actividades": [
+              "Valorar la localización, características, duración, intensidad (EVA) y factores que agravan o alivian el dolor, cada 4 horas o ante cambios en el estado del paciente.",
+              "Administrar analgésicos prescritos (paracetamol EV) según protocolo, evaluando respuesta 30-60 minutos después.",
+              "Colocar en posición anatómicamente favorable (decúbito semilateral con soporte de extremidades afectadas) para evitar estímulos dolorosos mecánicos.",
+              "Aplicar medidas de confort ambiental (control de ruidos, luz, temperatura) que contribuyan a disminuir el umbral de percepción del dolor.",
+              "Educar al paciente sobre la importancia de comunicar el dolor oportunamente y explicar el plan analgésico institucional.",
+              "Coordinar con el equipo médico la reevaluación del esquema analgésico en caso de dolor no controlado o respuesta ineficaz."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00046",
+        "etiqueta": "Integridad de la piel comprometida",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Agentes mecánicos (trauma directo), sutura quirúrgica frontal, equimosis múltiples",
+        "evidenciadoPor": "Herida suturada, hematoma palpebral, equimosis en extremidades, piel inflamada en zonas de impacto",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "011102 Aproximación cutánea",
+              "021102 Aproximación de los bordes de la herida"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3590",
+            "intervencion": "Vigilancia de la piel",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "L Control de la piel/heridas",
+            "actividades": [
+              "Realizar inspección diaria de la piel, especialmente en zonas lesionadas (frente, rostro, brazos y miembros inferiores), así como en prominencias óseas y puntos de apoyo como sacro y talones.",
+              "Observar presencia de eritema, calor, exudado, mal olor o bordes irregulares en heridas traumáticas para identificar signos locales de infección.",
+              "Controlar el estado de apósitos y realizar cambio según indicación médica y protocolo del hospital, utilizando técnica estéril.",
+              "Verificar cada turno que las férulas, vendajes o dispositivos ortopédicos estén bien colocados y no ejerzan presión excesiva.",
+              "Mantener la piel seca y limpia, especialmente en zonas con riesgo de maceración o humedad por sudoración o secreciones.",
+              "Educar al paciente y familia sobre el cuidado de la piel y los signos de alarma a reportar al personal de salud."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad/reposo",
+        "clase": "2 Movilidad",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Alteración en la integridad musculoesquelética por politraumatismo",
+        "evidenciadoPor": "Limitación en la movilidad de MMSS y MMII, uso de férula, postración en cama",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "062108 Ambulación"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Evaluar la capacidad física y nivel de conciencia del paciente antes de cada intento de transferencia.",
+              "Asistir al paciente en la transferencia cama-silla utilizando técnicas seguras, movilización en bloque y ayudas mecánicas si están disponibles.",
+              "Colocar férulas y dispositivos de inmovilización de forma correcta antes de movilizar, para evitar desplazamientos de fracturas.",
+              "Realizar la transferencia en un entorno seguro, con frenos activados en cama y silla, barandas ajustadas y acompañamiento constante.",
+              "Fomentar la participación activa del paciente durante la transferencia, guiándolo con instrucciones claras y apoyo progresivo.",
+              "Registrar la tolerancia del paciente a cada traslado (dolor, fatiga, mareo), y comunicar al equipo si presenta complicaciones o regresión en la movilidad."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Herida abierta, inmunocompromiso por VIH, presencia de vía periférica, estado postraumático",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1902",
+            "resultado": "Control del riesgo de infección",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "T Control del riesgo",
+            "indicadores": [
+              "031902 Reconoce factores de riesgo",
+              "051902 Desarrolla estrategias de control del riesgo"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos antes y después de cada contacto con el paciente o con material contaminado.",
+              "Evaluar el sitio de la herida frontal y el catéter periférico cada turno para identificar signos locales de infección como enrojecimiento, calor, dolor, secreción o edema.",
+              "Aplicar técnica aséptica estricta durante el cambio de apósitos, administración de medicación intravenosa y manipulación de la vía periférica.",
+              "Monitorear temperatura corporal cada 4 horas y documentar presencia de fiebre u otros signos sistémicos como escalofríos o sudoración nocturna.",
+              "Garantizar el cumplimiento de la terapia antibiótica prescrita (cefazolina 1 g EV cada 8 h) y vigilar efectos adversos.",
+              "Educar al paciente y a su familia sobre la importancia del lavado de manos, cuidado de heridas y signos de alarma a reportar (pus, fiebre, dolor)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00304",
+        "etiqueta": "Riesgo de lesión por presión en adultos",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Postración prolongada, inmovilidad de miembros inferiores, disminución de la sensibilidad por dolor, alteración del nivel de conciencia",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110113 Integridad de la piel",
+              "110115 Lesiones cutáneas"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Reubicar al paciente en la cama cada 2 horas, alternando las posiciones laterales y semifowler, respetando las zonas de fractura e inmovilización.",
+              "Utilizar almohadas, toallas dobladas y protectores blandos para proteger las zonas de riesgo como sacro, talones, codos y omóplatos durante el posicionamiento.",
+              "Evaluar integridad de la piel antes y después de cada cambio de posición para identificar enrojecimiento, calor o pérdida de integridad epidérmica.",
+              "Coordinar con el equipo de enfermería el cronograma de rotación postural, registrando cada posición adoptada y tiempo de permanencia.",
+              "Instruir al paciente (si está consciente) sobre la importancia del cambio de posición y solicitar su participación activa si la condición lo permite.",
+              "Vigilar la respuesta del paciente al cambio postural (dolor, mareo, malestar) y adaptar la frecuencia de movimientos según tolerancia clínica."
+            ]
+          }
+        ]
+      }
+    ]
+  }, {
+    "id": "PAE-013",
+    "titulo": "PAE en emergencia: posoperatorio de hernioplastía inguinal bilateral",
+    "patologia": "Hernia inguinal bilateral (posoperatorio inmediato – día 1)",
+    "area": "Emergencia / Cirugía",
+    "perfilPaciente": "Adulto mayor masculino de 71 años, agricultor, procedente de Cajamarca/Rioja, con bradicardia sinusal basal compensada (caso anonimizado)",
+    "signosVitales": "PA 110/70 mmHg · PAM 83 mmHg · FC 55–60 lpm (bradicardia sinusal basal) · FR 18–20 rpm · T° 36 °C · SpO₂ 95–97 % (FiO₂ 21 %) · Glasgow 15/15 · Leucocitos 9.46 ×10⁹/L · Plaquetas 144 ×10⁹/L · Hb 14.6 g/dL",
+    "resumen": "Paciente adulto mayor que acude a Emergencia un día después de una hernioplastía bilateral por dolor inguinal intenso (EVA 6/10), ansiedad por temor a complicaciones y limitación funcional. Plan de cuidados con 6 diagnósticos NANDA (reales, de riesgo y de bienestar) enfocados en el control del dolor, disminución de la ansiedad, prevención de infecciones y caídas, y educación para el autocuidado y adherencia terapéutica.",
+    "diagnosticosMedicos": [
+      "Hernia inguinal bilateral (CIE-10: K40.9)",
+      "Neuralgia inguinal bilateral",
+      "Postoperatorio de hernioplastía bilateral – Día 1",
+      "Dolor agudo posquirúrgico",
+      "Bradicardia sinusal compensada"
+    ],
+    "palabrasClave": [
+      "emergencia",
+      "cirugia",
+      "hernia inguinal",
+      "hernioplastia bilateral",
+      "postoperatorio",
+      "dolor agudo",
+      "ansiedad",
+      "infeccion",
+      "caidas",
+      "autocuidado",
+      "adherencia terapeutica",
+      "cefazolina",
+      "tramadol",
+      "metamizol",
+      "omeprazol",
+      "bradicardia sinusal"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Agente lesivo físico por procedimiento quirúrgico reciente (hernioplastía bilateral)",
+        "evidenciadoPor": "Verbalización de dolor 6/10, facies de dolor, limitación de la movilidad, hipersensibilidad en región inguinal",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Intensidad del dolor referido",
+              "210206 Expresiones faciales de dolor"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Fomento de la comodidad física",
+            "actividades": [
+              "Valorar la intensidad, características y localización del dolor utilizando la escala numérica del 0 al 10 en cada turno.",
+              "Administrar analgésicos prescritos (tramadol y metamizol) según horario y evaluar la respuesta a los 30 minutos.",
+              "Colocar al paciente en una posición de confort semifowler o con leve flexión de caderas para disminuir la tensión en la zona inguinal.",
+              "Aplicar medidas no farmacológicas como respiración diafragmática guiada para reducir la percepción de dolor.",
+              "Favorecer un ambiente tranquilo, con mínima manipulación innecesaria, para evitar estímulos que aumenten la ansiedad y exacerben el dolor.",
+              "Enseñar al paciente a movilizarse lentamente y con apoyo para evitar incrementos bruscos del dolor en la zona operatoria."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00400",
+        "etiqueta": "Ansiedad",
+        "dominio": "9 Afrontamiento / tolerancia al estrés",
+        "clase": "2 Respuestas de afrontamiento",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Desconocimiento sobre cuidados posoperatorios, temor a complicaciones, falta de información sobre recuperación",
+        "evidenciadoPor": "Verbaliza preocupación, refiere miedo a que la herida se abra, sueño fraccionado, inquietud, expresión facial de tensión",
+        "noc": [
+          {
+            "codigo": "1211",
+            "resultado": "Nivel de ansiedad",
+            "dominio": "3 Salud psicosocial",
+            "clase": "M Bienestar psicológico",
+            "indicadores": [
+              "121101 Inquietud",
+              "121104 Angustia"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5820",
+            "intervencion": "Disminución de la ansiedad",
+            "dominio": "3 Conductual",
+            "clase": "T Favorecimiento del confort psicológico",
+            "actividades": [
+              "Establecer una comunicación terapéutica con el paciente, permitiéndole expresar libremente sus temores sobre la herida y su recuperación.",
+              "Brindar información clara y sencilla sobre la evolución esperada del posoperatorio, signos normales y signos de alarma.",
+              "Mantener un ambiente tranquilo, con mínima estimulación sensorial durante la atención (ruido, interrupciones, manipulación innecesaria).",
+              "Enseñar y guiar técnicas de respiración lenta y profunda para favorecer la relajación.",
+              "Permanecer junto al paciente durante procedimientos o momentos de angustia, ofreciendo apoyo emocional y contacto visual constante.",
+              "Orientar al paciente sobre cómo movilizarse y manejar el dolor para disminuir el miedo a \"dañarse\" al moverse."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad / protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Herida quirúrgica reciente, eritema leve posoperatorio, presencia de catéter periférico, manipulación tisular por cirugía",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110101 Temperatura de la piel",
+              "110113 Integridad de la piel"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Evaluar cada turno la herida quirúrgica observando eritema, calor local, exudado o separación de bordes.",
+              "Realizar higiene de manos antes y después de manipular la herida o el catéter periférico.",
+              "Mantener el apósito quirúrgico limpio, seco y bien fijado; realizar cambio de apósito según protocolo o si se humedece.",
+              "Vigilar el sitio de inserción del catéter periférico, evaluando signos de flebitis como enrojecimiento, dolor o endurecimiento.",
+              "Mantener técnica aséptica estricta durante curaciones, aplicación de medicamentos EV y manipulación del catéter.",
+              "Educar al paciente sobre no manipular la herida ni retirar el apósito por su cuenta, explicando riesgos de contaminación."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00303",
+        "etiqueta": "Riesgo de caídas en adultos",
+        "dominio": "11 Seguridad / protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Dolor inguinal que limita la marcha, inseguridad al caminar, edad avanzada, miedo a caer, movilidad disminuida por procedimiento quirúrgico",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1909",
+            "resultado": "Conducta de prevención de caídas",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "HH Seguridad",
+            "indicadores": [
+              "190923 Pide ayuda"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6490",
+            "intervencion": "Prevención de caídas",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Ofrecer apoyo físico durante la deambulación, enseñando puntos de apoyo y verificando la estabilidad de la marcha.",
+              "Verificar la comprensión del paciente sobre el riesgo de caída y reforzar que solicite ayuda antes de levantarse.",
+              "Mantener las barandas elevadas cuando permanezca en cama y asegurar un entorno libre de obstáculos.",
+              "Instruir al paciente sobre cómo levantarse lentamente y movilizarse sin generar tensión excesiva en la región inguinal."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00293",
+        "etiqueta": "Disposición para el manejo mejorado de la salud",
+        "dominio": "1 Promoción de la salud",
+        "clase": "2 Gestión de la salud",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Motivación para mejorar su estado de salud y prevenir complicaciones posoperatorias",
+        "evidenciadoPor": "Verbaliza interés por aprender sobre cuidados, tratamiento y signos de alarma",
+        "noc": [
+          {
+            "codigo": "3124",
+            "resultado": "Automanejo: herida",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "FF Manejo de la salud",
+            "indicadores": [
+              "312401 Identifica el tipo de herida y los riesgos asociados",
+              "312405 Utiliza estrategias de control del dolor"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5602",
+            "intervencion": "Enseñanza: proceso de enfermedad",
+            "dominio": "3 Conductual",
+            "clase": "S Educación para la salud",
+            "actividades": [
+              "Explicar al paciente, mediante un lenguaje sencillo, qué es una herida quirúrgica, su proceso normal de cicatrización y los riesgos de infección.",
+              "Enseñar al paciente a identificar signos de alarma en la herida (aumento de dolor, calor, exudado purulento, fiebre).",
+              "Mostrar al paciente cómo proteger la herida durante los movimientos, evitando tensiones en la zona inguinal y manteniendo el apósito limpio y seco.",
+              "Instruir al paciente sobre el uso correcto de sus analgésicos y cómo coordinar su toma para facilitar la movilización sin dolor excesivo.",
+              "Enseñar técnicas sencillas de control del dolor (respiración diafragmática, movimientos lentos, evitar esfuerzos bruscos).",
+              "Reforzar la importancia de cumplir el tratamiento prescrito (antibiótico, analgésicos, reposo relativo) y de asistir a controles posoperatorios."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00162",
+        "etiqueta": "Disposición para la mejora del manejo del régimen terapéutico",
+        "dominio": "1 Promoción de la salud",
+        "clase": "2 Gestión de la salud",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Intención expresada de adherirse al tratamiento posoperatorio",
+        "evidenciadoPor": "Verbalización de compromiso con las indicaciones, deseo de evitar complicaciones y disposición a realizar autocuidados",
+        "noc": [
+          {
+            "codigo": "1623",
+            "resultado": "Conducta de adherencia: medicación prescrita",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "Q Conducta de salud",
+            "indicadores": [
+              "162303 Informa al profesional sanitario de todas las medicaciones que toma a diario",
+              "162304 Toma toda la medicación en los intervalos prescritos",
+              "162305 Toma la dosis correcta"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5616",
+            "intervencion": "Enseñanza: medicamentos prescritos",
+            "dominio": "3 Conductual",
+            "clase": "S Educación para la salud",
+            "actividades": [
+              "Explicar al paciente el nombre, dosis y horario de cada medicamento indicado (tramadol, metamizol, cefazolina, omeprazol), usando un lenguaje claro y adaptado a su nivel de comprensión.",
+              "Enseñar la importancia de cumplir estrictamente los intervalos de administración para mantener niveles terapéuticos adecuados.",
+              "Verificar mediante retroalimentación que el paciente comprenda la función de cada medicamento y su propósito en el posoperatorio.",
+              "Orientar al paciente sobre los posibles efectos adversos de sus medicamentos (náuseas, mareos, somnolencia con tramadol; irritación gástrica con metamizol) y cómo reconocerlos.",
+              "Indicar al paciente que no debe suspender el antibiótico (cefazolina) antes del tiempo indicado, aunque se sienta mejor.",
+              "Reforzar la importancia de informar al personal de salud sobre cualquier medicamento adicional que utilice en casa (analgésicos, hierbas, suplementos)."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
