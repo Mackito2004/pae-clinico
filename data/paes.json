@@ -1675,5 +1675,158 @@
         ]
       }
     ]
+  }, {
+    "id": "PAE-008",
+    "titulo": "PAE en atención inmediata del recién nacido a término",
+    "patologia": "Atención inmediata del recién nacido a término (RNAT)",
+    "area": "Neonatología / AIRN",
+    "perfilPaciente": "Recién nacido femenino a término (39 semanas por Capurro, AEG), peso 3080 g, producto de parto eutócico, APGAR 9/9 (caso anonimizado)",
+    "signosVitales": "T° 36.7 °C · FR 48 rpm · FC 146 lpm · SpO₂ 96 % · APGAR 9 al minuto y 9 a los 5 minutos",
+    "resumen": "Recién nacido a término con adecuada adaptación extrauterina, piel rosada y reflejos primitivos conservados. Plan de cuidados preventivo enfocado en termorregulación, prevención de hemorragias y protección contra infecciones según la NTS N.° 214-MINSA/DGIESP-2024.",
+    "diagnosticosMedicos": [
+      "Recién nacido a término (RNAT) adecuado para la edad gestacional (AEG)",
+      "Parto eutócico sin complicaciones",
+      "Atención inmediata neonatal"
+    ],
+    "palabrasClave": [
+      "AIRN",
+      "neonatologia",
+      "recien nacido",
+      "RNAT",
+      "parto eutocico",
+      "APGAR",
+      "Capurro",
+      "termorregulacion",
+      "hipotermia neonatal",
+      "vitamina K",
+      "fitomenadiona",
+      "cordon umbilical",
+      "BCG",
+      "Hepatitis B",
+      "tetraciclina oftalmica",
+      "NTS 214",
+      "MINSA"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00476",
+        "etiqueta": "Riesgo de disminución de la temperatura corporal neonatal",
+        "dominio": "11 Seguridad/protección",
+        "clase": "6 Termorregulación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Inmadurez de los mecanismos de termorregulación propios del periodo neonatal, exposición al ambiente extrauterino posterior al nacimiento y superficie corporal proporcionalmente mayor en relación con el peso",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0801",
+            "resultado": "Termorregulación: neonato",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Regulación metabólica (II)",
+            "indicadores": [
+              "080116 Inestabilidad térmica",
+              "080118 Hipotermia"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3910",
+            "intervencion": "Regulación de la temperatura: recién nacido",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "M Termorregulación",
+            "actividades": [
+              "Mantener al recién nacido inmediatamente después del nacimiento en un ambiente térmico neutro, evitando corrientes de aire y exposición innecesaria al frío.",
+              "Realizar secado inmediato y completo del recién nacido con paños tibios, retirando la humedad corporal y cambiando las telas húmedas por secas.",
+              "Colocar gorro de algodón seco y limpio al recién nacido inmediatamente después del secado.",
+              "Promover y mantener el contacto piel a piel precoz entre la madre y el recién nacido, siempre que la condición clínica lo permita.",
+              "Controlar y registrar la temperatura axilar del recién nacido de forma periódica durante la atención inmediata y las primeras horas de vida.",
+              "Educar a la madre sobre la importancia del abrigo adecuado del recién nacido y la prevención de la exposición al frío durante las primeras horas de vida."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00374",
+        "etiqueta": "Riesgo de hemorragia",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Transición fisiológica del sistema de coagulación neonatal, adaptación circulatoria posnatal y presencia de cordón umbilical recientemente seccionado",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0413",
+            "resultado": "Severidad de la pérdida de sangre",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "041305 Hematemesis",
+              "041308 Hemorragia",
+              "041313 Palidez de piel y mucosas"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4010",
+            "intervencion": "Prevención de hemorragias",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Valorar de forma sistemática el estado del cordón umbilical, observando presencia de sangrado, humedad persistente, desprendimiento precoz o signos de sangrado activo.",
+              "Verificar la adecuada ligadura y pinzamiento del cordón umbilical, asegurando que se mantenga seco, limpio y sin tracción innecesaria.",
+              "Controlar periódicamente signos clínicos de pérdida sanguínea, tales como palidez de piel y mucosas, cambios en la coloración, disminución de la perfusión periférica o alteraciones en la frecuencia cardíaca.",
+              "Administrar vitamina K (fitomenadiona 1 mg IM, dosis única) según protocolo institucional vigente, garantizando la dosis y vía adecuadas para el recién nacido.",
+              "Vigilar la presencia de sangrados externos o internos, incluyendo vómitos con contenido hemático, sangrado por mucosas o equimosis no habituales.",
+              "Educar a la madre sobre el cuidado del cordón umbilical, signos de alarma de sangrado y la importancia de no manipularlo innecesariamente."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Inmadurez del sistema inmunológico neonatal, exposición a microorganismos del entorno hospitalario y presencia de puerta de entrada a través del cordón umbilical",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Respuesta inmune (H)",
+            "indicadores": [
+              "070203 Función gastrointestinal",
+              "070208 Integridad de la piel",
+              "070221 Detección de infecciones"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos rigurosa antes y después de cada contacto con el recién nacido, utilizando técnica correcta según protocolos institucionales.",
+              "Mantener el cuidado del cordón umbilical limpio y seco, evitando la aplicación de sustancias no indicadas y observando signos de infección local.",
+              "Administrar profilaxis oftálmica neonatal mediante la aplicación de tetraciclina oftálmica en cada ojo dentro de la primera hora de vida.",
+              "Promover el inicio temprano de la lactancia materna exclusiva, siempre que la condición clínica del recién nacido lo permita.",
+              "Administrar las inmunizaciones correspondientes al recién nacido según esquema nacional vigente: vacuna BCG por vía intradérmica y vacuna contra la Hepatitis B por vía intramuscular, dentro de las primeras 24 horas de vida.",
+              "Educar a la madre sobre los signos de alarma de infección neonatal, tales como fiebre, rechazo del alimento, letargo, cambios en la coloración de la piel o secreción umbilical."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
