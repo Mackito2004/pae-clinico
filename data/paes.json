@@ -1,0 +1,895 @@
+[
+  {
+    "id": "PAE-001",
+    "titulo": "PAE en adulto mayor con ACV isquémico",
+    "patologia": "Accidente cerebrovascular isquémico",
+    "area": "Emergencia / Medicina Interna",
+    "perfilPaciente": "Adulto mayor masculino de 92 años (caso anonimizado)",
+    "signosVitales": "PA 152/88 mmHg · FC 77 lpm · FR 24 rpm · T° 36.6 °C · SatO₂ 94 % con O₂ suplementario (máscara facial 3 L/min) · Glasgow aprox. 11/15",
+    "resumen": "Paciente con deterioro neurológico agudo, insuficiencia respiratoria, hemiplejía, uso de sonda vesical, riesgo infeccioso y dependencia total.",
+    "diagnosticosMedicos": [
+      "ACV isquémico masivo hemisférico derecho",
+      "Insuficiencia respiratoria aguda",
+      "Insuficiencia renal aguda",
+      "Insuficiencia cardíaca congestiva",
+      "Infección urinaria",
+      "Hipertensión arterial crónica"
+    ],
+    "palabrasClave": [
+      "ACV",
+      "ictus",
+      "stroke",
+      "hemiplejia",
+      "sonda vesical",
+      "oxigenoterapia",
+      "adulto mayor",
+      "insuficiencia respiratoria",
+      "ITU",
+      "infeccion urinaria",
+      "deterioro neurologico",
+      "emergencia",
+      "deshidratacion",
+      "nutricion",
+      "ulceras por presion",
+      "caidas"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00030",
+        "etiqueta": "Deterioro del intercambio gaseoso",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "4 Función respiratoria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración en la relación ventilación/perfusión secundaria a congestión alveolar por insuficiencia cardíaca izquierda",
+        "evidenciadoPor": "Hipoxemia (SpO₂ 92–94 %), uso de oxígeno suplementario, crépitos bilaterales, FR 24 rpm",
+        "noc": [
+          {
+            "codigo": "0402",
+            "resultado": "Función respiratoria: intercambio gaseoso",
+            "dominio": "2 Salud fisiológica",
+            "clase": "E Cardiopulmonar",
+            "indicadores": [
+              "040211 Saturación de oxígeno"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3350",
+            "intervencion": "Monitorización respiratoria",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Valorar la frecuencia, ritmo, profundidad y esfuerzo respiratorio cada 4 horas y ante cualquier cambio clínico.",
+              "Registrar la saturación de oxígeno mediante pulsioximetría continua o intermitente según indicación médica y tolerancia del paciente.",
+              "Vigilar la presencia de sonidos respiratorios anormales (crépitos, sibilancias, roncos) mediante auscultación pulmonar cada turno.",
+              "Evaluar la eficacia de la oxigenoterapia administrada (tipo de dispositivo, flujo, ajuste del FiO₂) y registrar la respuesta del paciente.",
+              "Observar signos de hipoxia (cianosis, taquipnea, inquietud, uso de músculos accesorios) y reportar al equipo médico de forma inmediata.",
+              "Promover la movilización torácica pasiva (cambios de posición cada 2 h) y ejercicios respiratorios asistidos si está indicado."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00421",
+        "etiqueta": "Volumen de líquidos inadecuado",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Pérdida activa de líquidos por emesis y disminución de la ingesta oral",
+        "evidenciadoPor": "Mucosa oral seca, labios agrietados, signos clínicos de deshidratación leve y fluidoterapia instaurada",
+        "noc": [
+          {
+            "codigo": "0602",
+            "resultado": "Hidratación",
+            "dominio": "2 Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
+            "indicadores": [
+              "060230 Hidratación de la piel",
+              "060202 Membranas mucosas húmedas"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Evaluar los signos clínicos de deshidratación al inicio de cada turno (mucosa oral, turgencia cutánea, frecuencia cardíaca, llenado capilar).",
+              "Controlar y registrar estrictamente el balance hídrico cada 8 horas, anotando ingresos (EV, VO) y egresos (diuresis, vómitos, sudoración, heces).",
+              "Valorar el estado de perfusión periférica (coloración distal, temperatura, pulsos periféricos, llenado capilar) y signos de hipotensión postural.",
+              "Administrar líquidos intravenosos prescritos (SSN 0.9 %, Dextrosa 5 %) asegurando tipo, volumen y velocidad de infusión indicados, con control de goteo cada turno.",
+              "Evaluar el aspecto y volumen de la orina: color, claridad, cantidad y presencia de sedimento, informando si hay cambios.",
+              "Enseñar al cuidador la importancia de no administrar líquidos por vía oral si el paciente no está autorizado (por riesgo de broncoaspiración), y reportar signos de intolerancia digestiva."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "etiqueta": "Ingesta nutricional inadecuada",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Disfunción del sistema nervioso central que compromete el reflejo deglutorio y el nivel de conciencia",
+        "evidenciadoPor": "Inapetencia, restricción de vía oral, vómitos y soporte nutricional EV",
+        "noc": [
+          {
+            "codigo": "1008",
+            "resultado": "Estado nutricional: ingestión alimentaria y de líquidos",
+            "dominio": "2 Salud fisiológica",
+            "clase": "K Digestión y nutrición",
+            "indicadores": [
+              "100807 Ingesta oral de alimentos",
+              "100809 Ingesta oral de líquidos"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "intervencion": "Manejo de la nutrición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Valorar el estado nutricional actual mediante observación clínica (peso estimado, IMC, aspecto general, masa muscular) y antecedentes de apetito.",
+              "Verificar diariamente la indicación médica respecto al tipo de dieta y la vía de administración: oral, enteral o parenteral.",
+              "Vigilar signos de intolerancia oral: náuseas, vómitos, distensión abdominal, regurgitación o tos durante la ingesta.",
+              "Registrar el porcentaje de tolerancia de la dieta prescrita (cuando se reintroduzca) e informar si el paciente no ingiere ≥ 75 % de la porción.",
+              "Coordinar con nutrición clínica para el diseño de un plan dietético individualizado acorde al estado neurológico, renal y cardiaco del paciente.",
+              "Educar al familiar sobre la importancia de respetar la dieta indicada y no introducir alimentos sin autorización médica/enfermera."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00328",
+        "etiqueta": "Disminución de la capacidad de alimentación",
+        "dominio": "4 Actividad/reposo",
+        "clase": "5 Autocuidado",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Deterioro de las funciones motoras orales y disfunción del reflejo deglutorio por daño neurológico",
+        "evidenciadoPor": "Incapacidad para alimentarse por sí mismo, ausencia de coordinación bucofaríngea, dependencia completa del personal para la alimentación",
+        "noc": [
+          {
+            "codigo": "0303",
+            "resultado": "Conducta de autocuidado: comer",
+            "dominio": "1 Salud funcional",
+            "clase": "D Autocuidado",
+            "indicadores": [
+              "030328 Se lleva la comida a la boca",
+              "030329 Manipula la comida en la boca",
+              "030330 Mastica la comida"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1050",
+            "intervencion": "Alimentación",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Valorar el nivel de conciencia, reflejo nauseoso y capacidad de deglución antes de cada intento de administración oral.",
+              "Colocar al paciente en posición de Fowler alta (90°) durante la alimentación, y mantenerla al menos 30 minutos después.",
+              "Administrar los alimentos lentamente, en pequeñas cantidades, observando tolerancia (tos, arcadas, cambios en la voz).",
+              "Favorecer la alimentación por parte del personal de enfermería en caso de deterioro funcional severo, garantizando comodidad, dignidad y comunicación.",
+              "Registrar la cantidad exacta de alimento ingerido y cualquier signo de intolerancia durante y después de la administración.",
+              "Coordinar con el equipo de nutrición y medicina interna la evaluación de indicación de SNG si el paciente no logra cubrir al menos el 50 % de sus requerimientos por vía oral."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Interrupción de las barreras naturales de defensa por sondaje vesical y deterioro inmunológico asociado a edad avanzada y estado crítico",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070207 Temperatura corporal",
+              "070208 Integridad de la piel",
+              "070209 Integridad de las mucosas"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos rigurosa antes y después del contacto con el paciente o con dispositivos invasivos (sonda, VVP).",
+              "Vigilar el sitio de inserción de la vía venosa periférica y sonda vesical cada turno, buscando signos de inflamación, secreción, calor local o enrojecimiento.",
+              "Registrar diariamente la temperatura corporal y observar otros signos sistémicos de infección: taquicardia, cambios en el estado mental, leucocitosis.",
+              "Mantener técnicas asépticas estrictas durante la manipulación de dispositivos invasivos (sonda vesical, administración de medicamentos EV).",
+              "Promover el cambio de posición cada 2 horas para prevenir estasis, disminución de la perfusión y favorecer el drenaje pulmonar.",
+              "Educar al cuidador sobre signos de alerta de infección urinaria o respiratoria y la importancia de no manipular sondas o accesos sin supervisión del personal de salud."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00304",
+        "etiqueta": "Riesgo de lesión por presión en adultos",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Disminución de la perfusión tisular capilar y presión prolongada sobre prominencias óseas por inmovilidad total",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Cambiar de posición al paciente cada 2 horas, utilizando el protocolo institucional de rotación (decúbito supino, lateral izquierdo y derecho).",
+              "Evaluar la integridad de la piel en zonas de riesgo (sacro, trocánteres, talones, occipital, escápulas) durante cada rotación.",
+              "Utilizar superficies especiales para manejo de presión: colchón antiescaras, almohadas de posicionamiento, taloneras.",
+              "Registrar cada cambio de posición realizado en el formato clínico, incluyendo hora, posición adoptada y condición de la piel.",
+              "Educar al cuidador sobre la importancia del cambio postural regular y cómo colaborar bajo supervisión en los cambios si el paciente es crónico.",
+              "Vigilar signos de mal posicionamiento: contracturas, hiperextensión de articulaciones o presión directa sobre dispositivos médicos (sonda, VVP)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00303",
+        "etiqueta": "Riesgo de caídas en adultos",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Alteración del estado cognitivo y déficit de control motor voluntario secundario a lesión cerebral isquémica",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1909",
+            "resultado": "Conducta de prevención de caídas",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "HH Seguridad",
+            "indicadores": [
+              "190923 Pide ayuda"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6490",
+            "intervencion": "Prevención de caídas",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Aplicar la escala de riesgo de caídas institucional (por ejemplo, Morse, STRATIFY) al ingreso y reevaluar ante cualquier cambio clínico.",
+              "Asegurar que el paciente permanezca con barandas elevadas en cama, y con el timbre de llamada al alcance visual y funcional.",
+              "Mantener al paciente en una cama en posición baja, con freno de ruedas activado y calzado antideslizante si se encuentra en proceso de rehabilitación motora.",
+              "Realizar rondas de vigilancia frecuente (cada 1–2 horas) para anticiparse a necesidades básicas (eliminación, sed, incomodidad) que podrían motivar intentos de movilización autónoma.",
+              "Colocar cartel visible en la cabecera con el rótulo \"Paciente con riesgo de caída\" e informar al equipo multidisciplinario sobre el riesgo.",
+              "Educar al familiar/cuidador sobre la importancia de no movilizar al paciente sin supervisión del personal y cómo solicitar asistencia inmediata."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad/reposo",
+        "clase": "2 Actividad/ejercicio",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Interrupción de la transmisión neuromuscular por lesión isquémica cerebral hemisférica derecha",
+        "evidenciadoPor": "Hemiplejía derecha, inmovilidad total, dependencia en cama",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "020801 Mantenimiento del equilibrio",
+              "020816 Fuerza de la pierna derecha",
+              "020817 Fuerza de la pierna izquierda"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Valorar diariamente el grado de movilidad activa y pasiva, fuerza muscular y nivel de asistencia requerido para realizar transferencias.",
+              "Realizar transferencias cama–silla o cama–camilla con asistencia de 1 o 2 personas según protocolo, asegurando técnicas ergonómicas y seguridad del paciente.",
+              "Utilizar dispositivos de apoyo cuando estén indicados: tabla de transferencia, cinturón de marcha o elevadores mecánicos, si el hospital los posee.",
+              "Fomentar la participación activa del paciente en cada fase de la transferencia, brindando instrucciones claras y adaptadas a su nivel cognitivo.",
+              "Registrar el tipo de asistencia requerida (total, parcial, supervisión) y las reacciones del paciente frente a los ejercicios de movilidad.",
+              "Coordinar con el servicio de fisioterapia para la inclusión del paciente en un plan de rehabilitación motora progresiva."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00204",
+        "etiqueta": "Perfusión tisular periférica ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Disminución del gasto cardíaco secundario a disfunción ventricular izquierda",
+        "evidenciadoPor": "Palidez distal, llenado capilar prolongado, edema en miembros inferiores",
+        "noc": [
+          {
+            "codigo": "0422",
+            "resultado": "Perfusión tisular",
+            "dominio": "2 Salud fisiológica",
+            "clase": "E Cardiopulmonar",
+            "indicadores": [
+              "042209 Flujo sanguíneo a través de los vasos periféricos"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4040",
+            "intervencion": "Cuidados cardíacos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Monitorizar signos vitales cada 4 horas: presión arterial, frecuencia cardíaca, frecuencia respiratoria y saturación de oxígeno.",
+              "Observar y registrar signos clínicos de hipoperfusión periférica: palidez, cianosis distal, llenado capilar > 3 segundos, piel fría y sudorosa.",
+              "Controlar estrictamente el balance hídrico: ingresos y egresos cada turno, incluyendo pérdidas insensibles estimadas.",
+              "Colocar al paciente en posición semi-Fowler para mejorar el retorno venoso y reducir la presión intratorácica.",
+              "Observar signos de intolerancia al esfuerzo o actividad: disnea, fatiga, diaforesis, taquicardia al menor esfuerzo.",
+              "Administrar medicamentos cardiovasculares prescritos (diuréticos, IECA, beta bloqueadores) y vigilar su efecto clínico en el paciente."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00337",
+        "etiqueta": "Patrón de sueño ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "1 Sueño/reposo",
+        "prioridad": "Baja",
+        "estado": "completo",
+        "relacionadoCon": "Alteración del sistema reticular activador ascendente y desorganización de los ciclos circadianos por daño neurológico central",
+        "evidenciadoPor": "Sueño fragmentado, somnolencia diurna y observación clínica de descanso no reparador",
+        "noc": [
+          {
+            "codigo": "0004",
+            "resultado": "Sueño",
+            "dominio": "1 Salud funcional",
+            "clase": "A Mantenimiento de la energía",
+            "indicadores": [
+              "000403 Patrón de sueño",
+              "000404 Calidad del sueño",
+              "000405 Eficacia del sueño"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1850",
+            "intervencion": "Mejora del sueño",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "F Facilitación del autocuidado",
+            "actividades": [
+              "Establecer un horario fijo para actividades nocturnas (cambio de pañal, toma de signos, medicación) con el objetivo de minimizar interrupciones del sueño.",
+              "Disminuir al mínimo los estímulos ambientales en horario nocturno: reducir el nivel de iluminación, evitar ruidos y mantener un entorno tranquilo.",
+              "Fomentar rutinas predecibles al atardecer: higiene, ropa de cama limpia, posición cómoda, para preparar al paciente física y mentalmente para el descanso.",
+              "Evaluar causas que interfieran con el sueño: dolor no controlado, ansiedad, disnea, nicturia o prurito, y resolverlas antes de la noche.",
+              "Brindar técnicas no farmacológicas de relajación: respiración lenta, música suave o contacto verbal tranquilizador si el paciente está ansioso o inquieto.",
+              "Registrar la calidad del sueño reportada por el paciente y/u observada durante el turno (interrupciones, tiempo dormido, inquietud motora)."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-002",
+    "titulo": "PAE en paciente pediátrica con crisis asmática",
+    "patologia": "Síndrome de distrés respiratorio / crisis asmática",
+    "area": "Pediatría",
+    "perfilPaciente": "Paciente pediátrica femenina de 10 años, peso 29.5 kg, talla 134 cm (caso anonimizado)",
+    "signosVitales": "FC 142 lpm · FR 42 rpm · T° 36.8 °C · SpO₂ 91 % · Glasgow 15/15 · llenado capilar <2 s",
+    "resumen": "Paciente escolar con tres días de síntomas progresivos, dificultad respiratoria, vómitos, palidez +/+++, murmullo vesicular disminuido y rechazo a la alimentación.",
+    "diagnosticosMedicos": [
+      "Síndrome de distrés respiratorio",
+      "Crisis asmática"
+    ],
+    "palabrasClave": [
+      "asma",
+      "crisis asmatica",
+      "pediatria",
+      "dificultad respiratoria",
+      "disnea",
+      "salbutamol",
+      "bromuro de ipratropio",
+      "dexametasona",
+      "nebulizacion",
+      "vomitos"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00436",
+        "etiqueta": "Comportamientos parentales comprometidos",
+        "dominio": "7 Rol/relaciones",
+        "clase": "1 Roles de cuidador(a)",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Conocimientos inadecuados sobre la evolución y manejo de la enfermedad respiratoria aguda",
+        "evidenciadoPor": "Demora en la búsqueda de atención médica tras tres días de síntomas progresivos y expresión de preocupación de la madre frente al estado clínico actual",
+        "noc": [
+          {
+            "codigo": "2211",
+            "resultado": "Desempeño del rol de padres",
+            "dominio": "Salud familiar (VI)",
+            "clase": "Ser padre (DD)",
+            "indicadores": [
+              "221130 Proporciona atención sanitaria preventiva",
+              "221108 Utiliza recursos comunitarios"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "8300",
+            "intervencion": "Favorecimiento del rol parental",
+            "dominio": "5 – Familia",
+            "clase": "Z – Cuidados de crianza",
+            "actividades": [
+              "Evaluar los conocimientos de la madre sobre el proceso asmático, signos de alarma y cuidados domiciliarios.",
+              "Proporcionar educación personalizada en lenguaje claro sobre la enfermedad, su tratamiento y medidas de prevención en casa.",
+              "Fomentar la participación activa de la madre en los cuidados durante la hospitalización (ej. acompañar en la administración de inhaladores).",
+              "Brindar apoyo emocional a la madre, validando sus preocupaciones y reforzando sus capacidades como cuidadora.",
+              "Proporcionar material visual o impreso sencillo sobre el manejo del asma pediátrica y cuidados postcrisis."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Exposición a procedimientos invasivos (nebulizaciones frecuentes, administración endovenosa de fármacos), uso de corticosteroides inmunosupresores y presencia de vómitos que comprometen la integridad de mucosas",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Respuesta inmune (H)",
+            "indicadores": [
+              "070207 Temperatura corporal",
+              "070203 Función gastrointestinal"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 – Seguridad",
+            "clase": "V – Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos rigurosa antes y después del contacto con la paciente y su entorno inmediato.",
+              "Vigilar signos clínicos tempranos de infección como fiebre, cambios en el color de las secreciones respiratorias, eritemas o edema.",
+              "Asegurar que los dispositivos utilizados (inhaladores, nebulizadores, vías venosas) estén correctamente desinfectados y con técnica aséptica.",
+              "Limitar el número de personas que ingresan a la unidad de hospitalización y reforzar el uso adecuado de mascarillas.",
+              "Educar a la madre sobre los cuidados para prevenir infecciones durante y después de la hospitalización (higiene respiratoria, manejo de secreciones)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00380",
+        "etiqueta": "Confort físico deteriorado",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Disnea intensa secundaria a obstrucción bronquial y sintomatología gastrointestinal asociada (náuseas y vómitos)",
+        "evidenciadoPor": "Expresión facial de disconfort, palidez, rechazo a la alimentación y verbalización de malestar por parte de la madre",
+        "noc": [
+          {
+            "codigo": "1212",
+            "resultado": "Nivel de estrés",
+            "dominio": "Salud psicosocial (III)",
+            "clase": "Bienestar psicológico (M)",
+            "indicadores": [
+              "121213 Inquietud"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6482",
+            "intervencion": "Manejo del confort",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Valorar el grado de incomodidad física de la paciente utilizando una escala pediátrica de confort o expresión facial.",
+              "Ubicar a la paciente en posición semifowler para facilitar la expansión torácica y disminuir el trabajo respiratorio.",
+              "Ofrecer higiene corporal regular y cambios de ropa para aumentar el confort general y disminuir el disconfort por sudoración.",
+              "Crear un ambiente tranquilo, con mínima estimulación, y permitir la compañía de la madre para favorecer el descanso.",
+              "Administrar líquidos en pequeños volúmenes si está permitido médicamente, y controlar el rechazo alimentario progresivamente."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-003",
+    "titulo": "PAE en lactante con distrés respiratorio (SDRA)",
+    "patologia": "Síndrome de distrés respiratorio agudo",
+    "area": "Pediatría",
+    "perfilPaciente": "Lactante masculino de 6 meses, peso 7 kg (caso anonimizado)",
+    "signosVitales": "FR 60 rpm · T° 38.7 °C · SpO₂ 88 % con O₂ a 8 L/min por mascarilla con bolsa de reservorio",
+    "resumen": "Lactante con polipnea, cianosis distal, aleteo nasal, tiraje subcostal moderado, fiebre e incapacidad para lactar con deshidratación leve.",
+    "diagnosticosMedicos": [
+      "Síndrome de distrés respiratorio agudo (SDRA)",
+      "Deshidratación leve"
+    ],
+    "palabrasClave": [
+      "SDRA",
+      "lactante",
+      "pediatria",
+      "distres respiratorio",
+      "cianosis",
+      "aleteo nasal",
+      "tiraje subcostal",
+      "fiebre",
+      "hipertermia",
+      "oxigenoterapia",
+      "polipnea"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00032",
+        "etiqueta": "Patrón de respiración ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Obstrucción de las vías respiratorias y alteración de la relación ventilación/perfusión",
+        "evidenciadoPor": "Polipnea, aleteo nasal y tiraje subcostal moderado",
+        "noc": [
+          {
+            "codigo": "0415",
+            "resultado": "Función respiratoria",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "041502 Ritmo respiratorio",
+              "041503 Profundidad de la inspiración"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3140",
+            "intervencion": "Manejo de la vía aérea",
+            "actividades": [
+              "Colocar al lactante en posición de semi-Fowler para facilitar la expansión pulmonar.",
+              "Aspirar secreciones según necesidad para mantener la permeabilidad de la vía aérea.",
+              "Vigilar signos de fatiga respiratoria (tiraje intercostal, aleteo nasal, uso de músculos accesorios).",
+              "Administrar oxígeno suplementario según protocolo hospitalario y prescripción médica.",
+              "Monitorizar la saturación de oxígeno de forma continua con pulsioxímetro."
+            ]
+          },
+          {
+            "codigo": "3320",
+            "intervencion": "Oxigenoterapia",
+            "actividades": [
+              "Verificar el correcto funcionamiento y ajuste de la mascarilla con bolsa de reservorio.",
+              "Administrar oxígeno humidificado para evitar la sequedad de las vías respiratorias.",
+              "Controlar la eficacia de la oxigenoterapia observando cambios en el color de la piel y mucosas.",
+              "Ajustar el flujo de oxígeno según la respuesta clínica y las órdenes médicas.",
+              "Educar a la madre sobre los signos de hipoxemia y la importancia del uso continuo del oxígeno."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00007",
+        "etiqueta": "Hipertermia",
+        "dominio": "11 Seguridad/protección",
+        "clase": "6 Termorregulación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Proceso infeccioso y respuesta inflamatoria sistémica",
+        "evidenciadoPor": "Temperatura corporal de 38.7 °C y piel caliente",
+        "noc": [
+          {
+            "codigo": "0800",
+            "resultado": "Termorregulación",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Regulación metabólica (I)",
+            "indicadores": [
+              "080019 Hipertermia"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3900",
+            "intervencion": "Regulación de la temperatura",
+            "actividades": [
+              "Monitorizar temperatura cada 2–4 horas.",
+              "Aplicar medios físicos para reducción de temperatura si temperatura >39 °C (pañitos húmedos).",
+              "Administrar antipiréticos según indicación médica (ej. paracetamol).",
+              "Promover el uso de ropa ligera y ambiente fresco.",
+              "Favorecer la ingesta de líquidos si fuera posible (considerar vía EV)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00030",
+        "etiqueta": "Intercambio de gases deteriorado",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "4 Función respiratoria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Desequilibrio en la ventilación/perfusión e inflamación pulmonar",
+        "evidenciadoPor": "Saturación de oxígeno del 88 % y cianosis distal",
+        "noc": [
+          {
+            "codigo": "0402",
+            "resultado": "Función respiratoria: intercambio gaseoso",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "040211 Saturación de oxígeno",
+              "040206 Cianosis"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3350",
+            "intervencion": "Monitorización respiratoria",
+            "actividades": [
+              "Evaluar patrón respiratorio (profundidad, ritmo, esfuerzo).",
+              "Vigilar saturación de oxígeno mediante pulsioxímetro.",
+              "Observar signos de cianosis o hipoxemia.",
+              "Evaluar respuesta a la oxigenoterapia.",
+              "Comunicar cambios respiratorios importantes al equipo médico."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Inmunidad inmadura y procedimientos invasivos (vía venosa, oxigenoterapia)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1924",
+            "resultado": "Control del riesgo: proceso infeccioso",
+            "dominio": "Conocimiento y conducta de salud (IV)",
+            "clase": "Control del riesgo (T)",
+            "indicadores": [
+              "192411 Mantiene un entorno limpio",
+              "192415 Practica la desinfección de manos"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "actividades": [
+              "Aplicar medidas de aislamiento según protocolo.",
+              "Mantener técnica aséptica durante procedimientos invasivos.",
+              "Vigilar signos y síntomas de infección en el sitio de acceso venoso y respiratorio.",
+              "Promover higiene de manos a visitantes y equipo de salud.",
+              "Cambiar dispositivos de terapia respiratoria conforme al protocolo institucional."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-004",
+    "titulo": "PAE en paciente pediátrico con estatus epiléptico no convulsivo",
+    "patologia": "Estatus epiléptico no convulsivo",
+    "area": "Pediatría",
+    "perfilPaciente": "Paciente pediátrico, peso 45 kg (caso anonimizado)",
+    "signosVitales": "Balance hídrico 12 h: ingresos 320 ml · egresos 478 ml · balance −158 ml (SC 1.39 m²)",
+    "resumen": "Paciente con actividad cerebral desorganizada en EEG, estado de coma reversible, dependencia total para ABVD, dificultad para deglutir y riesgo de aspiración.",
+    "diagnosticosMedicos": [
+      "Estatus epiléptico no convulsivo",
+      "Traumatismo craneal por caída"
+    ],
+    "palabrasClave": [
+      "estatus epileptico",
+      "epilepsia",
+      "convulsiones",
+      "pediatria",
+      "coma",
+      "deglucion",
+      "disfagia",
+      "movilidad",
+      "neurologico",
+      "traumatismo craneal",
+      "aspiracion"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00204",
+        "etiqueta": "Perfusión tisular periférica ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Estatus epiléptico no convulsivo, actividad cerebral desorganizada en EEG, lentificación difusa y traumatismo craneal por caída",
+        "evidenciadoPor": "Estado de coma reversible, ausencia de retorno al estado basal, alteración del nivel de conciencia y dependencia total para ABVD",
+        "noc": [
+          {
+            "codigo": "0406",
+            "resultado": "Perfusión tisular: cerebral",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "040602 Presión intracraneal",
+              "040624 Bradicardia",
+              "040619 Disminución del nivel de conciencia"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "2550",
+            "intervencion": "Favorecimiento de la perfusión cerebral",
+            "dominio": "2. Fisiológico: complejo",
+            "clase": "I. Manejo neurológico",
+            "actividades": [
+              "Monitorizar el nivel de conciencia cada hora utilizando la Escala de Glasgow pediátrica.",
+              "Controlar signos vitales cada hora, con énfasis en bradicardia y presión arterial.",
+              "Mantener la cabecera elevada 30°–45° para optimizar el retorno venoso cerebral.",
+              "Vigilar y mantener la normoglucemia mediante control capilar según indicación médica.",
+              "Verificar permeabilidad de la vía intravenosa y perfusión continua de soluciones según prescripción.",
+              "Minimizar estímulos externos (ruido, luz e intervenciones innecesarias) para evitar aumentos de la presión intracraneal."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad/reposo",
+        "clase": "2 Movilidad",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Estado neurológico alterado, secuelas del estatus epiléptico, retraso mental moderado, debilidad y postura tónica durante crisis",
+        "evidenciadoPor": "Incapacidad para realizar movimientos adecuados, dependencia total, dificultad para el control postural y caídas relacionadas a crisis",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "062108 Ambulación"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1. Fisiológico: básico",
+            "clase": "C. Manejo de la inmovilidad",
+            "actividades": [
+              "Asistir al paciente en los cambios de posición cada 2 horas, manteniendo alineación corporal durante todo el movimiento.",
+              "Utilizar técnicas de movilización segura (arrastre, apoyo manual, tabla de transferencia) para trasladar al paciente de la cama a la silla.",
+              "Colocar dispositivos de soporte (almohadas, cuñas, rollos) para mantener posturas funcionales que eviten contracturas.",
+              "Ayudar al paciente a realizar movimientos pasivos y luego activos asistidos de extremidades superiores e inferiores, según tolerancia.",
+              "Asegurar medidas de protección durante las transferencias (barandas elevadas, frenos de silla, superficie estable) para evitar caídas.",
+              "Educar a padres o cuidadores presentes sobre la forma correcta de apoyar las extremidades y el tronco al mover al niño."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00270",
+        "etiqueta": "Dinámicas ineficaces en la alimentación del niño",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración neurológica por estatus epiléptico, disminución del nivel de conciencia y efectos de antiepilépticos IV",
+        "evidenciadoPor": "Imposibilidad para deglutir, necesidad de hidratación parenteral, riesgo potencial de aspiración e incoordinación neuromuscular",
+        "noc": [
+          {
+            "codigo": "1010",
+            "resultado": "Estado de deglución",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Digestión y nutrición (K)",
+            "indicadores": [
+              "101001 Mantiene los alimentos en la boca",
+              "101004 Capacidad de masticación",
+              "101015 Mantiene una posición neutra"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1860",
+            "intervencion": "Terapia de deglución",
+            "dominio": "1. Fisiológico: básico",
+            "clase": "D. Apoyo nutricional",
+            "actividades": [
+              "Mantener al paciente en posición semisentada (30°–45°) durante cualquier intento de alimentación o administración oral de medicamentos.",
+              "Verificar el reflejo deglutorio y la capacidad de mantener saliva en la cavidad oral antes de iniciar cualquier estimulación.",
+              "Aplicar estimulación táctil-oral suave (masaje perioral y movimientos linguales asistidos).",
+              "Evaluar la presencia de tos, cambios en la respiración o cianosis ante cualquier intento de ingesta y suspender inmediatamente si aparecen signos de aspiración.",
+              "Mantener aspirador funcional a la cabecera y realizar higiene oral frecuente para evitar acumulación de secreciones.",
+              "Coordinar con el servicio de nutrición y fonoaudiología para definir el método seguro de aporte nutricional (NPT, SNG, bolo o continuo)."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
