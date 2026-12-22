@@ -1101,5 +1101,430 @@
         ]
       }
     ]
+  }, {
+    "id": "PAE-006",
+    "titulo": "PAE en patologías cardíacas pediátricas",
+    "patologia": "Cardiopatías congénitas y adquiridas pediátricas",
+    "area": "Pediatría",
+    "perfilPaciente": "Compilado clínico de pacientes pediátricos (neonatos y lactantes) con cardiopatías congénitas y adquiridas (casos anonimizados)",
+    "signosVitales": "Hallazgos variables según patología: taquicardia, taquipnea (hasta 60 rpm en Tetralogía de Fallot), SpO₂ disminuida (<75 % en TGV; 86–88 % en estenosis aórtica), cianosis, llenado capilar >3 s y diferencia de PA entre extremidades",
+    "resumen": "Reúne planes de cuidado pediátricos para insuficiencia cardíaca, PCA, estenosis valvular pulmonar, cortocircuito auricular izquierda–derecha, coartación/estenosis aórtica, Tetralogía de Fallot, transposición de grandes vasos, endocarditis y pericarditis aguda.",
+    "diagnosticosMedicos": [
+      "Insuficiencia cardíaca pediátrica",
+      "Persistencia del conducto arterioso (PCA)",
+      "Estenosis valvular pulmonar",
+      "Cortocircuito auricular izquierda–derecha",
+      "Coartación y estenosis aórtica",
+      "Tetralogía de Fallot",
+      "Transposición de los grandes vasos arteriales (TGV)",
+      "Endocarditis infecciosa",
+      "Pericarditis aguda"
+    ],
+    "palabrasClave": [
+      "pediatria",
+      "cardiaco",
+      "cardiopatia",
+      "insuficiencia cardiaca",
+      "PCA",
+      "ductus arterioso",
+      "estenosis pulmonar",
+      "coartacion aortica",
+      "estenosis aortica",
+      "Tetralogia de Fallot",
+      "transposicion de grandes vasos",
+      "TGV",
+      "endocarditis",
+      "pericarditis",
+      "dolor agudo",
+      "cianosis",
+      "gasto cardiaco"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00029",
+        "etiqueta": "Disminución del gasto cardíaco",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración de la contractilidad miocárdica secundaria a insuficiencia cardíaca, cambios en la precarga y poscarga, y sobrecarga de volumen",
+        "evidenciadoPor": "Taquicardia, disnea, fatiga, diaforesis durante la alimentación, llenado capilar lento, hepatomegalia y piel fría o pálida",
+        "noc": [
+          {
+            "codigo": "0414",
+            "resultado": "Función cardiopulmonar",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "041438 Ritmo cardíaco",
+              "041424 Disnea"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4040",
+            "intervencion": "Cuidados cardíacos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Monitorizar los signos vitales (frecuencia cardíaca, respiratoria, tensión arterial y saturación de oxígeno) cada 2–4 horas o según indicación médica.",
+              "Valorar la presencia de disnea, retracciones intercostales o uso de músculos accesorios durante el esfuerzo o la alimentación.",
+              "Mantener al niño en posición semifowler o Fowler según tolerancia, promoviendo el descanso y evitando esfuerzos innecesarios.",
+              "Administrar oxigenoterapia húmeda según prescripción médica y controlar la respuesta del niño (saturación y frecuencia respiratoria).",
+              "Vigilar signos de sobrecarga de líquidos: edema, aumento de peso, hepatomegalia o distensión yugular. Registrar balance hídrico estricto."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00030",
+        "etiqueta": "Intercambio gaseoso deteriorado",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "4 Función respiratoria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Desequilibrio en la relación ventilación/perfusión secundaria a sobrecarga de flujo pulmonar por persistencia del conducto arterioso",
+        "evidenciadoPor": "Taquipnea, retracciones intercostales, cianosis peribucal, saturación de oxígeno disminuida y disnea durante la alimentación",
+        "noc": [
+          {
+            "codigo": "0402",
+            "resultado": "Función respiratoria: intercambio gaseoso",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "040214 Equilibrio entre perfusión y ventilación",
+              "040211 Saturación de oxígeno",
+              "040217 Disnea"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3350",
+            "intervencion": "Monitorización respiratoria",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Monitorizar de forma continua la saturación de oxígeno (SpO₂) y observar cambios en la coloración de la piel y mucosas.",
+              "Valorar la frecuencia respiratoria, el patrón ventilatorio y la presencia de retracciones intercostales o aleteo nasal.",
+              "Mantener la posición semifowler o Fowler alta para favorecer la expansión pulmonar y mejorar la oxigenación.",
+              "Administrar oxígeno suplementario según indicación médica y evaluar la respuesta mediante saturación y patrón respiratorio.",
+              "Vigilar signos de fatiga respiratoria (uso de músculos accesorios, pausas respiratorias o disminución del esfuerzo ventilatorio) y comunicar de inmediato al médico."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00204",
+        "etiqueta": "Perfusión tisular ineficaz (estenosis valvular pulmonar)",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Reducción del flujo sanguíneo pulmonar secundaria a obstrucción valvular pulmonar",
+        "evidenciadoPor": "Cianosis leve, fatiga, disnea con el esfuerzo o la alimentación, taquicardia y llenado capilar lento",
+        "noc": [
+          {
+            "codigo": "0405",
+            "resultado": "Perfusión tisular: cardíaca",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "040521 Taquicardia",
+              "040534 Disnea"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4062",
+            "intervencion": "Cuidados circulatorios",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Controlar signos vitales (frecuencia cardíaca, respiratoria y tensión arterial) y registrar variaciones frente al reposo o la actividad.",
+              "Evaluar el llenado capilar, temperatura y coloración de la piel y mucosas en extremidades.",
+              "Mantener al niño en posición semifowler o en brazos en posición vertical para optimizar el retorno venoso y mejorar la oxigenación.",
+              "Observar y registrar signos de disnea, cianosis o fatiga durante la alimentación o el llanto, limitando las actividades que aumenten el gasto energético.",
+              "Colaborar en la administración de medicación prescrita (diuréticos, inotrópicos o prostaglandinas) y monitorizar su respuesta clínica."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00092",
+        "etiqueta": "Intolerancia a la actividad",
+        "dominio": "4 Actividad/reposo",
+        "clase": "2 Actividad/ejercicio",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Desequilibrio entre el aporte y la demanda de oxígeno secundario a cortocircuito auricular izquierda–derecha",
+        "evidenciadoPor": "Fatiga, disnea durante la alimentación o el juego, taquicardia y aumento del esfuerzo respiratorio",
+        "noc": [
+          {
+            "codigo": "0005",
+            "resultado": "Tolerancia de la actividad",
+            "dominio": "Salud funcional (I)",
+            "clase": "Mantenimiento de la energía (A)",
+            "indicadores": [
+              "000501 Saturación de oxígeno en respuesta a la actividad",
+              "000502 Frecuencia del pulso en respuesta a la actividad",
+              "000503 Frecuencia respiratoria en respuesta a la actividad"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0180",
+            "intervencion": "Manejo de la energía",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "A Manejo de la actividad y el ejercicio",
+            "actividades": [
+              "Evaluar la respuesta fisiológica del niño (frecuencia cardíaca, respiratoria y saturación de oxígeno) antes, durante y después de la actividad o alimentación.",
+              "Planificar períodos alternos de descanso y actividad, evitando la fatiga y promoviendo el sueño reparador.",
+              "Brindar apoyo durante la alimentación, fraccionando las tomas y evitando esfuerzos prolongados.",
+              "Mantener una temperatura ambiental adecuada y ropa ligera para evitar el estrés térmico y el aumento del gasto energético.",
+              "Educar a los padres sobre la importancia de reconocer signos de intolerancia a la actividad (disnea, cianosis, irritabilidad) y promover el reposo del niño ante su aparición."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00204",
+        "etiqueta": "Perfusión tisular ineficaz (obstrucción aórtica congénita)",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Flujo sanguíneo disminuido secundario a obstrucción aórtica congénita",
+        "evidenciadoPor": "Piel fría y pálida en extremidades inferiores, llenado capilar lento, pulsos femorales débiles y diferencia de presión arterial entre extremidades superiores e inferiores",
+        "noc": [
+          {
+            "codigo": "0407",
+            "resultado": "Perfusión tisular: periférica",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "040716 Relleno capilar de los dedos de los pies",
+              "040710 Temperatura de la piel de las extremidades"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4062",
+            "intervencion": "Cuidados circulatorios",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Valorar color, temperatura y llenado capilar en extremidades inferiores cada 2 horas.",
+              "Monitorear signos vitales, especialmente presión arterial diferencial entre extremidades superiores e inferiores.",
+              "Evaluar la presencia de pulsos femorales y pedios, registrando cambios en su intensidad o simetría.",
+              "Mantener la temperatura corporal adecuada utilizando mantas térmicas o incubadora según necesidad.",
+              "Evitar posiciones que compriman los vasos arteriales (como flexión prolongada de rodillas o caderas)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00228",
+        "etiqueta": "Riesgo de perfusión tisular cardíaca ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Reducción del flujo sanguíneo coronario secundario al aumento de la poscarga por estenosis aórtica",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0405",
+            "resultado": "Perfusión tisular: cardíaca",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "040524 Saturación de oxígeno",
+              "040529 Pulsos periféricos"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4070",
+            "intervencion": "Precauciones circulatorias",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Monitorear la frecuencia cardíaca, ritmo y presión arterial cada 2 a 4 horas, o según indicación médica.",
+              "Valorar la saturación de oxígeno y cambios en la coloración cutánea (palidez o cianosis).",
+              "Evaluar pulsos periféricos en extremidades superiores e inferiores, observando simetría e intensidad.",
+              "Mantener una posición semifowler o de confort para disminuir la precarga y facilitar la expansión torácica.",
+              "Evitar maniobras que aumenten la poscarga, como el llanto prolongado, el esfuerzo físico o la alimentación forzada."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00032",
+        "etiqueta": "Patrón respiratorio ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración en la relación ventilación-perfusión secundaria a defecto cardíaco congénito (Tetralogía de Fallot)",
+        "evidenciadoPor": "Disnea, taquipnea, cianosis y uso de músculos accesorios",
+        "noc": [
+          {
+            "codigo": "0415",
+            "resultado": "Función respiratoria",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "041501 Frecuencia respiratoria",
+              "041502 Ritmo respiratorio",
+              "041536 Disnea"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3390",
+            "intervencion": "Ayuda a la ventilación",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Colocar al niño en posición semifowler o de confort para favorecer la expansión torácica y disminuir el trabajo respiratorio.",
+              "Observar y registrar la frecuencia, ritmo y esfuerzo respiratorio, así como el uso de músculos accesorios o la aparición de retracciones.",
+              "Proporcionar periodos de descanso entre los cuidados y las actividades para evitar el aumento del consumo de oxígeno.",
+              "Mantener el ambiente libre de estímulos estresantes y evitar la manipulación innecesaria.",
+              "En caso de crisis cianótica, colocar al niño en posición genupectoral (rodillas al pecho) y notificar al equipo médico de inmediato."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00030",
+        "etiqueta": "Intercambio gaseoso deteriorado (transposición de grandes vasos)",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "4 Función respiratoria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración del flujo sanguíneo pulmonar secundario a transposición de los grandes vasos arteriales",
+        "evidenciadoPor": "Cianosis generalizada, hipoxemia persistente y disnea",
+        "noc": [
+          {
+            "codigo": "0402",
+            "resultado": "Función respiratoria: intercambio gaseoso",
+            "dominio": "Salud fisiológica (II)",
+            "clase": "Cardiopulmonar (E)",
+            "indicadores": [
+              "040206 Cianosis",
+              "040211 Saturación de oxígeno",
+              "040217 Disnea"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3320",
+            "intervencion": "Oxigenoterapia",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Administrar oxígeno suplementario humidificado según prescripción médica, preferiblemente mediante cánula nasal o campana de oxígeno.",
+              "Monitorear de forma continua la saturación de oxígeno y los signos clínicos de hipoxia (cianosis, taquipnea, irritabilidad).",
+              "Valorar la frecuencia y el patrón respiratorio cada 2 horas y antes/después de la administración de oxígeno.",
+              "Mantener una posición semifowler o de confort que favorezca la expansión torácica.",
+              "Controlar los gases arteriales según indicación médica y registrar los resultados para evaluar el equilibrio ácido-base."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Presencia de foco infeccioso endocárdico, uso de catéter venoso central y procedimientos invasivos hospitalarios",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0703",
+            "resultado": "Severidad de la infección",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "060703 Fiebre",
+              "080703 Síntomas gastrointestinales",
+              "100703 Malestar general"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Control de riesgos",
+            "actividades": [
+              "Realizar higiene de manos antes y después del contacto con el niño o con dispositivos invasivos.",
+              "Mantener la asepsia rigurosa durante la manipulación de catéteres venosos centrales y al realizar procedimientos invasivos.",
+              "Observar signos locales y sistémicos de infección (fiebre, enrojecimiento, secreción, dolor, taquicardia) y notificar inmediatamente cualquier cambio.",
+              "Cambiar apósitos de catéter venoso o de heridas quirúrgicas bajo condiciones estériles y con la frecuencia indicada.",
+              "Educar a los padres sobre la importancia de la higiene del entorno y de las manos antes de tocar al niño o su equipo médico."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Proceso inflamatorio del pericardio",
+        "evidenciadoPor": "Expresión facial de dolor, irritabilidad, llanto, taquicardia y verbalización del dolor torácico",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "052102 Dolor referido",
+              "082102 Inquietud"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Fomento de la comodidad física",
+            "actividades": [
+              "Valorar la localización, intensidad, duración y características del dolor torácico utilizando escalas validadas (como la Escala Visual Análoga).",
+              "Observar signos fisiológicos relacionados al dolor (taquicardia, hipertensión, diaforesis o inquietud).",
+              "Colocar al paciente en posición semifowler o cómoda, para facilitar la expansión torácica y reducir la tensión pericárdica.",
+              "Administrar analgésicos prescritos (AINE o narcóticos) y evaluar su eficacia posterior.",
+              "Aplicar medidas de confort no farmacológicas como técnicas de relajación, respiración profunda o apoyo emocional."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
