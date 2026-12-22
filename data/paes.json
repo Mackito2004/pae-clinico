@@ -2548,5 +2548,230 @@
         ]
       }
     ]
+  }, {
+    "id": "PAE-011",
+    "titulo": "PAE comunitario: infección del tracto urinario",
+    "patologia": "Infección del tracto urinario (ITU) con caquexia severa y depleción de volumen",
+    "area": "Atención Comunitaria / Medicina Interna",
+    "perfilPaciente": "Adulto masculino de 31 años en condición de abandono social, con antecedente de diabetes mellitus insulinodependiente y colostomía permanente por gangrena de Fournier (caso anonimizado)",
+    "signosVitales": "PA 80/40 mmHg · FC 107 lpm · FR 16 rpm · T° 36.4 °C (picos de 38.5 °C) · SpO₂ 94 % · Peso 38 kg · Talla 1.54 m · IMC < 16 · Glasgow 14/15 · Hto 27.3 % · Leucocitos 20.60 cel/mm³ · Neutrófilos 87.80 %",
+    "resumen": "Caso comunitario de ingreso crítico por sospecha de sepsis urinaria, caquexia severa y depleción de volumen. Plan de cuidados centrado en la eliminación urinaria, recuperación nutricional, control de la hipertermia, manejo del dolor agudo periestomal y prevención de infecciones secundarias.",
+    "diagnosticosMedicos": [
+      "Infección de vías urinarias no especificada (CIE-10: N39.0)",
+      "Caquexia severa (CIE-10: R64.X)",
+      "Depleción crítica del volumen (CIE-10: E86.X)",
+      "Diabetes mellitus con complicaciones múltiples (CIE-10: E14.7)",
+      "Sospecha de neoplasia maligna de origen no precisado (CIE-10: C80.X)"
+    ],
+    "palabrasClave": [
+      "comunitario",
+      "ITU",
+      "infeccion urinaria",
+      "sepsis urinaria",
+      "caquexia",
+      "desnutricion",
+      "deplecion de volumen",
+      "diabetes mellitus",
+      "colostomia",
+      "gangrena de Fournier",
+      "hipertermia",
+      "dolor agudo",
+      "ceftriaxona",
+      "metronidazol",
+      "noradrenalina",
+      "metamizol"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00016",
+        "etiqueta": "Eliminación urinaria deficiente",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "1 Función urinaria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Infección del tracto urinario",
+        "evidenciadoPor": "Dificultad para orinar, orina ligeramente turbia, proteínas (+), leucocitos 2-5/campo y hematíes 2-4/campo",
+        "noc": [
+          {
+            "codigo": "0502",
+            "resultado": "Continencia urinaria",
+            "dominio": "2 Salud fisiológica",
+            "clase": "F Eliminación",
+            "indicadores": [
+              "010502 Reconoce la urgencia miccional",
+              "020502 Mantiene un patrón predecible de vaciado de vejiga"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0590",
+            "intervencion": "Manejo de la eliminación urinaria",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "B Manejo de la evacuación",
+            "actividades": [
+              "Valorar características de la micción (frecuencia, color, olor, volumen, aspecto y molestias asociadas) durante cada turno de enfermería.",
+              "Mantener al paciente en posición anatómica adecuada durante la micción, priorizando la comodidad, higiene y privacidad.",
+              "Administrar la terapia antibiótica prescrita (ceftriaxona y metronidazol EV) cumpliendo estrictamente los horarios y técnica aséptica.",
+              "Estimular la ingesta de líquidos según tolerancia oral, monitorizando signos de sobrecarga o intolerancia (náuseas, vómitos, distensión abdominal).",
+              "Educar al paciente (según nivel de comprensión) sobre la importancia del vaciamiento regular de la vejiga y medidas de higiene perineal."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "etiqueta": "Ingesta nutricional inadecuada",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Incapacidad para absorber los nutrientes",
+        "evidenciadoPor": "Peso 38 kg, talla 1.54 m, IMC < 16 (caquexia severa), hiporexia y vómitos",
+        "noc": [
+          {
+            "codigo": "1008",
+            "resultado": "Estado nutricional: ingestión alimentaria y de líquidos",
+            "dominio": "2 Salud fisiológica",
+            "clase": "K Digestión y nutrición",
+            "indicadores": [
+              "100807 Ingesta oral de alimentos",
+              "100809 Ingesta oral de líquidos"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "intervencion": "Manejo de la nutrición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Realizar control diario del peso corporal y evaluar signos de desnutrición calórico-proteica visibles (emaciación, debilidad muscular, piel seca, caída de cabello).",
+              "Supervisar la administración de la dieta blanda hiperproteica, garantizando su correcta preparación, tolerancia y aceptación.",
+              "Valorar signos clínicos de intolerancia digestiva: náuseas, vómitos, distensión abdominal, diarreas o ausencia de ruidos intestinales.",
+              "Coordinar con nutrición y el equipo médico la indicación de suplementos nutricionales orales o soluciones hipercalóricas en caso de ingesta insuficiente.",
+              "Educar al paciente sobre la importancia de la alimentación en su recuperación, reforzando la ingesta voluntaria según nivel de conciencia y comprensión."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00007",
+        "etiqueta": "Hipertermia",
+        "dominio": "11 Seguridad/protección",
+        "clase": "6 Termorregulación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Invasión de pirógenos endógenos",
+        "evidenciadoPor": "Alzas térmicas corporales de 38.5 °C",
+        "noc": [
+          {
+            "codigo": "0800",
+            "resultado": "Termorregulación",
+            "dominio": "2 Salud fisiológica",
+            "clase": "I Regulación metabólica",
+            "indicadores": [
+              "080001 Temperatura corporal dentro del rango normal",
+              "080002 Pérdida de calor adecuada"
+            ],
+            "escala": "Desviación grave del rango normal (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3786",
+            "intervencion": "Manejo de la hipertermia",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "M Termorregulación",
+            "actividades": [
+              "Monitorizar la temperatura corporal cada 4 horas, utilizando siempre el mismo sitio anatómico y el mismo tipo de termómetro.",
+              "Aplicar medios físicos para reducir la fiebre cuando la temperatura supere los 38.5 °C: compresas húmedas en axilas, región inguinal y frente.",
+              "Administrar el antipirético prescrito (paracetamol o metamizol) según dosis, vía y horario establecido, valorando previamente T° corporal y signos de intolerancia.",
+              "Favorecer el descanso en ambiente ventilado, con ropa ligera y sin exposición directa a fuentes de calor.",
+              "Fomentar la ingesta de líquidos fríos por vía oral (si tolera), o en su defecto, vigilar el cumplimiento de la hidratación EV para prevenir la deshidratación por fiebre."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Agentes lesivos biológicos",
+        "evidenciadoPor": "Conducta expresiva y manifestación verbal del paciente en escala EVA 7/10",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Informe del dolor",
+              "210202 Señales no verbales de dolor",
+              "210203 Respuesta fisiológica al dolor"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Evaluar la intensidad, localización, características y factores desencadenantes del dolor en cada turno, utilizando la escala EVA.",
+              "Administrar el analgésico prescrito (metamizol u otro) según indicación médica, asegurando el cumplimiento de la dosis, vía, horario y respuesta clínica.",
+              "Favorecer el reposo en posición semisentada o de decúbito lateral, evitando presión sobre el área periestomal.",
+              "Aplicar medidas no farmacológicas para aliviar el dolor como distracción verbal, respiración diafragmática o masaje superficial (si tolera).",
+              "Registrar la respuesta del paciente a las intervenciones aplicadas, incluyendo cambios en la escala de dolor y efectos adversos observados."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Procedimiento invasivo (colostomía), malnutrición, inmunosupresión (diabetes mellitus), condiciones de vida insalubres y hospitalización prolongada",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070207 Temperatura corporal"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos estricta antes y después del contacto con el paciente, materiales o dispositivos (colostomía, soluciones EV, medicamentos).",
+              "Evaluar diariamente signos locales de infección en el estoma, zonas de punción, cavidad oral y piel (enrojecimiento, exudado, mal olor, calor local, dolor).",
+              "Mantener cuidados de la colostomía con técnica estéril, asegurando el sellado correcto, la limpieza de la piel periestomal y el recambio oportuno de la bolsa colectora.",
+              "Limitar el número de visitantes y controlar el cumplimiento de normas de bioseguridad en el entorno del paciente.",
+              "Educar al paciente (si está orientado) sobre la importancia de no manipular dispositivos médicos, mantener higiene personal y avisar en caso de fiebre, escalofríos o cambios en el estoma."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
