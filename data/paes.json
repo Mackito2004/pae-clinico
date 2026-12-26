@@ -6683,5 +6683,533 @@
         ]
       }
     ]
+  },
+  {
+    "id": "PAE-029",
+    "titulo": "Neumon?a aspirativa, colestasis leve y desnutrici?n aguda leve en paciente escolar",
+    "establecimiento": "Hospital II-1 Moyobamba",
+    "servicio": "Pediatr?a (cama 607)",
+    "paciente": {
+      "iniciales": "E.C.M.",
+      "edad": "6 a?os",
+      "sexo": "Masculino",
+      "etapa_vida": "Pediatr?a (escolar)"
+    },
+    "diagnostico_medico": [
+      "Neumon?a aspirativa",
+      "Colestasis leve en estudio",
+      "Desnutrici?n aguda leve",
+      "Vigilancia por riesgo de infecci?n sist?mica"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00032",
+        "etiqueta": "Patr?n respiratorio ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Cardiopulmonar",
+        "relacionado_con": "Acumulaci?n de secreciones en las v?as respiratorias secundarias a neumon?a aspirativa",
+        "manifestado_por": "Estertores crepitantes bilaterales, taquipnea (FR 24?38 rpm), uso de ox?geno suplementario por c?nula binasal a 2 L/min, postura pasiva y tos productiva persistente",
+        "noc": [
+          {
+            "codigo": "0410",
+            "etiqueta": "Funci?n respiratoria: permeabilidad de las v?as respiratorias",
+            "dominio": "2 Salud fisiol?gica",
+            "clase": "E Cardiopulmonar",
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
+            "indicadores": [
+              {
+                "codigo": "041004",
+                "descripcion": "Frecuencia respiratoria"
+              },
+              {
+                "codigo": "041005",
+                "descripcion": "Ritmo respiratorio"
+              },
+              {
+                "codigo": "041018",
+                "descripcion": "Uso de m?sculos accesorios"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3390",
+            "etiqueta": "Ayuda a la ventilaci?n",
+            "dominio": "2 Fisiol?gico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Colocar al paciente en posici?n de semi-Fowler para facilitar la expansi?n tor?cica.",
+              "Administrar ox?geno seg?n prescripci?n m?dica y vigilar su eficacia (SatO?).",
+              "Auscultar ruidos respiratorios cada 4 horas para valorar la permeabilidad pulmonar.",
+              "Vigilar signos de dificultad respiratoria (retracciones, aleteo nasal, uso de m?sculos accesorios).",
+              "Favorecer la eliminaci?n de secreciones mediante hidrataci?n y estimulaci?n de la tos eficaz.",
+              "Educar a la madre sobre los signos de alarma respiratoria y medidas de confort."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "etiqueta": "Ingesta nutricional inadecuada",
+        "dominio": "2 Nutrici?n",
+        "clase": "1 Ingesta alimentaria",
+        "relacionado_con": "Disminuci?n del apetito y v?mitos biliosos secundarios a infecci?n respiratoria aguda",
+        "manifestado_por": "Hiporexia, v?mitos, mucosas secas, palidez, aspecto delgado y signos de desnutrici?n aguda leve",
+        "noc": [
+          {
+            "codigo": "1008",
+            "etiqueta": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
+            "dominio": "2 Salud fisiol?gica",
+            "clase": "K Digesti?n y nutrici?n",
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
+            "indicadores": [
+              {
+                "codigo": "100807",
+                "descripcion": "Ingesta oral de alimentos"
+              },
+              {
+                "codigo": "100809",
+                "descripcion": "Ingesta oral de l?quidos"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "etiqueta": "Manejo de la nutrici?n",
+            "dominio": "1 Fisiol?gico: b?sico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Evaluar la tolerancia oral del paciente, observando signos de n?useas, v?mitos o distensi?n abdominal.",
+              "Administrar alimentos o l?quidos en peque?as cantidades, fraccionados y de f?cil digesti?n.",
+              "Registrar la ingesta diaria de l?quidos y alimentos, cuantificando volumen y tipo de nutrientes.",
+              "Fomentar el consumo de l?quidos orales claros y sueros rehidratantes seg?n indicaci?n m?dica.",
+              "Observar y registrar cambios en el estado nutricional del paciente (peso, palidez, turgor, masa muscular).",
+              "Educar a la madre sobre la importancia del soporte nutricional durante la enfermedad y alimentos recomendados post alta."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00007",
+        "etiqueta": "Hipertermia",
+        "dominio": "11 Seguridad/protecci?n",
+        "clase": "1 Respuesta inmunol?gica",
+        "relacionado_con": "Procesos infecciosos pulmonares (neumon?a aspirativa)",
+        "manifestado_por": "Temperatura de hasta 38.5 ?C, piel caliente y h?meda, decaimiento general y leucocitosis (13,120 /?L) con neutrofilia (75 %)",
+        "noc": [
+          {
+            "codigo": "0800",
+            "etiqueta": "Estado t?rmico",
+            "dominio": "2 Fisiol?gico: B?sico",
+            "clase": "A Regulaci?n de la temperatura",
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
+            "indicadores": [
+              {
+                "codigo": "080001",
+                "descripcion": "Temperatura corporal dentro del rango normal"
+              },
+              {
+                "codigo": "080002",
+                "descripcion": "P?rdida de calor adecuada"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3786",
+            "etiqueta": "Manejo de la hipertermia",
+            "dominio": "2 Fisiol?gico: complejo",
+            "clase": "M Termorregulaci?n",
+            "actividades": [
+              "Controlar y registrar la temperatura corporal cada 4 horas o seg?n evoluci?n.",
+              "Administrar medicamentos antipir?ticos seg?n indicaci?n m?dica (paracetamol SOS).",
+              "Retirar el exceso de ropa y cubrir solo con s?banas ligeras.",
+              "Favorecer la ingesta de l?quidos para prevenir deshidrataci?n por fiebre.",
+              "Evaluar signos de malestar asociado a la fiebre (escalofr?os, irritabilidad, decaimiento).",
+              "Educar a la madre sobre medidas f?sicas seguras para el control de la fiebre (ba?o tibio, ambiente ventilado)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infecci?n",
+        "dominio": "11 Seguridad/protecci?n",
+        "clase": "1 Respuesta inmunol?gica",
+        "relacionado_con": "Acceso venoso perif?rico, desnutrici?n leve, hospitalizaci?n prolongada, inmovilidad y antibioterapia de amplio espectro",
+        "manifestado_por": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "etiqueta": "Estado inmune",
+            "dominio": "2 Salud fisiol?gica",
+            "clase": "H Respuesta inmune",
+            "escala": "1 Gravemente comprometido - 5 No comprometido",
+            "indicadores": [
+              {
+                "codigo": "070207",
+                "descripcion": "Temperatura corporal"
+              },
+              {
+                "codigo": "070223",
+                "descripcion": "Resistencia a las infecciones"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "etiqueta": "Protecci?n contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos antes y despu?s de todo contacto con el paciente o su entorno.",
+              "Vigilar diariamente el sitio de venoclisis en busca de signos de flebitis o infecci?n local.",
+              "Cambiar ap?sitos h?medos, sucios o despegados de manera oportuna, manteniendo la piel seca y limpia.",
+              "Limitar el acceso al paciente solo a personal autorizado y evitar visitas innecesarias.",
+              "Observar signos tempranos de infecci?n sist?mica: fiebre persistente, leucocitosis, taquicardia, decaimiento.",
+              "Educar a la madre sobre medidas de higiene y cuidado del entorno inmediato (ropa, manos, utensilios)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00046",
+        "etiqueta": "Integridad de la piel comprometida",
+        "dominio": "11 Seguridad/protecci?n",
+        "clase": "2 Lesi?n f?sica",
+        "relacionado_con": "Inmovilidad prolongada, desnutrici?n, fiebre y estado hipoh?drico",
+        "manifestado_por": "Enrojecimiento localizado en gl?teo izquierdo, piel seca, postura en dec?bito mantenida y ?rea de presi?n con hiperemia",
+        "noc": [
+          {
+            "codigo": "1102",
+            "etiqueta": "Estado del tejido cut?neo",
+            "dominio": "1 Salud funcional",
+            "clase": "L Integridad tisular: piel y membranas mucosas",
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
+            "indicadores": [
+              {
+                "codigo": "110201",
+                "descripcion": "Coloraci?n de la piel"
+              },
+              {
+                "codigo": "110202",
+                "descripcion": "Textura de la piel"
+              },
+              {
+                "codigo": "110204",
+                "descripcion": "Integridad de la piel"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3584",
+            "etiqueta": "Cuidados de la piel: tratamiento t?pico",
+            "dominio": "2 Fisiol?gico: complejo",
+            "clase": "L Manejo de la piel/heridas",
+            "actividades": [
+              "Observar la piel en ?reas de presi?n al menos cada turno y registrar hallazgos.",
+              "Aplicar cremas protectoras con base de ?xido de zinc o vaselina l?quida en zonas enrojecidas o expuestas a fricci?n.",
+              "Realizar higiene suave con agua tibia y jab?n neutro, evitando el uso de productos irritantes.",
+              "Secar cuidadosamente la piel con movimientos suaves, sin frotar, y mantener las ?reas de pliegues completamente secas.",
+              "Cambiar la posici?n del paciente al menos cada 2 horas si el estado general lo permite.",
+              "Educar a la madre sobre signos de da?o cut?neo temprano y c?mo colaborar en el cuidado t?pico domiciliario."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00400",
+        "etiqueta": "Ansiedad",
+        "dominio": "9 Afrontamiento/tolerancia al estr?s",
+        "clase": "2 Respuestas de afrontamiento",
+        "relacionado_con": "Hospitalizaci?n y exposici?n a procedimientos invasivos en ambiente extra?o",
+        "manifestado_por": "Llanto frecuente, postura defensiva, evitaci?n del contacto visual, expresi?n de temor y necesidad constante de la madre",
+        "noc": [
+          {
+            "codigo": "1211",
+            "etiqueta": "Nivel de ansiedad",
+            "dominio": "3 Salud psicosocial",
+            "clase": "M Bienestar psicol?gico",
+            "escala": "1 Grave - 5 Ninguno",
+            "indicadores": [
+              {
+                "codigo": "121104",
+                "descripcion": "Angustia"
+              },
+              {
+                "codigo": "121101",
+                "descripcion": "Inquietud"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5820",
+            "etiqueta": "Disminuci?n de la ansiedad",
+            "dominio": "3 Conductual",
+            "clase": "T Favorecimiento del confort psicol?gico",
+            "actividades": [
+              "Permanecer con el ni?o durante procedimientos dolorosos o invasivos siempre que sea posible.",
+              "Favorecer el acompa?amiento permanente de la madre durante la hospitalizaci?n.",
+              "Explicar al paciente con lenguaje comprensible y apropiado para su edad los procedimientos que se le van a realizar.",
+              "Utilizar t?cnicas de distracci?n durante procedimientos, como juegos, cuentos o canciones infantiles.",
+              "Permitir que el ni?o conserve un objeto de apego (mu?eco, manta, juguete) si lo desea.",
+              "Fomentar un ambiente tranquilo, con iluminaci?n suave, ruidos controlados y trato c?lido por parte del personal."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-030",
+    "titulo": "Infecci?n del tracto urinario en resoluci?n y probable pielonefritis en adolescente",
+    "establecimiento": "Hospital II-1 Rioja",
+    "servicio": "Pediatr?a (cama 213 C)",
+    "paciente": {
+      "iniciales": "V.R.Z.",
+      "edad": "14 a?os",
+      "sexo": "Femenino",
+      "peso": "39 - 41 kg",
+      "talla": "1.40 - 1.49 m",
+      "imc": "18.4 kg/m?",
+      "etapa_vida": "Pediatr?a (adolescente)"
+    },
+    "diagnostico_medico": [
+      "Infecci?n del tracto urinario en resoluci?n",
+      "Probable pielonefritis (pendiente de correlaci?n con ecograf?a renal)",
+      "Dolor abdominal/lumbar asociado a proceso infeccioso urinario",
+      "N?useas y v?mitos con intolerancia inicial a la v?a oral"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort f?sico",
+        "relacionado_con": "Proceso inflamatorio e infeccioso del tracto urinario, probable compromiso renal y respuesta inflamatoria local",
+        "manifestado_por": "Verbalizaci?n de dolor abdominal y lumbar, EVA 5/10, dolor a la palpaci?n abdominal, pu?o percusi?n lumbar derecha positiva y facies de malestar",
+        "noc": [
+          {
+            "codigo": "2102",
+            "etiqueta": "Nivel del dolor",
+            "dominio": "V Salud y calidad de vida",
+            "clase": "V Sintomatolog?a",
+            "escala": "1 Grave - 5 Ninguno",
+            "puntuacion_inicio": 3,
+            "indicadores": [
+              {
+                "codigo": "210201",
+                "descripcion": "Intensidad del dolor referido"
+              },
+              {
+                "codigo": "210206",
+                "descripcion": "Expresiones faciales de dolor"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "etiqueta": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiol?gico: b?sico",
+            "clase": "E Favorecimiento del confort f?sico",
+            "actividades": [
+              "Valorar el dolor mediante escala EVA, identificando localizaci?n, intensidad y caracter?sticas antes y despu?s de administrar analgesia.",
+              "Administrar metamizol 800 mg EV seg?n indicaci?n m?dica, verificando previamente los correctos de administraci?n segura.",
+              "Reevaluar la intensidad del dolor entre 30 a 60 minutos despu?s de la administraci?n del analg?sico EV.",
+              "Colocar a la paciente en posici?n c?moda y realizar cambios de posici?n seg?n tolerancia, evitando presi?n sobre la zona lumbar dolorosa.",
+              "Mantener un ambiente tranquilo y favorecer el soporte familiar."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00421",
+        "etiqueta": "Volumen de l?quidos inadecuado",
+        "dominio": "2 Nutrici?n",
+        "clase": "5 Hidrataci?n",
+        "relacionado_con": "P?rdidas gastrointestinales secundarias a v?mitos persistentes y disminuci?n de la ingesta oral",
+        "manifestado_por": "Mucosas semihidratadas, n?useas y v?mitos posteriores a la ingesta, intolerancia inicial a dieta blanda y cetonas 2++ en orina",
+        "noc": [
+          {
+            "codigo": "0602",
+            "etiqueta": "Hidrataci?n",
+            "dominio": "II Salud fisiol?gica",
+            "clase": "G L?quidos y electr?litos",
+            "escala": "1 Gravemente comprometido - 5 No comprometido",
+            "puntuacion_inicio": 3,
+            "indicadores": [
+              {
+                "codigo": "060202",
+                "descripcion": "Membranas mucosas h?medas"
+              },
+              {
+                "codigo": "060215",
+                "descripcion": "Ingesta de l?quidos en los niveles recomendados"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "etiqueta": "Manejo de l?quidos",
+            "dominio": "2 Fisiol?gico: complejo",
+            "clase": "N Manejo de la perfusi?n tisular",
+            "actividades": [
+              "Controlar funciones vitales durante el turno, valorando frecuencia cardiaca, presi?n arterial, temperatura, frecuencia respiratoria y saturaci?n de ox?geno.",
+              "Mantener la hidrataci?n endovenosa indicada con NaCl 0.9 % a 78 cc/h, verificando permeabilidad de la v?a venosa.",
+              "Observar signos de infiltraci?n, dolor, edema o enrojecimiento en el sitio de punci?n.",
+              "Registrar ingresos y egresos durante el turno, considerando l?quidos EV, ingesta oral, diuresis y episodios de v?mito.",
+              "Vigilar tolerancia a l?quidos y dieta blanda, registrando presencia de n?useas o v?mitos posterior a la ingesta."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "etiqueta": "Ingesta nutricional inadecuada",
+        "dominio": "2 Nutrici?n",
+        "clase": "1 Ingesti?n",
+        "relacionado_con": "N?useas, v?mitos, disminuci?n del apetito e intolerancia inicial a la dieta",
+        "manifestado_por": "Rechazo o baja tolerancia a dieta blanda, v?mitos posteriores a la ingesta, apetito disminuido, cetonuria 2++ y palidez",
+        "noc": [
+          {
+            "codigo": "1008",
+            "etiqueta": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
+            "dominio": "II Salud fisiol?gica",
+            "clase": "K Digesti?n y nutrici?n",
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
+            "puntuacion_inicio": 2,
+            "indicadores": [
+              {
+                "codigo": "100807",
+                "descripcion": "Ingesta oral de alimentos"
+              },
+              {
+                "codigo": "100809",
+                "descripcion": "Ingesta oral de l?quidos"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "etiqueta": "Manejo de la nutrici?n",
+            "dominio": "1 Fisiol?gico: b?sico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Valorar la tolerancia a la dieta blanda durante el turno, observando aceptaci?n, rechazo, n?useas o v?mitos posteriores a la ingesta.",
+              "Ofrecer la dieta indicada en peque?as cantidades, respetando el ritmo y tolerancia de la paciente.",
+              "Administrar ondansetr?n 6 mg EV seg?n indicaci?n m?dica si presenta n?useas o v?mitos.",
+              "Registrar la cantidad aproximada de alimentos y l?quidos tolerados durante el turno.",
+              "Mantener a la paciente en posici?n semifowler durante y despu?s de la alimentaci?n."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00016",
+        "etiqueta": "Eliminaci?n urinaria deficiente",
+        "dominio": "3 Eliminaci?n e intercambio",
+        "clase": "1 Funci?n urinaria",
+        "relacionado_con": "Proceso infeccioso del tracto urinario y probable compromiso de v?as urinarias altas",
+        "manifestado_por": "Diagn?stico m?dico de infecci?n del tracto urinario, orina turbia, leucocitos 20?25 por campo, bacterias en cantidad regular y hemat?es 4?6 por campo",
+        "noc": [
+          {
+            "codigo": "0503",
+            "etiqueta": "Eliminaci?n urinaria",
+            "dominio": "II Salud fisiol?gica",
+            "clase": "F Eliminaci?n",
+            "escala": "1 Gravemente comprometido - 5 No comprometido",
+            "puntuacion_inicio": 3,
+            "indicadores": [
+              {
+                "codigo": "050304",
+                "descripcion": "Color de la orina"
+              },
+              {
+                "codigo": "050303",
+                "descripcion": "Cantidad de orina"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0590",
+            "etiqueta": "Manejo de la eliminaci?n urinaria",
+            "dominio": "1 Fisiol?gico: b?sico",
+            "clase": "B Manejo de la evacuaci?n",
+            "actividades": [
+              "Controlar y registrar la frecuencia de micci?n durante el turno, verificando si la paciente mantiene diuresis espont?nea.",
+              "Observar caracter?sticas de la orina, considerando color, aspecto, olor y presencia de turbidez.",
+              "Vigilar presencia de dolor lumbar, dolor abdominal, disuria, fiebre o malestar durante la micci?n.",
+              "Administrar amikacina 500 mg EV cada 12 horas seg?n indicaci?n m?dica y observar tolerancia al tratamiento.",
+              "Favorecer la ingesta de l?quidos seg?n tolerancia y prescripci?n m?dica, manteniendo vigilancia de n?useas o v?mitos."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00380",
+        "etiqueta": "Confort f?sico deteriorado",
+        "dominio": "12 Confort",
+        "clase": "1 Confort f?sico",
+        "relacionado_con": "Proceso infeccioso agudo, hospitalizaci?n, dolor abdominal/lumbar, n?useas, v?mitos y presencia de v?a venosa perif?rica",
+        "manifestado_por": "Paciente deca?da, poco animada, somnolienta por momentos, en reposo y con necesidad de cambios de posici?n",
+        "noc": [
+          {
+            "codigo": "2010",
+            "etiqueta": "Estado de comodidad: f?sica",
+            "dominio": "V Salud y calidad de vida",
+            "clase": "U Salud y situaci?n vital percibidas",
+            "escala": "1 Gravemente comprometido - 5 No comprometido",
+            "puntuacion_inicio": 3,
+            "indicadores": [
+              {
+                "codigo": "201002",
+                "descripcion": "Bienestar f?sico"
+              },
+              {
+                "codigo": "201004",
+                "descripcion": "Posici?n c?moda"
+              },
+              {
+                "codigo": "201009",
+                "descripcion": "Nivel de energ?a"
+              }
+            ]
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6482",
+            "etiqueta": "Manejo del confort",
+            "dominio": "1 Fisiol?gico: b?sico",
+            "clase": "E Favorecimiento del confort f?sico",
+            "actividades": [
+              "Mantener a la paciente en posici?n c?moda, realizando cambios de posici?n seg?n tolerancia y evitando presi?n sobre la zona lumbar dolorosa.",
+              "Brindar comodidad en la unidad, verificando cama limpia, ropa seca, ambiente tranquilo y objetos personales al alcance.",
+              "Valorar presencia de dolor, n?useas, v?mitos o malestar general durante el turno y registrar la respuesta a los cuidados brindados.",
+              "Administrar tratamiento indicado para dolor o n?useas, como metamizol u ondansetr?n EV, seg?n prescripci?n m?dica y necesidad cl?nica.",
+              "Favorecer la permanencia de la madre junto a la paciente y explicar los cuidados de forma sencilla antes de realizarlos."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
