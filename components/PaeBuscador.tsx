@@ -213,7 +213,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
       }
     >();
 
-    for (const pae of paes) {
+    if (sala === "planes") for (const pae of paes) {
       for (const dx of pae.diagnosticos) {
         let entry = mapa.get(dx.codigo);
         if (!entry) {
@@ -448,7 +448,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
       }
     }
 
-    for (const dx of nandaBiblioteca) {
+    if (sala === "nanda" || sala === "biblioteca") for (const dx of nandaBiblioteca) {
       const txt = normalizar(
         `${dx.codigo} ${dx.etiqueta} ${dx.dominio} ${dx.clase}`
       );
@@ -462,7 +462,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
       }
     }
 
-    for (const n of nocCatalogo) {
+    if (sala === "noc") for (const n of nocCatalogo) {
       const txt = normalizar(
         `${n.codigo} ${n.resultado} ${n.dominio} ${n.clase} ${n.indicadores.join(" ")}`
       );
@@ -476,7 +476,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
       }
     }
 
-    for (const n of nicCatalogo) {
+    if (sala === "nic") for (const n of nicCatalogo) {
       const txt = normalizar(
         `${n.codigo} ${n.intervencion} ${n.dominio} ${n.clase}`
       );
@@ -1055,7 +1055,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
                                   <span
                                     className={`rounded-md px-1.5 py-0.5 font-mono text-[10px] font-semibold ${estiloBadgeTipo(item.tipo)}`}
                                   >
-                                    {item.tipo} {item.codigo}
+                                    {item.tipo === "PAE" ? item.codigo : `${item.tipo} ${item.codigo}`}
                                   </span>
                                   <span className="truncate text-sm font-medium text-[#1C2421]">
                                     {item.titulo}
