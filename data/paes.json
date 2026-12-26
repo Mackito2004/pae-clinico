@@ -3730,5 +3730,232 @@
       }
     ]
   }
-]
+], {
+  "id": "PAE-016",
+  "titulo": "PAE en emergencia: obstrucción intestinal asociada a constipación e ITU",
+  "patologia": "Obstrucción intestinal asociada a constipación",
+  "area": "Emergencia / Tópico",
+  "perfilPaciente": "Adulta mayor femenina de 72 años, procedente de Rioja, con antecedente quirúrgico de colecistectomía y probable diabetes mellitus tipo 2, con síndrome doloroso abdominal, obstrucción intestinal por constipación e infección del tracto urinario (caso anonimizado)",
+  "signosVitales": "PA 110/60–162/69 mmHg · FC 70–109 lpm · FR 20–22 rpm · T° 36.0–36.8 °C · SpO₂ 90–93 % con CBN 2 L/min (FiO₂ 24–28 %) · Glasgow 15/15 → 14/15 · Leucocitos 7.75–7.77 x10³/µL (neutrófilos 88.9–89.3 %, linfocitos 8.6–8.9 %) · Hb 12.4 g/dL · Hto 38.3 % · Plaquetas 224 x10³/µL · Glucosa capilar 157–172 mg/dL",
+  "resumen": "Paciente adulta mayor en tópico de emergencia por obstrucción intestinal asociada a constipación, síndrome doloroso abdominal e ITU, con abdomen globuloso y timpánico, náuseas, vómitos, disnea, SpO₂ 90–93 %, SNG N.° 16 y sonda Foley N.° 16. Plan de cuidados con 5 diagnósticos NANDA (3 reales y 2 de riesgo) enfocados en oxigenación, función gastrointestinal, dolor agudo, prevención de aspiración y control de infecciones.",
+  "diagnosticosMedicos": [
+    "Obstrucción intestinal asociada a constipación",
+    "Síndrome doloroso abdominal",
+    "Infección del tracto urinario (ITU)",
+    "Probable diabetes mellitus tipo 2"
+  ],
+  "palabrasClave": [
+    "emergencia",
+    "topico",
+    "obstruccion intestinal",
+    "constipacion",
+    "sindrome doloroso abdominal",
+    "ITU",
+    "intercambio de gases deteriorado",
+    "movilidad gastrointestinal deteriorada",
+    "dolor agudo",
+    "riesgo de aspiracion",
+    "riesgo de infeccion",
+    "sonda nasogastrica",
+    "sonda Foley",
+    "metoclopramida",
+    "neostigmina",
+    "tramadol",
+    "ketorolaco",
+    "ceftriaxona",
+    "omeprazol"
+  ],
+  "diagnosticos": [
+    {
+      "codigo": "00030",
+      "etiqueta": "Intercambio de gases deteriorado",
+      "dominio": "3 Eliminación e intercambio",
+      "clase": "4 Función respiratoria",
+      "prioridad": "Alta",
+      "estado": "completo",
+      "relacionadoCon": "Alteración de la ventilación secundaria a distensión abdominal y disminución de la expansión pulmonar",
+      "evidenciadoPor": "Saturación de oxígeno entre 90 % y 93 %, dificultad respiratoria, necesidad de oxigenoterapia por cánula binasal, FiO₂ aproximada de 24 % a 28 % y murmullo vesicular disminuido en hemitórax derecho",
+      "noc": [
+        {
+          "codigo": "0402",
+          "resultado": "Función respiratoria: intercambio gaseoso",
+          "dominio": "2 Salud fisiológica",
+          "clase": "E Cardiopulmonar",
+          "indicadores": [
+            "040211 Saturación de oxígeno",
+            "040217 Disnea"
+          ],
+          "escala": "Desviación grave (1) a Sin desviación (5)"
+        }
+      ],
+      "nic": [
+        {
+          "codigo": "3320",
+          "intervencion": "Oxigenoterapia",
+          "dominio": "2 Fisiológico: complejo",
+          "clase": "K Manejo respiratorio",
+          "actividades": [
+            "Mantener oxigenoterapia por cánula binasal a 2 L/min o según indicación médica, verificando que las puntas nasales estén bien posicionadas.",
+            "Controlar y registrar SatO₂, FR, uso de músculos accesorios, presencia de disnea, coloración de piel y mucosas, respuesta a la oxigenoterapia y cambios clínicos.",
+            "Mantener a la paciente en posición semifowler, elevando la cabecera de la camilla entre 30° y 45°, verificando comodidad, alineación corporal y seguridad.",
+            "Notificar inmediatamente si la paciente presenta SatO₂ menor de 90 %, aumento progresivo de la FR, cianosis, somnolencia, deterioro del Glasgow o uso de músculos accesorios.",
+            "Comprobar que la fuente de oxígeno funcione, que el humidificador —si se usa— esté correctamente instalado y que la cánula esté permeable."
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "00423",
+      "etiqueta": "Movilidad gastrointestinal deteriorada",
+      "dominio": "3 Eliminación e intercambio",
+      "clase": "2 Función gastrointestinal",
+      "prioridad": "Alta",
+      "estado": "completo",
+      "relacionadoCon": "Obstrucción intestinal y alteración del tránsito intestinal",
+      "evidenciadoPor": "Abdomen globuloso, distendido y timpánico, dolor a la palpación profunda, náuseas, vómitos, constipación, disminución de deposiciones, necesidad de enema evacuante y colocación de sonda nasogástrica N.° 16 para descompresión",
+      "noc": [
+        {
+          "codigo": "1015",
+          "resultado": "Función gastrointestinal",
+          "dominio": "2 Salud fisiológica",
+          "clase": "K Digestión y nutrición",
+          "indicadores": [
+            "101513 Dolor abdominal",
+            "101533 Vómitos",
+            "101536 Estreñimiento"
+          ],
+          "escala": "Gravemente comprometido (1) a No comprometido (5)"
+        }
+      ],
+      "nic": [
+        {
+          "codigo": "0430",
+          "intervencion": "Manejo intestinal",
+          "dominio": "1 Fisiológico: básico",
+          "clase": "B Manejo de la evacuación",
+          "actividades": [
+            "Realizar valoración abdominal seriada durante la estancia en emergencia, registrando si el abdomen continúa globuloso, distendido y timpánico.",
+            "Comprobar que la SNG N.° 16 permanezca correctamente fijada, permeable y conectada a bolsa colectora por gravedad, registrando cantidad, color y características del drenaje gástrico.",
+            "Después de la administración del enema evacuante, controlar si la paciente presenta deposiciones, cantidad aproximada, características macroscópicas y cambios en dolor o distensión abdominal.",
+            "Administrar antiemético prescrito, como metoclopramida 10 mg EV, vigilando respuesta clínica y posibles efectos adversos.",
+            "Registrar ingresos y egresos, diuresis por sonda Foley, pérdidas por vómito o SNG, características de deposiciones y evolución de signos vitales."
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "00132",
+      "etiqueta": "Dolor agudo",
+      "dominio": "12 Confort",
+      "clase": "1 Confort físico",
+      "prioridad": "Alta",
+      "estado": "completo",
+      "relacionadoCon": "Agente lesivo fisiológico secundario a distensión abdominal y obstrucción intestinal",
+      "evidenciadoPor": "Verbalización de dolor abdominal, facies álgica, EVA aproximada de 5/10, abdomen doloroso a la palpación profunda y necesidad de analgesia endovenosa",
+      "noc": [
+        {
+          "codigo": "2102",
+          "resultado": "Nivel del dolor",
+          "dominio": "5 Salud percibida",
+          "clase": "V Sintomatología",
+          "indicadores": [
+            "210201 Intensidad del dolor referido",
+            "210227 Náuseas"
+          ],
+          "escala": "Grave (1) a Ninguno (5)"
+        }
+      ],
+      "nic": [
+        {
+          "codigo": "1410",
+          "intervencion": "Manejo del dolor: agudo",
+          "dominio": "1 Fisiológico: básico",
+          "clase": "E Favorecimiento del confort físico",
+          "actividades": [
+            "Evaluar el dolor abdominal al ingreso y durante la estancia en emergencia, registrando EVA aproximada de 5/10, localización abdominal y tipo de dolor.",
+            "Administrar los analgésicos indicados en emergencia, como tramadol 100 mg EV y/o ketorolaco 30 mg EV, según prescripción médica.",
+            "Después de administrar analgesia, vigilar reacciones adversas a los AINE, alteración de la diuresis y cambios en el estado de conciencia.",
+            "Mantener a la paciente en posición semifowler, con alineación corporal adecuada, barandas elevadas si corresponde y abdomen libre de compresión.",
+            "Reevaluar la EVA posterior a la analgesia y medidas de confort, registrando cambios en intensidad del dolor, distensión abdominal, náuseas, vómitos, características del drenaje por SNG y deposiciones."
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "00039",
+      "etiqueta": "Riesgo de aspiración",
+      "dominio": "11 Seguridad / protección",
+      "clase": "2 Lesión física",
+      "prioridad": "Alta",
+      "estado": "completo",
+      "relacionadoCon": "Náuseas, vómitos, alteración de la motilidad gastrointestinal, distensión abdominal, presencia de sonda nasogástrica y necesidad de oxigenoterapia",
+      "evidenciadoPor": "",
+      "noc": [
+        {
+          "codigo": "1935",
+          "resultado": "Control del riesgo: aspiración",
+          "dominio": "4 Conocimiento y conducta de salud",
+          "clase": "T Control del riesgo",
+          "indicadores": [
+            "193509 Se coloca en posición vertical para comer y beber",
+            "193510 Permanece erguido durante 30 minutos después de comer"
+          ],
+          "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+        }
+      ],
+      "nic": [
+        {
+          "codigo": "3200",
+          "intervencion": "Precauciones en la aspiración",
+          "dominio": "4 Seguridad",
+          "clase": "V Manejo del riesgo",
+          "actividades": [
+            "Colocar y mantener a la paciente en posición semifowler, con cabecera elevada aproximadamente entre 30° y 45°, siempre que no exista contraindicación médica.",
+            "Observar presencia de náuseas, arcadas o vómitos; cuantificar episodios; registrar características del vómito o drenaje gástrico.",
+            "Comprobar que la sonda nasogástrica N.° 16 permanezca correctamente fijada, permeable y conectada a bolsa colectora por gravedad según indicación.",
+            "Mantener a la paciente en reposo gastrointestinal si está indicado, evitando alimentos o líquidos por vía oral durante la fase aguda.",
+            "Vigilar aparición de tos súbita, sensación de ahogo, cambios en la voz, cianosis, aumento de frecuencia respiratoria o disminución de SatO₂."
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "00004",
+      "etiqueta": "Riesgo de infección",
+      "dominio": "11 Seguridad / protección",
+      "clase": "1 Infección",
+      "prioridad": "Media",
+      "estado": "completo",
+      "relacionadoCon": "Procedimientos invasivos, presencia de vía venosa periférica, sonda Foley N.° 16, sonda nasogástrica N.° 16, edad avanzada, probable diabetes mellitus tipo 2, estancia en tópico de emergencia y diagnóstico médico de infección del tracto urinario",
+      "evidenciadoPor": "",
+      "noc": [
+        {
+          "codigo": "1924",
+          "resultado": "Control del riesgo: proceso infeccioso",
+          "dominio": "4 Conocimiento y conducta de salud",
+          "clase": "T Control del riesgo",
+          "indicadores": [
+            "192426 Identifica los factores de riesgo de infección"
+          ],
+          "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+        }
+      ],
+      "nic": [
+        {
+          "codigo": "6540",
+          "intervencion": "Control de infecciones",
+          "dominio": "4 Seguridad",
+          "clase": "V Manejo del riesgo",
+          "actividades": [
+            "Aplicar higiene de manos en los cinco momentos críticos: antes de tocar a la paciente y antes de manipular la vía venosa periférica, sonda Foley o sonda nasogástrica.",
+            "Inspeccionar la zona de inserción de la vía periférica antes de administrar ClNa 0.9 %, ceftriaxona, omeprazol, ketorolaco, tramadol o metoclopramida, verificando permeabilidad, fijación y limpieza del apósito.",
+            "Verificar que la sonda Foley N.° 16 permanezca fija, permeable, sin acodamientos y conectada a sistema cerrado.",
+            "Valorar la zona nasal donde se encuentra la sonda nasogástrica N.° 16, verificando que esté fija, permeable y conectada a bolsa colectora según indicación.",
+            "Controlar temperatura, frecuencia cardíaca, frecuencia respiratoria, presión arterial, saturación de oxígeno, estado general, características de la orina, sitio de vía periférica, secreciones o drenajes."
+          ]
+        }
+      ]
+    }
+  ]
+}
 ]
