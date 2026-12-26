@@ -6059,18 +6059,13 @@
   },
   {
     "id": "PAE-027",
-    "titulo": "Dengue severo en remisión, derrame pleural, ascitis e infección bacteriana sobreagregada en paciente pediátrico",
-    "establecimiento": "Hospital II-1 Moyobamba",
-    "servicio": "Hospitalización Pediátrica / Unidad de Terapia Intensiva Pediátrica",
-    "paciente": {
-      "iniciales": "I.D.C.T.",
-      "edad": "6 años",
-      "sexo": "Masculino",
-      "peso": "24.5 kg",
-      "talla": "127 cm",
-      "etapa_vida": "Pediatría (escolar)"
-    },
-    "diagnostico_medico": [
+    "titulo": "PAE en paciente escolar con dengue severo en remisi?n",
+    "patologia": "Dengue severo en remisi?n",
+    "area": "Pediatr?a",
+    "perfilPaciente": "Escolar masculino de 6 a?os, 24.5 kg, 127 cm (caso anonimizado)",
+    "signosVitales": "Monitoreo estricto de PA, PAM (>60 mmHg), FC, FR, T?, SatO? y diuresis horaria (>1.5 cc/kg/h)",
+    "resumen": "Dengue severo en remisi?n con derrame pleural, ascitis, infecci?n bacteriana sobreagregada, trastorno de coagulaci?n y melena en remisi?n.",
+    "diagnosticosMedicos": [
       "Dengue severo en remisión",
       "Derrame pleural en remisión",
       "Ascitis en remisión",
@@ -6078,22 +6073,32 @@
       "Trastorno de coagulación y trombocitopenia en evolución",
       "Melena en remisión"
     ],
+    "palabrasClave": [
+      "dengue",
+      "dengue severo",
+      "derrame pleural",
+      "ascitis",
+      "trombocitopenia",
+      "melena",
+      "shock",
+      "pediatria"
+    ],
     "diagnosticos": [
       {
         "codigo": "00421",
         "etiqueta": "Volumen de líquidos inadecuado",
         "dominio": "2 Nutrición",
         "clase": "5 Hidratación",
-        "relacionado_con": "Aumento de la permeabilidad capilar secundario a dengue severo, pérdidas gastrointestinales previas y redistribución de líquidos hacia tercer espacio",
-        "manifestado_por": "Antecedente de oliguria transitoria, necesidad de hidratación endovenosa con NaCl 0,9 %, balance hídrico estricto, ascitis, derrame pleural, hipoalbuminemia e hipoproteinemia",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Aumento de la permeabilidad capilar secundario a dengue severo, pérdidas gastrointestinales previas y redistribución de líquidos hacia tercer espacio",
+        "evidenciadoPor": "Antecedente de oliguria transitoria, necesidad de hidratación endovenosa con NaCl 0,9 %, balance hídrico estricto, ascitis, derrame pleural, hipoalbuminemia e hipoproteinemia",
         "noc": [
           {
             "codigo": "0601",
-            "etiqueta": "Equilibrio hídrico",
+            "resultado": "Equilibrio hídrico",
             "dominio": "II Salud fisiológica",
             "clase": "G Líquidos y electrolitos",
-            "escala": "1 Gravemente comprometido - 5 No comprometido",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "060107",
@@ -6107,13 +6112,14 @@
                 "codigo": "060135",
                 "descripcion": "Ingesta de líquidos"
               }
-            ]
+            ],
+            "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
         ],
         "nic": [
           {
             "codigo": "4120",
-            "etiqueta": "Manejo de líquidos",
+            "intervencion": "Manejo de líquidos",
             "dominio": "2 Fisiológico: complejo",
             "clase": "N Control de la perfusión tisular",
             "actividades": [
@@ -6131,16 +6137,16 @@
         "etiqueta": "Dolor agudo",
         "dominio": "12 Confort",
         "clase": "1 Confort físico",
-        "relacionado_con": "Proceso inflamatorio sistémico, distensión abdominal, ascitis y hepatomegalia secundaria a dengue severo",
-        "manifestado_por": "Dolor abdominal en flanco derecho, abdomen globuloso y distendido, dolor a la palpación, irritabilidad por momentos y necesidad de analgesia condicionada",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Proceso inflamatorio sistémico, distensión abdominal, ascitis y hepatomegalia secundaria a dengue severo",
+        "evidenciadoPor": "Dolor abdominal en flanco derecho, abdomen globuloso y distendido, dolor a la palpación, irritabilidad por momentos y necesidad de analgesia condicionada",
         "noc": [
           {
             "codigo": "2102",
-            "etiqueta": "Nivel del dolor",
+            "resultado": "Nivel del dolor",
             "dominio": "V Salud percibida",
             "clase": "V Sintomatología",
-            "escala": "1 Grave - 5 Ninguno",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "210201",
@@ -6150,13 +6156,14 @@
                 "codigo": "210223",
                 "descripcion": "Irritabilidad"
               }
-            ]
+            ],
+            "escala": "1 Grave - 5 Ninguno"
           }
         ],
         "nic": [
           {
             "codigo": "1400",
-            "etiqueta": "Manejo del dolor",
+            "intervencion": "Manejo del dolor",
             "dominio": "1 Fisiológico: básico",
             "clase": "E Fomento de la comodidad física",
             "actividades": [
@@ -6174,16 +6181,16 @@
         "etiqueta": "Ingesta nutricional inadecuada",
         "dominio": "2 Nutrición",
         "clase": "1 Ingestión",
-        "relacionado_con": "Intolerancia oral parcial, náuseas, vómitos previos, dolor abdominal y proceso infeccioso sistémico",
-        "manifestado_por": "Dieta blanda severa a tolerancia, ingesta oral en pequeñas cantidades, necesidad de hidratación endovenosa, hipoalbuminemia e hipoproteinemia",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Intolerancia oral parcial, náuseas, vómitos previos, dolor abdominal y proceso infeccioso sistémico",
+        "evidenciadoPor": "Dieta blanda severa a tolerancia, ingesta oral en pequeñas cantidades, necesidad de hidratación endovenosa, hipoalbuminemia e hipoproteinemia",
         "noc": [
           {
             "codigo": "1008",
-            "etiqueta": "Estado nutricional: ingestión alimentaria y de líquidos",
+            "resultado": "Estado nutricional: ingestión alimentaria y de líquidos",
             "dominio": "II Salud fisiológica",
             "clase": "K Nutrición",
-            "escala": "1 Desviación grave - 5 Sin desviación del rango normal",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "100807",
@@ -6193,13 +6200,14 @@
                 "codigo": "100809",
                 "descripcion": "Ingesta oral de líquidos"
               }
-            ]
+            ],
+            "escala": "1 Desviación grave - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "1100",
-            "etiqueta": "Manejo de la nutrición",
+            "intervencion": "Manejo de la nutrición",
             "dominio": "1 Fisiológico: básico",
             "clase": "D Apoyo nutricional",
             "actividades": [
@@ -6217,16 +6225,16 @@
         "etiqueta": "Riesgo de hemorragia excesiva",
         "dominio": "11 Seguridad/protección",
         "clase": "2 Lesión física",
-        "relacionado_con": "Trombocitopenia, alteración del perfil de coagulación, TTPA prolongado, tiempo de trombina elevado, fibrinógeno disminuido, dengue severo y antecedente de melena en remisión",
-        "manifestado_por": "",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Trombocitopenia, alteración del perfil de coagulación, TTPA prolongado, tiempo de trombina elevado, fibrinógeno disminuido, dengue severo y antecedente de melena en remisión",
+        "evidenciadoPor": "",
         "noc": [
           {
             "codigo": "0409",
-            "etiqueta": "Coagulación sanguínea",
+            "resultado": "Coagulación sanguínea",
             "dominio": "II Salud fisiológica",
             "clase": "E Cardiopulmonar",
-            "escala": "1 Desviación grave - 5 Sin desviación del rango normal",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "040912",
@@ -6236,13 +6244,14 @@
                 "codigo": "040908",
                 "descripcion": "Recuento de plaquetas"
               }
-            ]
+            ],
+            "escala": "1 Desviación grave - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "4010",
-            "etiqueta": "Precauciones ante hemorragias",
+            "intervencion": "Precauciones ante hemorragias",
             "dominio": "2 Fisiológico: complejo",
             "clase": "N Control de la perfusión tisular",
             "actividades": [
@@ -6260,16 +6269,16 @@
         "etiqueta": "Riesgo de shock",
         "dominio": "11 Seguridad/protección",
         "clase": "2 Lesión física",
-        "relacionado_con": "Fuga plasmática secundaria a dengue severo, acumulación de líquidos en tercer espacio (ascitis, derrame pleural), hipoproteinemia, hipoalbuminemia y antecedente de oliguria transitoria",
-        "manifestado_por": "",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Fuga plasmática secundaria a dengue severo, acumulación de líquidos en tercer espacio (ascitis, derrame pleural), hipoproteinemia, hipoalbuminemia y antecedente de oliguria transitoria",
+        "evidenciadoPor": "",
         "noc": [
           {
             "codigo": "0401",
-            "etiqueta": "Estado circulatorio",
+            "resultado": "Estado circulatorio",
             "dominio": "II Salud fisiológica",
             "clase": "E Cardiopulmonar",
-            "escala": "1 Desviación grave - 5 Sin desviación del rango normal",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "040104",
@@ -6279,13 +6288,14 @@
                 "codigo": "040140",
                 "descripcion": "Diuresis"
               }
-            ]
+            ],
+            "escala": "1 Desviación grave - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "4260",
-            "etiqueta": "Prevención del shock",
+            "intervencion": "Prevención del shock",
             "dominio": "2 Fisiológico: complejo",
             "clase": "N Control de la perfusión tisular",
             "actividades": [
@@ -6302,19 +6312,13 @@
   },
   {
     "id": "PAE-028",
-    "titulo": "Artrosis, dependencia funcional en silla de ruedas y riesgo de caídas en adulto mayor (cuidados paliativos)",
-    "establecimiento": "Hospital II-1 Rioja / Asilo de Nueva Cajamarca",
-    "servicio": "Cuidados del Adulto Mayor / Cuidados Paliativos",
-    "paciente": {
-      "iniciales": "E.A.C.",
-      "edad": "78 años",
-      "sexo": "Masculino",
-      "peso": "49 kg",
-      "talla": "1.50 m",
-      "imc": "21.8 kg/m²",
-      "etapa_vida": "Adulto mayor"
-    },
-    "diagnostico_medico": [
+    "titulo": "PAE en adulto mayor con artrosis y cuidados paliativos",
+    "patologia": "Artrosis y dependencia funcional en silla de ruedas",
+    "area": "Adulto Mayor / Cuidados Paliativos",
+    "perfilPaciente": "Adulto mayor masculino de 78 a?os, 49 kg, 1.50 m, IMC 21.8 kg/m? (caso anonimizado)",
+    "signosVitales": "Dolor EVA 5/10 en miembros inferiores; control de signos vitales y riesgo de ca?das en silla de ruedas",
+    "resumen": "Adulto mayor dependiente de silla de ruedas por artrosis, hipocalcemia, d?ficit de vitamina D, bajo peso y riesgo de ca?das.",
+    "diagnosticosMedicos": [
       "M19.9 - Artrosis no especificada",
       "E83.5 - Trastornos del metabolismo del calcio",
       "E55.9 - Deficiencia de vitamina D",
@@ -6325,21 +6329,32 @@
       "Z99.3 - Dependencia de silla de ruedas",
       "Z68.1 - Bajo peso corporal con IMC bajo"
     ],
+    "palabrasClave": [
+      "artrosis",
+      "adulto mayor",
+      "silla de ruedas",
+      "cuidados paliativos",
+      "dolor cronico",
+      "caidas",
+      "vitamina D",
+      "autoestima"
+    ],
     "diagnosticos": [
       {
         "codigo": "00133",
         "etiqueta": "Dolor crónico",
         "dominio": "12 Confort",
         "clase": "1 Confort físico",
-        "relacionado_con": "Procesos degenerativos articulares (artrosis), postura prolongada en silla de ruedas y debilidad muscular",
-        "manifestado_por": "Paciente verbaliza dolor en miembros inferiores, refiere EVA 5/10, manifiesta dificultad para dormir y movilizarse",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Procesos degenerativos articulares (artrosis), postura prolongada en silla de ruedas y debilidad muscular",
+        "evidenciadoPor": "Paciente verbaliza dolor en miembros inferiores, refiere EVA 5/10, manifiesta dificultad para dormir y movilizarse",
         "noc": [
           {
             "codigo": "2102",
-            "etiqueta": "Nivel del dolor",
+            "resultado": "Nivel del dolor",
             "dominio": "5 Salud y calidad de vida",
             "clase": "V Sintomatología",
-            "escala": "1 Grave - 5 Ninguno",
             "indicadores": [
               {
                 "codigo": "210201",
@@ -6349,13 +6364,14 @@
                 "codigo": "210229",
                 "descripcion": "Vocalización negativa"
               }
-            ]
+            ],
+            "escala": "1 Grave - 5 Ninguno"
           }
         ],
         "nic": [
           {
             "codigo": "1415",
-            "etiqueta": "Manejo del dolor: crónico",
+            "intervencion": "Manejo del dolor: crónico",
             "dominio": "1 Fisiológico: básico",
             "clase": "E Favorecimiento del confort físico",
             "actividades": [
@@ -6373,15 +6389,16 @@
         "etiqueta": "Ingesta nutricional inadecuada",
         "dominio": "2 Nutrición",
         "clase": "1 Ingestión",
-        "relacionado_con": "Disminución del apetito, malestar digestivo, náuseas y dentadura incompleta",
-        "manifestado_por": "IMC bajo (21.8 kg/m²), malestar al comer, pérdida de peso y mucosa oral seca",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Disminución del apetito, malestar digestivo, náuseas y dentadura incompleta",
+        "evidenciadoPor": "IMC bajo (21.8 kg/m²), malestar al comer, pérdida de peso y mucosa oral seca",
         "noc": [
           {
             "codigo": "1008",
-            "etiqueta": "Estado nutricional: ingestión alimentaria y de líquidos",
+            "resultado": "Estado nutricional: ingestión alimentaria y de líquidos",
             "dominio": "2 Salud fisiológica",
             "clase": "K Digestión y nutrición",
-            "escala": "1 Desviación grave - 5 Sin desviación del rango normal",
             "indicadores": [
               {
                 "codigo": "100807",
@@ -6391,13 +6408,14 @@
                 "codigo": "100809",
                 "descripcion": "Ingesta oral de líquidos"
               }
-            ]
+            ],
+            "escala": "1 Desviación grave - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "1100",
-            "etiqueta": "Manejo de la nutrición",
+            "intervencion": "Manejo de la nutrición",
             "dominio": "1 Fisiológico: básico",
             "clase": "D Apoyo nutricional",
             "actividades": [
@@ -6415,15 +6433,16 @@
         "etiqueta": "Deterioro de la movilidad física",
         "dominio": "4 Actividad/reposo",
         "clase": "2 Actividad/ejercicio",
-        "relacionado_con": "Dolor articular crónico, debilidad muscular y dependencia funcional",
-        "manifestado_por": "Uso permanente de silla de ruedas, dificultad para caminar y debilidad en miembros inferiores",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Dolor articular crónico, debilidad muscular y dependencia funcional",
+        "evidenciadoPor": "Uso permanente de silla de ruedas, dificultad para caminar y debilidad en miembros inferiores",
         "noc": [
           {
             "codigo": "0201",
-            "etiqueta": "Ambular: silla de ruedas",
+            "resultado": "Ambular: silla de ruedas",
             "dominio": "1 Salud funcional",
             "clase": "C Movilidad",
-            "escala": "1 Nunca demostrado - 5 Siempre demostrado",
             "indicadores": [
               {
                 "codigo": "020113",
@@ -6433,13 +6452,14 @@
                 "codigo": "020123",
                 "descripcion": "Mantiene el funcionamiento de la silla de ruedas"
               }
-            ]
+            ],
+            "escala": "1 Nunca demostrado - 5 Siempre demostrado"
           }
         ],
         "nic": [
           {
             "codigo": "0846",
-            "etiqueta": "Cambio de posición: silla de ruedas",
+            "intervencion": "Cambio de posición: silla de ruedas",
             "dominio": "1 Fisiológico: básico",
             "clase": "C Manejo de la inmovilidad",
             "actividades": [
@@ -6457,15 +6477,16 @@
         "etiqueta": "Patrón de sueño ineficaz",
         "dominio": "4 Actividad/reposo",
         "clase": "1 Sueño/reposo",
-        "relacionado_con": "Dolor persistente, ansiedad e incomodidad física",
-        "manifestado_por": "Sueño fraccionado, insomnio, cansancio diurno y verbalización de mal descanso",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Dolor persistente, ansiedad e incomodidad física",
+        "evidenciadoPor": "Sueño fraccionado, insomnio, cansancio diurno y verbalización de mal descanso",
         "noc": [
           {
             "codigo": "0004",
-            "etiqueta": "Sueño",
+            "resultado": "Sueño",
             "dominio": "1 Salud funcional",
             "clase": "A Mantenimiento de la energía",
-            "escala": "1 Gravemente comprometido - 5 No comprometido",
             "indicadores": [
               {
                 "codigo": "000403",
@@ -6479,13 +6500,14 @@
                 "codigo": "000410",
                 "descripcion": "Se despierta a horas apropiadas"
               }
-            ]
+            ],
+            "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
         ],
         "nic": [
           {
             "codigo": "1850",
-            "etiqueta": "Mejora del sueño",
+            "intervencion": "Mejora del sueño",
             "dominio": "1 Fisiológico: básico",
             "clase": "F Facilitación del autocuidado",
             "actividades": [
@@ -6503,15 +6525,16 @@
         "etiqueta": "Disminución de la capacidad de alimentación",
         "dominio": "4 Actividad/reposo",
         "clase": "5 Autocuidado",
-        "relacionado_con": "Debilidad muscular, limitación funcional y dependencia parcial",
-        "manifestado_por": "Requiere ayuda para alimentarse, no coordina movimientos para uso de utensilios y fatiga al comer",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Debilidad muscular, limitación funcional y dependencia parcial",
+        "evidenciadoPor": "Requiere ayuda para alimentarse, no coordina movimientos para uso de utensilios y fatiga al comer",
         "noc": [
           {
             "codigo": "0303",
-            "etiqueta": "Conducta de autocuidado: comer",
+            "resultado": "Conducta de autocuidado: comer",
             "dominio": "1 Salud funcional",
             "clase": "D Autocuidado",
-            "escala": "1 Nunca demostrado - 5 Siempre demostrado",
             "indicadores": [
               {
                 "codigo": "030326",
@@ -6533,13 +6556,14 @@
                 "codigo": "030330",
                 "descripcion": "Mastica la comida"
               }
-            ]
+            ],
+            "escala": "1 Nunca demostrado - 5 Siempre demostrado"
           }
         ],
         "nic": [
           {
             "codigo": "1050",
-            "etiqueta": "Alimentación",
+            "intervencion": "Alimentación",
             "dominio": "1 Fisiológico: básico",
             "clase": "D Apoyo nutricional",
             "actividades": [
@@ -6557,15 +6581,16 @@
         "etiqueta": "Autogestión de la salud ineficaz",
         "dominio": "1 Promoción de la salud",
         "clase": "2 Gestión de la salud",
-        "relacionado_con": "Conocimiento insuficiente, adherencia irregular al tratamiento y recursos limitados",
-        "manifestado_por": "Refiere no seguir tratamientos anteriores y depende de otros para cumplir indicaciones médicas",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Conocimiento insuficiente, adherencia irregular al tratamiento y recursos limitados",
+        "evidenciadoPor": "Refiere no seguir tratamientos anteriores y depende de otros para cumplir indicaciones médicas",
         "noc": [
           {
             "codigo": "3102",
-            "etiqueta": "Automanejo: enfermedad crónica",
+            "resultado": "Automanejo: enfermedad crónica",
             "dominio": "4 Conocimiento y conducta de salud",
             "clase": "FF Manejo de la salud",
-            "escala": "1 Nunca demostrado - 5 Siempre demostrado",
             "indicadores": [
               {
                 "codigo": "310211",
@@ -6579,13 +6604,14 @@
                 "codigo": "310228",
                 "descripcion": "Utiliza estrategias de manejo del estrés"
               }
-            ]
+            ],
+            "escala": "1 Nunca demostrado - 5 Siempre demostrado"
           }
         ],
         "nic": [
           {
             "codigo": "5616",
-            "etiqueta": "Enseñanza: medicamentos prescritos",
+            "intervencion": "Enseñanza: medicamentos prescritos",
             "dominio": "2 Fisiológico: complejo",
             "clase": "H Manejo de la medicación",
             "actividades": [
@@ -6603,15 +6629,16 @@
         "etiqueta": "Riesgo de caídas en adultos",
         "dominio": "11 Seguridad/protección",
         "clase": "2 Lesión física",
-        "relacionado_con": "Debilidad muscular, uso de silla de ruedas y alteración del equilibrio",
-        "manifestado_por": "",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Debilidad muscular, uso de silla de ruedas y alteración del equilibrio",
+        "evidenciadoPor": "",
         "noc": [
           {
             "codigo": "1909",
-            "etiqueta": "Conducta de prevención de caídas",
+            "resultado": "Conducta de prevención de caídas",
             "dominio": "4 Conocimiento y conducta de salud",
             "clase": "HH Seguridad",
-            "escala": "1 Nunca demostrado - 5 Siempre demostrado",
             "indicadores": [
               {
                 "codigo": "190923",
@@ -6621,13 +6648,14 @@
                 "codigo": "190928",
                 "descripcion": "Presta atención al entorno"
               }
-            ]
+            ],
+            "escala": "1 Nunca demostrado - 5 Siempre demostrado"
           }
         ],
         "nic": [
           {
             "codigo": "6490",
-            "etiqueta": "Prevención de caídas",
+            "intervencion": "Prevención de caídas",
             "dominio": "4 Seguridad",
             "clase": "V Manejo del riesgo",
             "actividades": [
@@ -6645,15 +6673,16 @@
         "etiqueta": "Riesgo de autoestima inadecuada crónica",
         "dominio": "6 Autopercepción",
         "clase": "2 Autoestima",
-        "relacionado_con": "Dependencia de otros para actividades básicas, expresiones de frustración o inutilidad y preocupación extrema por la pérdida de autonomía",
-        "manifestado_por": "",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Dependencia de otros para actividades básicas, expresiones de frustración o inutilidad y preocupación extrema por la pérdida de autonomía",
+        "evidenciadoPor": "",
         "noc": [
           {
             "codigo": "1205",
-            "etiqueta": "Autoestima",
+            "resultado": "Autoestima",
             "dominio": "3 Salud psicosocial",
             "clase": "M Bienestar psicológico",
-            "escala": "1 Nunca positivo - 5 Siempre positivo",
             "indicadores": [
               {
                 "codigo": "120501",
@@ -6663,13 +6692,14 @@
                 "codigo": "120502",
                 "descripcion": "Aceptación de las propias limitaciones"
               }
-            ]
+            ],
+            "escala": "1 Nunca positivo - 5 Siempre positivo"
           }
         ],
         "nic": [
           {
             "codigo": "5400",
-            "etiqueta": "Mejora de la autoestima",
+            "intervencion": "Mejora de la autoestima",
             "dominio": "3 Conductual",
             "clase": "R Ayuda para el afrontamiento",
             "actividades": [
@@ -6686,20 +6716,27 @@
   },
   {
     "id": "PAE-029",
-    "titulo": "Neumon?a aspirativa, colestasis leve y desnutrici?n aguda leve en paciente escolar",
-    "establecimiento": "Hospital II-1 Moyobamba",
-    "servicio": "Pediatr?a (cama 607)",
-    "paciente": {
-      "iniciales": "E.C.M.",
-      "edad": "6 a?os",
-      "sexo": "Masculino",
-      "etapa_vida": "Pediatr?a (escolar)"
-    },
-    "diagnostico_medico": [
+    "titulo": "PAE en paciente escolar con neumon?a aspirativa",
+    "patologia": "Neumon?a aspirativa",
+    "area": "Pediatr?a",
+    "perfilPaciente": "Escolar masculino de 6 a?os, hospitalizado en cama 607 (caso anonimizado)",
+    "signosVitales": "FC 88?130 lpm ? FR 24?38 rpm ? T? 36.6?38.5 ?C ? SatO? 94?99 % con O? por c?nula binasal a 2 L/min",
+    "resumen": "Neumon?a aspirativa con colestasis leve en estudio, desnutrici?n aguda leve, hipertermia y riesgo de infecci?n sist?mica.",
+    "diagnosticosMedicos": [
       "Neumon?a aspirativa",
       "Colestasis leve en estudio",
       "Desnutrici?n aguda leve",
       "Vigilancia por riesgo de infecci?n sist?mica"
+    ],
+    "palabrasClave": [
+      "neumonia",
+      "neumonia aspirativa",
+      "pediatria",
+      "hipertermia",
+      "desnutricion",
+      "oxigenoterapia",
+      "ansiedad",
+      "piel"
     ],
     "diagnosticos": [
       {
@@ -6707,15 +6744,16 @@
         "etiqueta": "Patr?n respiratorio ineficaz",
         "dominio": "4 Actividad/reposo",
         "clase": "4 Cardiopulmonar",
-        "relacionado_con": "Acumulaci?n de secreciones en las v?as respiratorias secundarias a neumon?a aspirativa",
-        "manifestado_por": "Estertores crepitantes bilaterales, taquipnea (FR 24?38 rpm), uso de ox?geno suplementario por c?nula binasal a 2 L/min, postura pasiva y tos productiva persistente",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Acumulaci?n de secreciones en las v?as respiratorias secundarias a neumon?a aspirativa",
+        "evidenciadoPor": "Estertores crepitantes bilaterales, taquipnea (FR 24?38 rpm), uso de ox?geno suplementario por c?nula binasal a 2 L/min, postura pasiva y tos productiva persistente",
         "noc": [
           {
             "codigo": "0410",
-            "etiqueta": "Funci?n respiratoria: permeabilidad de las v?as respiratorias",
+            "resultado": "Funci?n respiratoria: permeabilidad de las v?as respiratorias",
             "dominio": "2 Salud fisiol?gica",
             "clase": "E Cardiopulmonar",
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
             "indicadores": [
               {
                 "codigo": "041004",
@@ -6729,13 +6767,14 @@
                 "codigo": "041018",
                 "descripcion": "Uso de m?sculos accesorios"
               }
-            ]
+            ],
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "3390",
-            "etiqueta": "Ayuda a la ventilaci?n",
+            "intervencion": "Ayuda a la ventilaci?n",
             "dominio": "2 Fisiol?gico: complejo",
             "clase": "K Manejo respiratorio",
             "actividades": [
@@ -6754,15 +6793,16 @@
         "etiqueta": "Ingesta nutricional inadecuada",
         "dominio": "2 Nutrici?n",
         "clase": "1 Ingesta alimentaria",
-        "relacionado_con": "Disminuci?n del apetito y v?mitos biliosos secundarios a infecci?n respiratoria aguda",
-        "manifestado_por": "Hiporexia, v?mitos, mucosas secas, palidez, aspecto delgado y signos de desnutrici?n aguda leve",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Disminuci?n del apetito y v?mitos biliosos secundarios a infecci?n respiratoria aguda",
+        "evidenciadoPor": "Hiporexia, v?mitos, mucosas secas, palidez, aspecto delgado y signos de desnutrici?n aguda leve",
         "noc": [
           {
             "codigo": "1008",
-            "etiqueta": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
+            "resultado": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
             "dominio": "2 Salud fisiol?gica",
             "clase": "K Digesti?n y nutrici?n",
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
             "indicadores": [
               {
                 "codigo": "100807",
@@ -6772,13 +6812,14 @@
                 "codigo": "100809",
                 "descripcion": "Ingesta oral de l?quidos"
               }
-            ]
+            ],
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "1100",
-            "etiqueta": "Manejo de la nutrici?n",
+            "intervencion": "Manejo de la nutrici?n",
             "dominio": "1 Fisiol?gico: b?sico",
             "clase": "D Apoyo nutricional",
             "actividades": [
@@ -6797,15 +6838,16 @@
         "etiqueta": "Hipertermia",
         "dominio": "11 Seguridad/protecci?n",
         "clase": "1 Respuesta inmunol?gica",
-        "relacionado_con": "Procesos infecciosos pulmonares (neumon?a aspirativa)",
-        "manifestado_por": "Temperatura de hasta 38.5 ?C, piel caliente y h?meda, decaimiento general y leucocitosis (13,120 /?L) con neutrofilia (75 %)",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Procesos infecciosos pulmonares (neumon?a aspirativa)",
+        "evidenciadoPor": "Temperatura de hasta 38.5 ?C, piel caliente y h?meda, decaimiento general y leucocitosis (13,120 /?L) con neutrofilia (75 %)",
         "noc": [
           {
             "codigo": "0800",
-            "etiqueta": "Estado t?rmico",
+            "resultado": "Estado t?rmico",
             "dominio": "2 Fisiol?gico: B?sico",
             "clase": "A Regulaci?n de la temperatura",
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
             "indicadores": [
               {
                 "codigo": "080001",
@@ -6815,13 +6857,14 @@
                 "codigo": "080002",
                 "descripcion": "P?rdida de calor adecuada"
               }
-            ]
+            ],
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "3786",
-            "etiqueta": "Manejo de la hipertermia",
+            "intervencion": "Manejo de la hipertermia",
             "dominio": "2 Fisiol?gico: complejo",
             "clase": "M Termorregulaci?n",
             "actividades": [
@@ -6840,15 +6883,16 @@
         "etiqueta": "Riesgo de infecci?n",
         "dominio": "11 Seguridad/protecci?n",
         "clase": "1 Respuesta inmunol?gica",
-        "relacionado_con": "Acceso venoso perif?rico, desnutrici?n leve, hospitalizaci?n prolongada, inmovilidad y antibioterapia de amplio espectro",
-        "manifestado_por": "",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Acceso venoso perif?rico, desnutrici?n leve, hospitalizaci?n prolongada, inmovilidad y antibioterapia de amplio espectro",
+        "evidenciadoPor": "",
         "noc": [
           {
             "codigo": "0702",
-            "etiqueta": "Estado inmune",
+            "resultado": "Estado inmune",
             "dominio": "2 Salud fisiol?gica",
             "clase": "H Respuesta inmune",
-            "escala": "1 Gravemente comprometido - 5 No comprometido",
             "indicadores": [
               {
                 "codigo": "070207",
@@ -6858,13 +6902,14 @@
                 "codigo": "070223",
                 "descripcion": "Resistencia a las infecciones"
               }
-            ]
+            ],
+            "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
         ],
         "nic": [
           {
             "codigo": "6550",
-            "etiqueta": "Protecci?n contra las infecciones",
+            "intervencion": "Protecci?n contra las infecciones",
             "dominio": "4 Seguridad",
             "clase": "V Manejo del riesgo",
             "actividades": [
@@ -6883,15 +6928,16 @@
         "etiqueta": "Integridad de la piel comprometida",
         "dominio": "11 Seguridad/protecci?n",
         "clase": "2 Lesi?n f?sica",
-        "relacionado_con": "Inmovilidad prolongada, desnutrici?n, fiebre y estado hipoh?drico",
-        "manifestado_por": "Enrojecimiento localizado en gl?teo izquierdo, piel seca, postura en dec?bito mantenida y ?rea de presi?n con hiperemia",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Inmovilidad prolongada, desnutrici?n, fiebre y estado hipoh?drico",
+        "evidenciadoPor": "Enrojecimiento localizado en gl?teo izquierdo, piel seca, postura en dec?bito mantenida y ?rea de presi?n con hiperemia",
         "noc": [
           {
             "codigo": "1102",
-            "etiqueta": "Estado del tejido cut?neo",
+            "resultado": "Estado del tejido cut?neo",
             "dominio": "1 Salud funcional",
             "clase": "L Integridad tisular: piel y membranas mucosas",
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
             "indicadores": [
               {
                 "codigo": "110201",
@@ -6905,13 +6951,14 @@
                 "codigo": "110204",
                 "descripcion": "Integridad de la piel"
               }
-            ]
+            ],
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "3584",
-            "etiqueta": "Cuidados de la piel: tratamiento t?pico",
+            "intervencion": "Cuidados de la piel: tratamiento t?pico",
             "dominio": "2 Fisiol?gico: complejo",
             "clase": "L Manejo de la piel/heridas",
             "actividades": [
@@ -6930,15 +6977,16 @@
         "etiqueta": "Ansiedad",
         "dominio": "9 Afrontamiento/tolerancia al estr?s",
         "clase": "2 Respuestas de afrontamiento",
-        "relacionado_con": "Hospitalizaci?n y exposici?n a procedimientos invasivos en ambiente extra?o",
-        "manifestado_por": "Llanto frecuente, postura defensiva, evitaci?n del contacto visual, expresi?n de temor y necesidad constante de la madre",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Hospitalizaci?n y exposici?n a procedimientos invasivos en ambiente extra?o",
+        "evidenciadoPor": "Llanto frecuente, postura defensiva, evitaci?n del contacto visual, expresi?n de temor y necesidad constante de la madre",
         "noc": [
           {
             "codigo": "1211",
-            "etiqueta": "Nivel de ansiedad",
+            "resultado": "Nivel de ansiedad",
             "dominio": "3 Salud psicosocial",
             "clase": "M Bienestar psicol?gico",
-            "escala": "1 Grave - 5 Ninguno",
             "indicadores": [
               {
                 "codigo": "121104",
@@ -6948,13 +6996,14 @@
                 "codigo": "121101",
                 "descripcion": "Inquietud"
               }
-            ]
+            ],
+            "escala": "1 Grave - 5 Ninguno"
           }
         ],
         "nic": [
           {
             "codigo": "5820",
-            "etiqueta": "Disminuci?n de la ansiedad",
+            "intervencion": "Disminuci?n de la ansiedad",
             "dominio": "3 Conductual",
             "clase": "T Favorecimiento del confort psicol?gico",
             "actividades": [
@@ -6972,23 +7021,27 @@
   },
   {
     "id": "PAE-030",
-    "titulo": "Infecci?n del tracto urinario en resoluci?n y probable pielonefritis en adolescente",
-    "establecimiento": "Hospital II-1 Rioja",
-    "servicio": "Pediatr?a (cama 213 C)",
-    "paciente": {
-      "iniciales": "V.R.Z.",
-      "edad": "14 a?os",
-      "sexo": "Femenino",
-      "peso": "39 - 41 kg",
-      "talla": "1.40 - 1.49 m",
-      "imc": "18.4 kg/m?",
-      "etapa_vida": "Pediatr?a (adolescente)"
-    },
-    "diagnostico_medico": [
+    "titulo": "PAE en adolescente con ITU y probable pielonefritis",
+    "patologia": "Infecci?n del tracto urinario / probable pielonefritis",
+    "area": "Pediatr?a",
+    "perfilPaciente": "Adolescente femenina de 14 a?os, 39?41 kg, 1.40?1.49 m, IMC 18.4 kg/m? (caso anonimizado)",
+    "signosVitales": "PA 90/60 mmHg ? FC 90?120 lpm ? FR 20 rpm ? T? 36.2?37 ?C ? SatO? 96?97 % (FiO? 21 %)",
+    "resumen": "ITU en resoluci?n con probable pielonefritis, dolor abdominal/lumbar (EVA 5/10), v?mitos persistentes, cetonuria 2++ e intolerancia oral inicial.",
+    "diagnosticosMedicos": [
       "Infecci?n del tracto urinario en resoluci?n",
       "Probable pielonefritis (pendiente de correlaci?n con ecograf?a renal)",
       "Dolor abdominal/lumbar asociado a proceso infeccioso urinario",
       "N?useas y v?mitos con intolerancia inicial a la v?a oral"
+    ],
+    "palabrasClave": [
+      "ITU",
+      "infeccion urinaria",
+      "pielonefritis",
+      "adolescente",
+      "dolor agudo",
+      "vomitos",
+      "cetonuria",
+      "amikacina"
     ],
     "diagnosticos": [
       {
@@ -6996,16 +7049,16 @@
         "etiqueta": "Dolor agudo",
         "dominio": "12 Confort",
         "clase": "1 Confort f?sico",
-        "relacionado_con": "Proceso inflamatorio e infeccioso del tracto urinario, probable compromiso renal y respuesta inflamatoria local",
-        "manifestado_por": "Verbalizaci?n de dolor abdominal y lumbar, EVA 5/10, dolor a la palpaci?n abdominal, pu?o percusi?n lumbar derecha positiva y facies de malestar",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Proceso inflamatorio e infeccioso del tracto urinario, probable compromiso renal y respuesta inflamatoria local",
+        "evidenciadoPor": "Verbalizaci?n de dolor abdominal y lumbar, EVA 5/10, dolor a la palpaci?n abdominal, pu?o percusi?n lumbar derecha positiva y facies de malestar",
         "noc": [
           {
             "codigo": "2102",
-            "etiqueta": "Nivel del dolor",
+            "resultado": "Nivel del dolor",
             "dominio": "V Salud y calidad de vida",
             "clase": "V Sintomatolog?a",
-            "escala": "1 Grave - 5 Ninguno",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "210201",
@@ -7015,13 +7068,14 @@
                 "codigo": "210206",
                 "descripcion": "Expresiones faciales de dolor"
               }
-            ]
+            ],
+            "escala": "1 Grave - 5 Ninguno"
           }
         ],
         "nic": [
           {
             "codigo": "1410",
-            "etiqueta": "Manejo del dolor: agudo",
+            "intervencion": "Manejo del dolor: agudo",
             "dominio": "1 Fisiol?gico: b?sico",
             "clase": "E Favorecimiento del confort f?sico",
             "actividades": [
@@ -7039,16 +7093,16 @@
         "etiqueta": "Volumen de l?quidos inadecuado",
         "dominio": "2 Nutrici?n",
         "clase": "5 Hidrataci?n",
-        "relacionado_con": "P?rdidas gastrointestinales secundarias a v?mitos persistentes y disminuci?n de la ingesta oral",
-        "manifestado_por": "Mucosas semihidratadas, n?useas y v?mitos posteriores a la ingesta, intolerancia inicial a dieta blanda y cetonas 2++ en orina",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "P?rdidas gastrointestinales secundarias a v?mitos persistentes y disminuci?n de la ingesta oral",
+        "evidenciadoPor": "Mucosas semihidratadas, n?useas y v?mitos posteriores a la ingesta, intolerancia inicial a dieta blanda y cetonas 2++ en orina",
         "noc": [
           {
             "codigo": "0602",
-            "etiqueta": "Hidrataci?n",
+            "resultado": "Hidrataci?n",
             "dominio": "II Salud fisiol?gica",
             "clase": "G L?quidos y electr?litos",
-            "escala": "1 Gravemente comprometido - 5 No comprometido",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "060202",
@@ -7058,13 +7112,14 @@
                 "codigo": "060215",
                 "descripcion": "Ingesta de l?quidos en los niveles recomendados"
               }
-            ]
+            ],
+            "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
         ],
         "nic": [
           {
             "codigo": "4120",
-            "etiqueta": "Manejo de l?quidos",
+            "intervencion": "Manejo de l?quidos",
             "dominio": "2 Fisiol?gico: complejo",
             "clase": "N Manejo de la perfusi?n tisular",
             "actividades": [
@@ -7082,16 +7137,16 @@
         "etiqueta": "Ingesta nutricional inadecuada",
         "dominio": "2 Nutrici?n",
         "clase": "1 Ingesti?n",
-        "relacionado_con": "N?useas, v?mitos, disminuci?n del apetito e intolerancia inicial a la dieta",
-        "manifestado_por": "Rechazo o baja tolerancia a dieta blanda, v?mitos posteriores a la ingesta, apetito disminuido, cetonuria 2++ y palidez",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "N?useas, v?mitos, disminuci?n del apetito e intolerancia inicial a la dieta",
+        "evidenciadoPor": "Rechazo o baja tolerancia a dieta blanda, v?mitos posteriores a la ingesta, apetito disminuido, cetonuria 2++ y palidez",
         "noc": [
           {
             "codigo": "1008",
-            "etiqueta": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
+            "resultado": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
             "dominio": "II Salud fisiol?gica",
             "clase": "K Digesti?n y nutrici?n",
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal",
-            "puntuacion_inicio": 2,
             "indicadores": [
               {
                 "codigo": "100807",
@@ -7101,13 +7156,14 @@
                 "codigo": "100809",
                 "descripcion": "Ingesta oral de l?quidos"
               }
-            ]
+            ],
+            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "1100",
-            "etiqueta": "Manejo de la nutrici?n",
+            "intervencion": "Manejo de la nutrici?n",
             "dominio": "1 Fisiol?gico: b?sico",
             "clase": "D Apoyo nutricional",
             "actividades": [
@@ -7125,16 +7181,16 @@
         "etiqueta": "Eliminaci?n urinaria deficiente",
         "dominio": "3 Eliminaci?n e intercambio",
         "clase": "1 Funci?n urinaria",
-        "relacionado_con": "Proceso infeccioso del tracto urinario y probable compromiso de v?as urinarias altas",
-        "manifestado_por": "Diagn?stico m?dico de infecci?n del tracto urinario, orina turbia, leucocitos 20?25 por campo, bacterias en cantidad regular y hemat?es 4?6 por campo",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Proceso infeccioso del tracto urinario y probable compromiso de v?as urinarias altas",
+        "evidenciadoPor": "Diagn?stico m?dico de infecci?n del tracto urinario, orina turbia, leucocitos 20?25 por campo, bacterias en cantidad regular y hemat?es 4?6 por campo",
         "noc": [
           {
             "codigo": "0503",
-            "etiqueta": "Eliminaci?n urinaria",
+            "resultado": "Eliminaci?n urinaria",
             "dominio": "II Salud fisiol?gica",
             "clase": "F Eliminaci?n",
-            "escala": "1 Gravemente comprometido - 5 No comprometido",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "050304",
@@ -7144,13 +7200,14 @@
                 "codigo": "050303",
                 "descripcion": "Cantidad de orina"
               }
-            ]
+            ],
+            "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
         ],
         "nic": [
           {
             "codigo": "0590",
-            "etiqueta": "Manejo de la eliminaci?n urinaria",
+            "intervencion": "Manejo de la eliminaci?n urinaria",
             "dominio": "1 Fisiol?gico: b?sico",
             "clase": "B Manejo de la evacuaci?n",
             "actividades": [
@@ -7168,16 +7225,16 @@
         "etiqueta": "Confort f?sico deteriorado",
         "dominio": "12 Confort",
         "clase": "1 Confort f?sico",
-        "relacionado_con": "Proceso infeccioso agudo, hospitalizaci?n, dolor abdominal/lumbar, n?useas, v?mitos y presencia de v?a venosa perif?rica",
-        "manifestado_por": "Paciente deca?da, poco animada, somnolienta por momentos, en reposo y con necesidad de cambios de posici?n",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Proceso infeccioso agudo, hospitalizaci?n, dolor abdominal/lumbar, n?useas, v?mitos y presencia de v?a venosa perif?rica",
+        "evidenciadoPor": "Paciente deca?da, poco animada, somnolienta por momentos, en reposo y con necesidad de cambios de posici?n",
         "noc": [
           {
             "codigo": "2010",
-            "etiqueta": "Estado de comodidad: f?sica",
+            "resultado": "Estado de comodidad: f?sica",
             "dominio": "V Salud y calidad de vida",
             "clase": "U Salud y situaci?n vital percibidas",
-            "escala": "1 Gravemente comprometido - 5 No comprometido",
-            "puntuacion_inicio": 3,
             "indicadores": [
               {
                 "codigo": "201002",
@@ -7191,13 +7248,14 @@
                 "codigo": "201009",
                 "descripcion": "Nivel de energ?a"
               }
-            ]
+            ],
+            "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
         ],
         "nic": [
           {
             "codigo": "6482",
-            "etiqueta": "Manejo del confort",
+            "intervencion": "Manejo del confort",
             "dominio": "1 Fisiol?gico: b?sico",
             "clase": "E Favorecimiento del confort f?sico",
             "actividades": [
