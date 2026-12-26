@@ -213,7 +213,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
       }
     >();
 
-    if (sala === "planes") for (const pae of paes) {
+    for (const pae of paes) {
       for (const dx of pae.diagnosticos) {
         let entry = mapa.get(dx.codigo);
         if (!entry) {
@@ -433,7 +433,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
 
     const items: SugerenciaItem[] = [];
 
-    for (const pae of paes) {
+    if (sala === "planes") for (const pae of paes) {
       const txt = normalizar(
         `${pae.id} ${pae.titulo} ${pae.patologia} ${pae.area} ${pae.palabrasClave.join(" ")}`
       );
