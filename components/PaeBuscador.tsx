@@ -1,6 +1,6 @@
 "use client";
-
-import { FormEvent, useMemo, useState } from "react";
+import { supabase } from "../lib/supabase";
+import { FormEvent, useMemo, useState, useEffect } from "react";
 
 export interface NocItem {
   codigo: string;
@@ -181,6 +181,23 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
   const [correo, setCorreo] = useState("");
   const [clave, setClave] = useState("");
   const [avisoAcceso, setAvisoAcceso] = useState("");
+  const [modoAcceso, setModoAcceso] = useState<"login" | "registro">("login");
+  const [cargandoAcceso, setCargandoAcceso] = useState(false);
+  const [usuarioCorreo, setUsuarioCorreo] = useState<string | null>(null);
+
+  useEffect(() => {
+    supabase.auth.getSession().then(({ data }) => {
+      if (data.session?.user?.email) {
+        setUsuarioCorreo(data.session.user.email);
+      }
+    });
+    const { data: listener } = supabase.auth.onAuthStateChange((_event, session) => {
+      setUsuarioCorreo(session?.user?.email ?? null);
+    });
+    return () => {
+      listener.subscription.unsubscribe();
+    };
+  }, []);
 
   const [consulta, setConsulta] = useState("");
   const [mostrarSugerencias, setMostrarSugerencias] = useState(false);
@@ -643,14 +660,48 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
     setMostrarSugerencias(false);
   }
 
-  function manejarAcceso(e: FormEvent) {
+  async function manejarAcceso(e: FormEvent) {
     e.preventDefault();
-    if (!correo.trim()) {
-      setAvisoAcceso("Ingresa un correo o entra directo al buscador.");
+    if (!correo.trim() || !clave.trim()) {
+      setAvisoAcceso("Ingresa tu correo y contrase\u00f1a.");
+      return;
+    }
+    if (modoAcceso === "registro" && clave.length < 6) {
+      setAvisoAcceso("La contrase\u00f1a debe tener al menos 6 caracteres.");
       return;
     }
     setAvisoAcceso("");
-    setVista("buscador");
+    setCargandoAcceso(true);
+    try {
+      if (modoAcceso === "login") {
+        const { error } = await supabase.auth.signInWithPassword({
+          email: correo.trim(),
+          password: clave,
+        });
+        if (error) {
+          setAvisoAcceso("Correo o contrase\u00f1a incorrectos.");
+          return;
+        }
+        setVista("buscador");
+      } else {
+        const { data, error } = await supabase.auth.signUp({
+          email: correo.trim(),
+          password: clave,
+        });
+        if (error) {
+          setAvisoAcceso(error.message || "No se pudo crear la cuenta.");
+          return;
+        }
+        if (data.session) {
+          setVista("buscador");
+        } else {
+          setAvisoAcceso("Cuenta creada. Revisa tu correo para confirmarla e inicia sesi\u00f3n.");
+          setModoAcceso("login");
+        }
+      }
+    } finally {
+      setCargandoAcceso(false);
+    }
   }
 
   // -------- VISTA 1: PORTADA EDITORIAL --------
@@ -782,7 +833,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
                     </svg>
                   </span>
                   <h2 className="text-lg font-semibold text-[#152924]">
-                    Iniciar sesión
+                    {modoAcceso === "login" ? "Iniciar sesi\u00f3n" : "Crear cuenta"}
                   </h2>
                 </div>
                 <p className="mt-1.5 text-xs text-[#645C4E]">
@@ -835,9 +886,25 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
 
                   <button
                     type="submit"
-                    className="w-full rounded-xl bg-[#1E433A] px-4 py-3 text-sm font-semibold text-[#FAF8F4] transition hover:bg-[#16332C]"
+                    className="w-full rounded-xl bg-[#1E433A] px-4 py-3 text-sm font-semibold text-[#FAF8F4] transition hover:bg-[#16332C]" disabled={cargandoAcceso}>
+                    {cargandoAcceso
+                      ? "Procesando..."
+                      : modoAcceso === "login"
+                      ? "Entrar a PAE Cl\u00ednico"
+                      : "Crear mi cuenta"}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setModoAcceso(modoAcceso === "login" ? "registro" : "login");
+                      setAvisoAcceso("");
+                    }}
+                    className="w-full text-center text-xs font-medium text-[#1E433A] underline underline-offset-4 hover:text-[#152924]"
                   >
-                    Entrar a PAE Clínico
+                    {modoAcceso === "login"
+                      ? "\u00bfNo tienes cuenta? Crear cuenta"
+                      : "\u00bfYa tienes cuenta? Iniciar sesi\u00f3n"}
                   </button>
                 </form>
 
@@ -856,8 +923,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
                 </button>
 
                 <p className="mt-5 text-center text-[11px] leading-relaxed text-[#7D7465]">
-                  Modo prototipo: el acceso con cuentas se activará cuando
-                  conectemos la base de datos.
+                  Acceso protegido con Supabase. Tus datos est\u00e1n seguros.
                 </p>
               </div>
             </div>
