@@ -3270,7 +3270,7 @@
         ]
       }
     ]
-  }, [
+  }, 
   {
     "id": "PAE-014",
     "titulo": "PAE en emergencia: insuficiencia respiratoria aguda mixta y comorbilidades",
@@ -3730,7 +3730,7 @@
       }
     ]
   }
-], {
+, {
   "id": "PAE-016",
   "titulo": "PAE en emergencia: obstrucción intestinal asociada a constipación e ITU",
   "patologia": "Obstrucción intestinal asociada a constipación",
