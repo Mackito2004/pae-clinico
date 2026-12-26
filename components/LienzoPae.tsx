@@ -30,7 +30,7 @@ export interface LienzoNandaItem {
 
 interface LienzoPaeProps {
   nandaCatalogo: LienzoNandaItem[];
-  nocCatalogo: LienzoNocItem[];
+  nocCatalogo: LienzoNicItem[] extends never ? never : LienzoNocItem[];
   nicCatalogo: LienzoNicItem[];
 }
 
@@ -73,6 +73,14 @@ function escaparHtml(texto: string) {
     .replace(/\n/g, "<br/>");
 }
 
+function formatearNegritasWord(texto: string) {
+  const escapado = escaparHtml(texto);
+  return escapado.replace(
+    /^(Código:|Etiqueta:|Dominio:|Clase:|Dx:|Indicadores:|Actividades:|Escala:)/gm,
+    "<strong>$1</strong>"
+  );
+}
+
 export default function LienzoPae({
   nandaCatalogo,
   nocCatalogo,
@@ -86,6 +94,10 @@ export default function LienzoPae({
   const [tipoBusqueda, setTipoBusqueda] = useState<TipoBusqueda>("nanda");
   const [termino, setTermino] = useState("");
   const [mostrarBuscador, setMostrarBuscador] = useState(true);
+
+  // Selector de indicadores NOC / actividades NIC por código
+  const [itemExpandido, setItemExpandido] = useState<string | null>(null);
+  const [seleccionados, setSeleccionados] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     try {
@@ -172,6 +184,27 @@ export default function LienzoPae({
     );
   }
 
+  function alternarItemExpandido(clave: string, lista: string[]) {
+    if (itemExpandido === clave) {
+      setItemExpandido(null);
+      return;
+    }
+    setItemExpandido(clave);
+    const inicial: Record<string, boolean> = {};
+    lista.forEach((_, idx) => {
+      inicial[String(idx)] = false;
+    });
+    setSeleccionados(inicial);
+  }
+
+  function marcarTodos(lista: string[], estado: boolean) {
+    const nuevo: Record<string, boolean> = {};
+    lista.forEach((_, idx) => {
+      nuevo[String(idx)] = estado;
+    });
+    setSeleccionados(nuevo);
+  }
+
   function agregarFila() {
     const nueva = crearFilaVacia();
     setFilas((prev) => [...prev, nueva]);
@@ -212,9 +245,9 @@ export default function LienzoPae({
       .map(
         (f) => `
           <tr>
-            <td style="border:1px solid #1E433A;padding:8px;vertical-align:top;">${escaparHtml(f.nanda)}</td>
-            <td style="border:1px solid #1E433A;padding:8px;vertical-align:top;">${escaparHtml(f.noc)}</td>
-            <td style="border:1px solid #1E433A;padding:8px;vertical-align:top;">${escaparHtml(f.nic)}</td>
+            <td style="border:1px solid #1E433A;padding:8px;vertical-align:top;">${formatearNegritasWord(f.nanda)}</td>
+            <td style="border:1px solid #1E433A;padding:8px;vertical-align:top;">${formatearNegritasWord(f.noc)}</td>
+            <td style="border:1px solid #1E433A;padding:8px;vertical-align:top;">${formatearNegritasWord(f.nic)}</td>
             <td style="border:1px solid #1E433A;padding:8px;vertical-align:top;">${escaparHtml(f.fundamento)}</td>
             <td style="border:1px solid #1E433A;padding:8px;vertical-align:top;">${escaparHtml(f.evaluacion)}</td>
           </tr>`
@@ -271,7 +304,7 @@ export default function LienzoPae({
             Lienzo de Plan de Cuidados (PAE)
           </h2>
           <p className="text-xs text-[#645C4E]">
-            Busca e inserta NANDA, NOC o NIC directo en la fila #{indiceFilaDestino + 1} sin salir de esta pantalla.
+            Elige tus indicadores NOC y actividades NIC antes de insertarlos en la fila #{indiceFilaDestino + 1}.
           </p>
         </div>
 
@@ -316,7 +349,10 @@ export default function LienzoPae({
                 <button
                   key={tipo}
                   type="button"
-                  onClick={() => setTipoBusqueda(tipo)}
+                  onClick={() => {
+                    setTipoBusqueda(tipo);
+                    setItemExpandido(null);
+                  }}
                   className={`rounded-lg px-3 py-1.5 text-xs font-semibold uppercase tracking-wide transition ${
                     tipoBusqueda === tipo
                       ? "bg-[#152924] text-[#FAF8F4]"
@@ -331,13 +367,16 @@ export default function LienzoPae({
             <input
               type="text"
               value={termino}
-              onChange={(e) => setTermino(e.target.value)}
+              onChange={(e) => {
+                setTermino(e.target.value);
+                setItemExpandido(null);
+              }}
               placeholder={`Buscar ${tipoBusqueda.toUpperCase()} por código o nombre...`}
               className="flex-1 rounded-lg border border-[#D8D0C1] bg-white px-3 py-1.5 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:outline-none"
             />
           </div>
 
-          <div className="mt-3 max-h-48 space-y-2 overflow-y-auto pr-1">
+          <div className="mt-3 max-h-72 space-y-2 overflow-y-auto pr-1">
             {resultados.length === 0 ? (
               <p className="py-2 text-center text-xs text-[#7D7465]">
                 No se encontraron resultados para “{termino}”.
@@ -353,18 +392,25 @@ export default function LienzoPae({
                       [{item.codigo}] {item.etiqueta}
                     </p>
                     <p className="truncate text-[11px] text-[#645C4E]">
-                      {item.dominio} · {item.clase}
+                      Dominio: {item.dominio} · Clase: {item.clase}
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={() => {
-                      const bloques = [`[${item.codigo}] ${item.etiqueta}`];
-                      if (item.dominio || item.clase) {
-                        bloques.push(`${item.dominio} · ${item.clase}`);
+                      const bloques = [
+                        `Código: ${item.codigo} ${item.etiqueta}`,
+                        `Dominio: ${item.dominio}`,
+                        `Clase: ${item.clase}`,
+                      ];
+                      if (item.relacionadoCon || item.evidenciadoPor) {
+                        const dxPartes = [item.etiqueta];
+                        if (item.relacionadoCon) dxPartes.push(`r/c ${item.relacionadoCon}`);
+                        if (item.evidenciadoPor) dxPartes.push(`m/p ${item.evidenciadoPor}`);
+                        bloques.push(`Dx: ${dxPartes.join(" ")}`);
+                      } else {
+                        bloques.push(`Dx: ${item.etiqueta}`);
                       }
-                      if (item.relacionadoCon) bloques.push(`r/c ${item.relacionadoCon}`);
-                      if (item.evidenciadoPor) bloques.push(`m/p ${item.evidenciadoPor}`);
                       insertarEnFila("nanda", bloques.join("\n"));
                     }}
                     className="shrink-0 rounded-lg bg-[#1E433A] px-2.5 py-1 text-[11px] font-medium text-[#FAF8F4] transition hover:bg-[#152924]"
@@ -374,72 +420,218 @@ export default function LienzoPae({
                 </div>
               ))
             ) : tipoBusqueda === "noc" ? (
-              (resultados as LienzoNocItem[]).map((item) => (
-                <div
-                  key={item.codigo}
-                  className="flex items-start justify-between gap-3 rounded-lg border border-[#E5DFD3] bg-white px-3 py-2"
-                >
-                  <div className="min-w-0">
-                    <p className="truncate text-xs font-semibold text-[#152924]">
-                      [{item.codigo}] {item.resultado}
-                    </p>
-                    <p className="truncate text-[11px] text-[#645C4E]">
-                      Escala: {item.escala}
-                    </p>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      const texto = [
-                        `[${item.codigo}] ${item.resultado}`,
-                        `Escala: ${item.escala}`,
-                        item.indicadores.length > 0
-                          ? `Indicadores:\n${item.indicadores.map((i) => `- ${i}`).join("\n")}`
-                          : "",
-                      ]
-                        .filter(Boolean)
-                        .join("\n");
-                      insertarEnFila("noc", texto);
-                    }}
-                    className="shrink-0 rounded-lg bg-[#1E433A] px-2.5 py-1 text-[11px] font-medium text-[#FAF8F4] transition hover:bg-[#152924]"
+              (resultados as LienzoNocItem[]).map((item) => {
+                const clave = `noc-${item.codigo}`;
+                const abierto = itemExpandido === clave;
+                const cantidadMarcada = item.indicadores.filter(
+                  (_, idx) => seleccionados[String(idx)]
+                ).length;
+
+                return (
+                  <div
+                    key={item.codigo}
+                    className="rounded-lg border border-[#E5DFD3] bg-white px-3 py-2"
                   >
-                    + Insertar
-                  </button>
-                </div>
-              ))
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="min-w-0">
+                        <p className="truncate text-xs font-semibold text-[#152924]">
+                          [{item.codigo}] {item.resultado}
+                        </p>
+                        <p className="truncate text-[11px] text-[#645C4E]">
+                          {item.indicadores.length} indicadores · Escala: {item.escala}
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => alternarItemExpandido(clave, item.indicadores)}
+                        className="shrink-0 rounded-lg border border-[#1E433A] bg-white px-2.5 py-1 text-[11px] font-medium text-[#1E433A] transition hover:bg-[#EFEAE0]"
+                      >
+                        {abierto ? "Cerrar" : "Elegir indicadores"}
+                      </button>
+                    </div>
+
+                    {abierto && (
+                      <div className="mt-2.5 space-y-2 border-t border-[#E5DFD3] pt-2.5">
+                        <div className="flex items-center justify-between text-[11px] text-[#645C4E]">
+                          <span>Marca solo los indicadores que usarás:</span>
+                          <div className="flex gap-2">
+                            <button
+                              type="button"
+                              onClick={() => marcarTodos(item.indicadores, true)}
+                              className="font-medium text-[#1E433A] underline"
+                            >
+                              Todos
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => marcarTodos(item.indicadores, false)}
+                              className="font-medium text-[#645C4E] underline"
+                            >
+                              Ninguno
+                            </button>
+                          </div>
+                        </div>
+
+                        <div className="max-h-36 space-y-1.5 overflow-y-auto pr-1">
+                          {item.indicadores.map((ind, idx) => (
+                            <label
+                              key={idx}
+                              className="flex cursor-pointer items-start gap-2 text-xs text-[#1C2421]"
+                            >
+                              <input
+                                type="checkbox"
+                                checked={!!seleccionados[String(idx)]}
+                                onChange={(e) =>
+                                  setSeleccionados((prev) => ({
+                                    ...prev,
+                                    [String(idx)]: e.target.checked,
+                                  }))
+                                }
+                                className="mt-0.5 accent-[#1E433A]"
+                              />
+                              <span>{ind}</span>
+                            </label>
+                          ))}
+                        </div>
+
+                        <div className="flex justify-end pt-1">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              const elegidos = item.indicadores.filter(
+                                (_, idx) => seleccionados[String(idx)]
+                              );
+                              const bloques = [
+                                `Código: ${item.codigo}`,
+                                `Etiqueta: ${item.resultado}`,
+                              ];
+                              if (item.dominio) bloques.push(`Dominio: ${item.dominio}`);
+                              if (item.clase) bloques.push(`Clase: ${item.clase}`);
+                              if (elegidos.length > 0) {
+                                bloques.push(
+                                  `Indicadores:\n${elegidos.map((i) => `- ${i}`).join("\n")}`
+                                );
+                              }
+                              bloques.push(`Escala: ${item.escala}`);
+                              insertarEnFila("noc", bloques.join("\n"));
+                              setItemExpandido(null);
+                            }}
+                            className="rounded-lg bg-[#1E433A] px-3 py-1.5 text-[11px] font-semibold text-[#FAF8F4] transition hover:bg-[#152924]"
+                          >
+                            + Insertar NOC ({cantidadMarcada} ind.)
+                          </button>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                );
+              })
             ) : (
-              (resultados as LienzoNicItem[]).map((item) => (
-                <div
-                  key={item.codigo}
-                  className="flex items-start justify-between gap-3 rounded-lg border border-[#E5DFD3] bg-white px-3 py-2"
-                >
-                  <div className="min-w-0">
-                    <p className="truncate text-xs font-semibold text-[#152924]">
-                      [{item.codigo}] {item.intervencion}
-                    </p>
-                    <p className="truncate text-[11px] text-[#645C4E]">
-                      {item.actividades.length} actividades
-                    </p>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      const texto = [
-                        `[${item.codigo}] ${item.intervencion}`,
-                        item.actividades.length > 0
-                          ? `Actividades:\n${item.actividades.map((a) => `- ${a}`).join("\n")}`
-                          : "",
-                      ]
-                        .filter(Boolean)
-                        .join("\n");
-                      insertarEnFila("nic", texto);
-                    }}
-                    className="shrink-0 rounded-lg bg-[#1E433A] px-2.5 py-1 text-[11px] font-medium text-[#FAF8F4] transition hover:bg-[#152924]"
+              (resultados as LienzoNicItem[]).map((item) => {
+                const clave = `nic-${item.codigo}`;
+                const abierto = itemExpandido === clave;
+                const cantidadMarcada = item.actividades.filter(
+                  (_, idx) => seleccionados[String(idx)]
+                ).length;
+
+                return (
+                  <div
+                    key={item.codigo}
+                    className="rounded-lg border border-[#E5DFD3] bg-white px-3 py-2"
                   >
-                    + Insertar
-                  </button>
-                </div>
-              ))
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="min-w-0">
+                        <p className="truncate text-xs font-semibold text-[#152924]">
+                          [{item.codigo}] {item.intervencion}
+                        </p>
+                        <p className="truncate text-[11px] text-[#645C4E]">
+                          {item.actividades.length} actividades
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => alternarItemExpandido(clave, item.actividades)}
+                        className="shrink-0 rounded-lg border border-[#1E433A] bg-white px-2.5 py-1 text-[11px] font-medium text-[#1E433A] transition hover:bg-[#EFEAE0]"
+                      >
+                        {abierto ? "Cerrar" : "Elegir actividades"}
+                      </button>
+                    </div>
+
+                    {abierto && (
+                      <div className="mt-2.5 space-y-2 border-t border-[#E5DFD3] pt-2.5">
+                        <div className="flex items-center justify-between text-[11px] text-[#645C4E]">
+                          <span>Marca solo las actividades que usarás:</span>
+                          <div className="flex gap-2">
+                            <button
+                              type="button"
+                              onClick={() => marcarTodos(item.actividades, true)}
+                              className="font-medium text-[#1E433A] underline"
+                            >
+                              Todas
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => marcarTodos(item.actividades, false)}
+                              className="font-medium text-[#645C4E] underline"
+                            >
+                              Ninguna
+                            </button>
+                          </div>
+                        </div>
+
+                        <div className="max-h-36 space-y-1.5 overflow-y-auto pr-1">
+                          {item.actividades.map((act, idx) => (
+                            <label
+                              key={idx}
+                              className="flex cursor-pointer items-start gap-2 text-xs text-[#1C2421]"
+                            >
+                              <input
+                                type="checkbox"
+                                checked={!!seleccionados[String(idx)]}
+                                onChange={(e) =>
+                                  setSeleccionados((prev) => ({
+                                    ...prev,
+                                    [String(idx)]: e.target.checked,
+                                  }))
+                                }
+                                className="mt-0.5 accent-[#1E433A]"
+                              />
+                              <span>{act}</span>
+                            </label>
+                          ))}
+                        </div>
+
+                        <div className="flex justify-end pt-1">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              const elegidas = item.actividades.filter(
+                                (_, idx) => seleccionados[String(idx)]
+                              );
+                              const bloques = [
+                                `Código: ${item.codigo}`,
+                                `Etiqueta: ${item.intervencion}`,
+                              ];
+                              if (item.dominio) bloques.push(`Dominio: ${item.dominio}`);
+                              if (item.clase) bloques.push(`Clase: ${item.clase}`);
+                              if (elegidas.length > 0) {
+                                bloques.push(
+                                  `Actividades:\n${elegidas.map((a) => `- ${a}`).join("\n")}`
+                                );
+                              }
+                              insertarEnFila("nic", bloques.join("\n"));
+                              setItemExpandido(null);
+                            }}
+                            className="rounded-lg bg-[#1E433A] px-3 py-1.5 text-[11px] font-semibold text-[#FAF8F4] transition hover:bg-[#152924]"
+                          >
+                            + Insertar NIC ({cantidadMarcada} act.)
+                          </button>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                );
+              })
             )}
           </div>
         </div>
@@ -486,8 +678,8 @@ export default function LienzoPae({
                       value={fila.nanda}
                       onFocus={() => setFilaActivaId(fila.id)}
                       onChange={(e) => actualizarCelda(fila.id, "nanda", e.target.value)}
-                      placeholder="Código, etiqueta, r/c, m/p..."
-                      rows={6}
+                      placeholder="Código, etiqueta, dominio, clase, Dx..."
+                      rows={7}
                       className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
                     />
                   </td>
@@ -496,8 +688,8 @@ export default function LienzoPae({
                       value={fila.noc}
                       onFocus={() => setFilaActivaId(fila.id)}
                       onChange={(e) => actualizarCelda(fila.id, "noc", e.target.value)}
-                      placeholder="Resultado esperado, indicadores, escala..."
-                      rows={6}
+                      placeholder="Código, etiqueta, indicadores, escala..."
+                      rows={7}
                       className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
                     />
                   </td>
@@ -506,8 +698,8 @@ export default function LienzoPae({
                       value={fila.nic}
                       onFocus={() => setFilaActivaId(fila.id)}
                       onChange={(e) => actualizarCelda(fila.id, "nic", e.target.value)}
-                      placeholder="Intervenciones y actividades..."
-                      rows={6}
+                      placeholder="Código, etiqueta, actividades..."
+                      rows={7}
                       className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
                     />
                   </td>
@@ -517,7 +709,7 @@ export default function LienzoPae({
                       onFocus={() => setFilaActivaId(fila.id)}
                       onChange={(e) => actualizarCelda(fila.id, "fundamento", e.target.value)}
                       placeholder="Base científica de las intervenciones..."
-                      rows={6}
+                      rows={7}
                       className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
                     />
                   </td>
@@ -527,7 +719,7 @@ export default function LienzoPae({
                       onFocus={() => setFilaActivaId(fila.id)}
                       onChange={(e) => actualizarCelda(fila.id, "evaluacion", e.target.value)}
                       placeholder="Resultado final y puntuación diana..."
-                      rows={6}
+                      rows={7}
                       className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
                     />
                   </td>
