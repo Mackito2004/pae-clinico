@@ -3957,96 +3957,231 @@
       ]
     }
   ]
-}, {
+},{
     "id": "PAE-017",
     "titulo": "PAE en emergencia: hernia inguinal derecha encarcelada con DM2 y estreñimiento",
     "patologia": "Hernia inguinal derecha complicada (encarcelada)",
     "area": "Emergencia / Cirugía",
-    "perfilPaciente": "Adulto mayor varón de 63 años, procedente del distrito de Soritor, con antecedentes de hipertensión arterial y diabetes mellitus tipo 2, sin cirugías previas ni alergias conocidas.",
-    "signosVitales": "PA 130/70 mmHg · PAM 90 mmHg · FC 92 lpm · FR 22 rpm · T° 36.7 °C · SpO₂ 97% (FiO₂ 21%) · Peso 47 kg",
-    "resumen": "Paciente varón de 63 años que acude por dolor inguinal derecho agudo (8/10) y aumento de volumen de 10 horas de evolución tras esfuerzo físico, asociado a estreñimiento de 48 horas. Se palpa masa inguinal derecha tensa, dolorosa e irreductible compatible con hernia encarcelada. Ingresa con HGT 177 mg/dL (glucosa sérica posterior 91.94 mg/dL), urea 29.52 mg/dL y creatinina 1.00 mg/dL. Se maneja con hidratación EV, analgesia (diclofenaco, metamizol, tramadol), ceftriaxona profiláctica y vigilancia hemodinámica a la espera de resolución quirúrgica.",
+    "perfilPaciente": "Adulto mayor varón de 63 años, procedente del distrito de Soritor, con antecedentes de hipertensión arterial y diabetes mellitus tipo 2, sin cirugías previas ni alergias conocidas (caso anonimizado).",
+    "signosVitales": "PA 130/70 mmHg · PAM 90 mmHg · FC 92 lpm · FR 22 rpm · T° 36.7 °C · SpO₂ 97 % (FiO₂ 21 %) · Peso 47 kg · HGT 177 mg/dL · Glucosa sérica 91.94 mg/dL · Urea 29.52 mg/dL · Creatinina 1.00 mg/dL",
+    "resumen": "Paciente varón de 63 años que acude por dolor inguinal derecho agudo (8/10) y aumento de volumen de 10 horas de evolución tras esfuerzo físico, asociado a estreñimiento de 48 horas. Se palpa masa inguinal derecha tensa, dolorosa e irreductible compatible con hernia encarcelada. Se maneja con hidratación EV, analgesia (diclofenaco, metamizol, tramadol), ceftriaxona profiláctica y vigilancia hemodinámica a la espera de resolución quirúrgica.",
     "diagnosticosMedicos": [
       "Hernia inguinal derecha encarcelada (urgencia quirúrgica)",
       "Hipertensión arterial controlada",
       "Diabetes mellitus tipo 2 (descompensación leve por HGT 177 mg/dL)",
       "Estreñimiento"
     ],
+    "palabrasClave": [
+      "emergencia",
+      "cirugia",
+      "hernia inguinal",
+      "hernia encarcelada",
+      "estrenimiento",
+      "diabetes mellitus tipo 2",
+      "hipertension arterial",
+      "dolor agudo",
+      "movilidad gastrointestinal deteriorada",
+      "movilidad fisica deteriorada",
+      "riesgo de infeccion",
+      "riesgo de lesion por presion",
+      "diclofenaco",
+      "metamizol",
+      "tramadol",
+      "ceftriaxona"
+    ],
     "diagnosticos": [
       {
         "codigo": "00132",
         "etiqueta": "Dolor agudo",
-        "dominio": "12 – Confort",
-        "clase": "1 – Confort físico",
-        "enunciado": "Dolor agudo R/C proceso inflamatorio y compromiso tisular secundario a hernia inguinal encarcelada E/P dolor intenso 8/10 en región inguinal derecha, limitación para la marcha, taquicardia leve, FR elevada y dificultad para dormir.",
-        "noc": "2102 – Nivel de dolor (210201 Informe del dolor, 210202 Señales no verbales de dolor, 210203 Respuesta fisiológica al dolor). Evolución: 5 → 3.",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Proceso inflamatorio y compromiso tisular secundario a hernia inguinal encarcelada",
+        "evidenciadoPor": "Dolor intenso 8/10 en región inguinal derecha, limitación para la marcha, taquicardia leve, FR elevada y dificultad para dormir",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel de dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Informe del dolor",
+              "210202 Señales no verbales de dolor",
+              "210203 Respuesta fisiológica al dolor"
+            ],
+            "escala": "Grave (5) a Ninguno (1)"
+          }
+        ],
         "nic": [
-          "Valorar el dolor utilizando la escala numérica cada 30–60 minutos, especialmente antes y después de la administración de analgésicos.",
-          "Administrar analgésicos prescritos (diclofenaco, metamizol, tramadol) según indicación médica y vigilar efectos adversos.",
-          "Colocar al paciente en una posición de confort, evitando movimientos que aumenten la tensión sobre la región inguinal.",
-          "Aplicar medidas no farmacológicas para disminuir el dolor, como ambiente tranquilo, reducción de estímulos y control térmico adecuado.",
-          "Monitorizar signos vitales (FC, FR, PA) cada hora para identificar respuestas fisiológicas al dolor.",
-          "Educar al paciente sobre evitar maniobras de Valsalva, esfuerzos y movimientos bruscos mientras persista el dolor inguinal."
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Valorar el dolor utilizando la escala numérica cada 30–60 minutos, especialmente antes y después de la administración de analgésicos.",
+              "Administrar analgésicos prescritos (diclofenaco, metamizol, tramadol) según indicación médica y vigilar efectos adversos.",
+              "Colocar al paciente en una posición de confort, evitando movimientos que aumenten la tensión sobre la región inguinal.",
+              "Aplicar medidas no farmacológicas para disminuir el dolor, como ambiente tranquilo, reducción de estímulos y control térmico adecuado.",
+              "Monitorizar signos vitales (FC, FR, PA) cada hora para identificar respuestas fisiológicas al dolor.",
+              "Educar al paciente sobre evitar maniobras de Valsalva, esfuerzos y movimientos bruscos mientras persista el dolor inguinal."
+            ]
+          }
         ]
       },
       {
         "codigo": "00423",
         "etiqueta": "Movilidad gastrointestinal deteriorada",
-        "dominio": "3 – Eliminación e intercambio",
-        "clase": "2 – Función gastrointestinal",
-        "enunciado": "Movilidad gastrointestinal deteriorada R/C disminución de la motilidad intestinal y esfuerzo defecatorio doloroso asociado al cuadro abdominal agudo E/P ausencia de deposiciones por 48 horas, dolor a la palpación inguinal y sensación de masa dolorosa que limita esfuerzo abdominal.",
-        "noc": "1015 – Función gastrointestinal (101503 Frecuencia de las deposiciones, 101513 Dolor abdominal). Evolución: 2 → 3.",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "2 Función gastrointestinal",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Disminución de la motilidad intestinal y esfuerzo defecatorio doloroso asociado al cuadro abdominal agudo",
+        "evidenciadoPor": "Ausencia de deposiciones por 48 horas, dolor a la palpación inguinal y sensación de masa dolorosa que limita esfuerzo abdominal",
+        "noc": [
+          {
+            "codigo": "1015",
+            "resultado": "Función gastrointestinal",
+            "dominio": "2 Salud fisiológica",
+            "clase": "K Digestión y nutrición",
+            "indicadores": [
+              "101503 Frecuencia de las deposiciones",
+              "101513 Dolor abdominal"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
         "nic": [
-          "Monitorizar la frecuencia, consistencia y características de las deposiciones cada turno mientras persista el estreñimiento.",
-          "Fomentar la ingesta de líquidos según tolerancia (una vez autorizado el inicio de dieta), para promover la hidratación adecuada del bolo fecal.",
-          "Enseñar al paciente a evitar maniobras de esfuerzo, Valsalva o aumento de presión intraabdominal mientras dure el dolor inguinal.",
-          "Realizar masaje abdominal suave en sentido horario si no existe contraindicación médica.",
-          "Administrar laxantes, ablandadores o terapias farmacológicas según indicación médica, vigilando la aparición de efectos adversos.",
-          "Favorecer la movilización progresiva según tolerancia para estimular el peristaltismo intestinal."
+          {
+            "codigo": "0450",
+            "intervencion": "Manejo del estreñimiento",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "B Manejo de la evacuación",
+            "actividades": [
+              "Monitorizar la frecuencia, consistencia y características de las deposiciones cada turno mientras persista el estreñimiento.",
+              "Fomentar la ingesta de líquidos según tolerancia (una vez autorizado el inicio de dieta), para promover la hidratación adecuada del bolo fecal.",
+              "Enseñar al paciente a evitar maniobras de esfuerzo, Valsalva o aumento de presión intraabdominal mientras dure el dolor inguinal.",
+              "Realizar masaje abdominal suave en sentido horario si no existe contraindicación médica.",
+              "Administrar laxantes, ablandadores o terapias farmacológicas según indicación médica, vigilando la aparición de efectos adversos.",
+              "Favorecer la movilización progresiva según tolerancia para estimular el peristaltismo intestinal."
+            ]
+          }
         ]
       },
       {
         "codigo": "00085",
         "etiqueta": "Movilidad física deteriorada",
-        "dominio": "4 – Actividad – reposo",
-        "clase": "2 – Actividad – ejercicio",
-        "enunciado": "Movilidad física deteriorada R/C dolor agudo en región inguinal por hernia encarcelada E/P dificultad para caminar, dolor al movimiento, limitación para vestirse/desvestirse y necesidad de apoyo para movilización.",
-        "noc": "0208 – Movilidad (020804 Movimiento articular, 020805 Realización del traslado). Evolución: 2 → 3.",
+        "dominio": "4 Actividad – reposo",
+        "clase": "2 Actividad – ejercicio",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Dolor agudo en región inguinal por hernia encarcelada",
+        "evidenciadoPor": "Dificultad para caminar, dolor al movimiento, limitación para vestirse/desvestirse y necesidad de apoyo para movilización",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "020804 Movimiento articular",
+              "020805 Realización del traslado"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
         "nic": [
-          "Evaluar la capacidad del paciente para realizar movimientos, cambios de posición y marcha antes de iniciar cualquier transferencia.",
-          "Asistir al paciente durante la incorporación de la cama a la posición sedente, guiándolo lentamente para evitar el aumento del dolor en la región inguinal.",
-          "Brindar apoyo físico para la transferencia de la cama a la silla o para la deambulación corta, asegurando estabilidad y evitando caídas.",
-          "Enseñar al paciente a realizar movimientos que minimicen el dolor, evitando flexiones profundas, torsiones de tronco o esfuerzos que aumenten la tensión inguinal.",
-          "Coordinar con el equipo de salud el uso de dispositivos de apoyo (barandas, cinturón de marcha, acompañamiento), según la tolerancia del paciente."
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Evaluar la capacidad del paciente para realizar movimientos, cambios de posición y marcha antes de iniciar cualquier transferencia.",
+              "Asistir al paciente durante la incorporación de la cama a la posición sedente, guiándolo lentamente para evitar el aumento del dolor en la región inguinal.",
+              "Brindar apoyo físico para la transferencia de la cama a la silla o para la deambulación corta, asegurando estabilidad y evitando caídas.",
+              "Enseñar al paciente a realizar movimientos que minimicen el dolor, evitando flexiones profundas, torsiones de tronco o esfuerzos que aumenten la tensión inguinal.",
+              "Coordinar con el equipo de salud el uso de dispositivos de apoyo (barandas, cinturón de marcha, acompañamiento), según la tolerancia del paciente."
+            ]
+          }
         ]
       },
       {
         "codigo": "00004",
         "etiqueta": "Riesgo de infección",
-        "dominio": "11 – Seguridad / protección",
-        "clase": "1 – Infección",
-        "enunciado": "Riesgo de infección R/C proceso abdominal agudo con hernia encarcelada, vía periférica reciente y DM tipo 2 con fluctuaciones glucémicas.",
-        "noc": "0702 – Estado inmune (070212 Títulos de anticuerpos, 070225 Nivel de energía, 070207 Temperatura corporal). Evolución: 3 → 4.",
+        "dominio": "11 Seguridad / protección",
+        "clase": "1 Infección",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Proceso abdominal agudo con hernia encarcelada, vía periférica reciente y DM tipo 2 con fluctuaciones glucémicas",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070212 Títulos de anticuerpos",
+              "070225 Nivel de energía",
+              "070207 Temperatura corporal"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
         "nic": [
-          "Vigilar el sitio de inserción de la vía periférica cada hora, evaluando enrojecimiento, dolor, calor o infiltración.",
-          "Realizar higiene de manos antes y después del contacto con el paciente o con el dispositivo venoso.",
-          "Mantener técnica aséptica estricta durante la administración de medicamentos y soluciones intravenosas.",
-          "Monitorear signos clínicos de infección sistémica: temperatura, frecuencia cardíaca, respiratoria y estado general, cada 4 horas.",
-          "Controlar niveles de glucosa según protocolo, debido a que la hiperglucemia favorece la proliferación bacteriana y retrasa la cicatrización."
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Vigilar el sitio de inserción de la vía periférica cada hora, evaluando enrojecimiento, dolor, calor o infiltración.",
+              "Realizar higiene de manos antes y después del contacto con el paciente o con el dispositivo venoso.",
+              "Mantener técnica aséptica estricta durante la administración de medicamentos y soluciones intravenosas.",
+              "Monitorear signos clínicos de infección sistémica: temperatura, frecuencia cardíaca, respiratoria y estado general, cada 4 horas.",
+              "Controlar niveles de glucosa según protocolo, debido a que la hiperglucemia favorece la proliferación bacteriana y retrasa la cicatrización."
+            ]
+          }
         ]
       },
       {
         "codigo": "00304",
         "etiqueta": "Riesgo de lesión por presión en adultos",
-        "dominio": "11 – Seguridad / protección",
-        "clase": "2 – Lesión física",
-        "enunciado": "Riesgo de lesión por presión en adultos R/C movilidad limitada, dolor que dificulta cambios de posición y bajo peso (47 kg).",
-        "noc": "1101 – Integridad tisular: piel y membranas mucosas. Evolución: 3 → 4.",
+        "dominio": "11 Seguridad / protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Movilidad limitada, dolor que dificulta cambios de posición y bajo peso (47 kg)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110101 Temperatura de la piel",
+              "110113 Integridad de la piel"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
         "nic": [
-          "Cambiar de posición al paciente cada 2 horas, dentro de lo tolerado por el dolor, evitando presión prolongada en prominencias óseas.",
-          "Colocar almohadas o soportes blandos en zonas de riesgo (talones, caderas, sacro) para redistribuir la presión corporal.",
-          "Valorar la piel cada turno, especialmente en sacro, trocánteres, talones y región lumbar, buscando enrojecimiento, calor o cambios de textura.",
-          "Enseñar al paciente técnicas de microcambios posturales (elevar ligeramente la cadera, deslizar peso) que no aumenten el dolor inguinal.",
-          "Mantener la cama seca, limpia y libre de arrugas, verificando ropa de cama adecuada para disminuir fricción y cizallamiento."
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Cambiar de posición al paciente cada 2 horas, dentro de lo tolerado por el dolor, evitando presión prolongada en prominencias óseas.",
+              "Colocar almohadas o soportes blandos en zonas de riesgo (talones, caderas, sacro) para redistribuir la presión corporal.",
+              "Valorar la piel cada turno, especialmente en sacro, trocánteres, talones y región lumbar, buscando enrojecimiento, calor o cambios de textura.",
+              "Enseñar al paciente técnicas de microcambios posturales (elevar ligeramente la cadera, deslizar peso) que no aumenten el dolor inguinal.",
+              "Mantener la cama seca, limpia y libre de arrugas, verificando ropa de cama adecuada para disminuir fricción y cizallamiento."
+            ]
+          }
         ]
       }
     ]
@@ -4056,9 +4191,9 @@
     "titulo": "PAE en emergencia: insuficiencia respiratoria aguda tipo I en paciente con VIH/SIDA y neumonía severa",
     "patologia": "Insuficiencia respiratoria aguda tipo I (IRA hipoxémica)",
     "area": "Emergencia / Trauma-Shock",
-    "perfilPaciente": "Adulto varón de 39 años, agricultor, procedente de Bajo Naranjillo (Rioja), con antecedente de VIH estadio SIDA (CD4: 32 células/mm³) y hospitalización previa por toxoplasmosis cerebral.",
-    "signosVitales": "PA 122/63 mmHg · PAM 83 mmHg · FC 108 lpm · FR 38 rpm · T° 38.0 °C · SpO₂ 76% (AA) → 91–93% (VMI, FiO₂ 100%) · Glasgow 7/15 (bajo sedación) · Peso 63 kg · Talla 1.70 m (IMC 21.8)",
-    "resumen": "Paciente varón de 39 años referido a Trauma-Shock por fiebre persistente, tos productiva y disnea progresiva con hipoxemia refractaria (SpO₂ 76% al aire ambiente) y crépitos bilaterales difusos. Requiere intubación orotraqueal y conexión a ventilación mecánica invasiva (Vt 420 ml, FR 18 rpm, PEEP 5 cmH₂O, FiO₂ 100%). Laboratorios: leucocitos 14,200/mm³, Hb 10.1 g/dL, plaquetas 95,000/mm³, albúmina 2.4 g/dL, proteínas totales 5.2 g/dL, TGO 72 U/L y TGP 65 U/L. Manejo con aislamiento respiratorio preventivo, antibioticoterapia de amplio espectro, terapia para neurotoxoplasmosis, TARV y soporte hemodinámico.",
+    "perfilPaciente": "Adulto varón de 39 años, agricultor, procedente de Bajo Naranjillo (Rioja), con antecedente de VIH estadio SIDA (CD4: 32 células/mm³) y hospitalización previa por toxoplasmosis cerebral (caso anonimizado).",
+    "signosVitales": "PA 122/63 mmHg · PAM 83 mmHg · FC 108 lpm · FR 38 rpm · T° 38.0 °C · SpO₂ 76 % (AA) → 91–93 % (VMI, FiO₂ 100 %) · Glasgow 7/15 (bajo sedación) · Peso 63 kg · Talla 1.70 m (IMC 21.8) · Leucocitos 14,200/mm³ · Hb 10.1 g/dL · Plaquetas 95,000/mm³ · Albúmina 2.4 g/dL",
+    "resumen": "Paciente varón de 39 años referido a Trauma-Shock por fiebre persistente, tos productiva y disnea progresiva con hipoxemia refractaria (SpO₂ 76 % al aire ambiente) y crépitos bilaterales difusos. Requiere intubación orotraqueal y conexión a ventilación mecánica invasiva (Vt 420 ml, FR 18 rpm, PEEP 5 cmH₂O, FiO₂ 100 %). Manejo con aislamiento respiratorio preventivo, antibioticoterapia de amplio espectro, terapia para neurotoxoplasmosis, TARV y soporte hemodinámico.",
     "diagnosticosMedicos": [
       "Insuficiencia respiratoria aguda tipo I (IRA tipo I)",
       "VIH/SIDA estadio avanzado (CD4: 32 células/mm³)",
@@ -4067,85 +4202,223 @@
       "Sospecha de tuberculosis pulmonar activa (BK en estudio)",
       "Desnutrición crónica moderada"
     ],
+    "palabrasClave": [
+      "emergencia",
+      "trauma shock",
+      "insuficiencia respiratoria aguda",
+      "IRA tipo I",
+      "VIH",
+      "SIDA",
+      "neumonia severa",
+      "neurotoxoplasmosis",
+      "tuberculosis",
+      "ventilacion mecanica",
+      "intercambio de gases deteriorado",
+      "volumen de liquidos inadecuado",
+      "riesgo de infeccion",
+      "riesgo de lesion por presion",
+      "ansiedad",
+      "ceftriaxona",
+      "claritromicina",
+      "cotrimoxazol",
+      "paracetamol"
+    ],
     "diagnosticos": [
       {
         "codigo": "00030",
         "etiqueta": "Intercambio de gases deteriorado",
-        "dominio": "3 – Eliminación e intercambio",
-        "clase": "4 – Función respiratoria",
-        "enunciado": "Intercambio de gases deteriorado R/C alteración de la relación ventilación/perfusión, proceso infeccioso pulmonar e inmunosupresión severa (CD4 = 32 células/mm³) E/P saturación de oxígeno de 76% al ingreso, uso de ventilación mecánica invasiva con FiO₂ 100%, FR 38 rpm y crépitos bilaterales en ambos campos pulmonares.",
-        "noc": "0402 – Función respiratoria: intercambio gaseoso (040211 Saturación de oxígeno, 040213 Resultados de la radiografía de tórax).",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "4 Función respiratoria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración de la relación ventilación/perfusión, proceso infeccioso pulmonar e inmunosupresión severa (CD4 = 32 células/mm³)",
+        "evidenciadoPor": "Saturación de oxígeno de 76 % al ingreso, uso de ventilación mecánica invasiva con FiO₂ 100 %, FR 38 rpm y crépitos bilaterales en ambos campos pulmonares",
+        "noc": [
+          {
+            "codigo": "0402",
+            "resultado": "Función respiratoria: intercambio gaseoso",
+            "dominio": "2 Salud fisiológica",
+            "clase": "E Cardiopulmonar",
+            "indicadores": [
+              "040211 Saturación de oxígeno",
+              "040213 Resultados de la radiografía de tórax"
+            ],
+            "escala": "Desviación grave (1) a Sin desviación (5)"
+          }
+        ],
         "nic": [
-          "Evaluar de forma continua los patrones respiratorios del paciente (frecuencia, ritmo, profundidad, uso de músculos accesorios, simetría torácica).",
-          "Monitorizar la saturación de oxígeno (SpO₂) con oximetría de pulso de forma continua y registrar valores cada 2 horas.",
-          "Verificar parámetros ventilatorios programados (FR, Vt, FiO₂, PEEP) y realizar coordinación constante con el personal médico de guardia.",
-          "Aspirar secreciones traqueales solo si hay evidencia clínica (ruidos respiratorios, aumento de presión pico, disminución de SpO₂) usando técnica estéril.",
-          "Evaluar diariamente la presencia de sonidos pulmonares anormales mediante auscultación (crépitos, sibilancias, roncus), especialmente después de cada cambio de posición o fisioterapia respiratoria.",
-          "Observar cambios neurológicos (agitación, somnolencia, confusión) como manifestaciones tempranas de hipoxia, y reportar de inmediato al equipo médico."
+          {
+            "codigo": "3350",
+            "intervencion": "Monitorización respiratoria",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Evaluar de forma continua los patrones respiratorios del paciente (frecuencia, ritmo, profundidad, uso de músculos accesorios, simetría torácica).",
+              "Monitorizar la saturación de oxígeno (SpO₂) con oximetría de pulso de forma continua y registrar valores cada 2 horas.",
+              "Verificar parámetros ventilatorios programados (FR, Vt, FiO₂, PEEP) y realizar coordinación constante con el personal médico de guardia.",
+              "Aspirar secreciones traqueales solo si hay evidencia clínica (ruidos respiratorios, aumento de presión pico, disminución de SpO₂) usando técnica estéril.",
+              "Evaluar diariamente la presencia de sonidos pulmonares anormales mediante auscultación (crépitos, sibilancias, roncus), especialmente después de cada cambio de posición o fisioterapia respiratoria.",
+              "Observar cambios neurológicos (agitación, somnolencia, confusión) como manifestaciones tempranas de hipoxia, y reportar de inmediato al equipo médico."
+            ]
+          }
         ]
       },
       {
         "codigo": "00421",
         "etiqueta": "Volumen de líquidos inadecuado",
-        "dominio": "2 – Nutrición",
-        "clase": "5 – Hidratación",
-        "enunciado": "Volumen de líquidos inadecuado R/C fiebre persistente, ayuno prolongado (NPO), pérdida insensible aumentada y sedación continua E/P mucosa oral seca, labios resecos, cetonas en orina, albúmina 2.4 g/dL y proteínas totales 5.2 g/dL.",
-        "noc": "0601 – Equilibrio hídrico (060107 Balance de entradas y salidas en 24 horas, 060101 Presión arterial, 060119 Hematocrito).",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Fiebre persistente, ayuno prolongado (NPO), pérdida insensible aumentada y sedación continua",
+        "evidenciadoPor": "Mucosa oral seca, labios resecos, cetonas en orina, albúmina 2.4 g/dL y proteínas totales 5.2 g/dL",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio hídrico",
+            "dominio": "2 Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
+            "indicadores": [
+              "060107 Balance de entradas y salidas en 24 horas",
+              "060101 Presión arterial",
+              "060119 Hematocrito"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
         "nic": [
-          "Registrar con exactitud el balance hídrico cada turno, incluyendo ingresos (EV, medicamentos, soluciones) y egresos (diuresis, aspirado traqueal, sudoración, pérdidas insensibles estimadas).",
-          "Evaluar signos clínicos de deshidratación cada 8 horas: mucosas, turgencia cutánea, llenado capilar, presión arterial y frecuencia cardíaca.",
-          "Controlar estrictamente la perfusión renal mediante el monitoreo horario de la diuresis a través de sonda vesical (mínimo esperado: >0.5 ml/kg/h).",
-          "Verificar las órdenes médicas de soluciones IV, su velocidad de infusión y tipo (NaCl 0.9%, Ringer lactato), asegurando su cumplimiento y documentando cualquier modificación.",
-          "Observar diariamente el peso corporal como indicador indirecto de balance hídrico, siempre que sea posible en el entorno hospitalario.",
-          "Coordinar con el médico tratante la toma de exámenes de control: electrólitos, creatinina, urea, osmolaridad sérica y hematocrito."
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Registrar con exactitud el balance hídrico cada turno, incluyendo ingresos (EV, medicamentos, soluciones) y egresos (diuresis, aspirado traqueal, sudoración, pérdidas insensibles estimadas).",
+              "Evaluar signos clínicos de deshidratación cada 8 horas: mucosas, turgencia cutánea, llenado capilar, presión arterial y frecuencia cardíaca.",
+              "Controlar estrictamente la perfusión renal mediante el monitoreo horario de la diuresis a través de sonda vesical (mínimo esperado: >0.5 ml/kg/h).",
+              "Verificar las órdenes médicas de soluciones IV, su velocidad de infusión y tipo (NaCl 0.9 %, Ringer lactato), asegurando su cumplimiento y documentando cualquier modificación.",
+              "Observar diariamente el peso corporal como indicador indirecto de balance hídrico, siempre que sea posible en el entorno hospitalario.",
+              "Coordinar con el médico tratante la toma de exámenes de control: electrólitos, creatinina, urea, osmolaridad sérica y hematocrito."
+            ]
+          }
         ]
       },
       {
         "codigo": "00004",
         "etiqueta": "Riesgo de infección",
-        "dominio": "11 – Seguridad/protección",
-        "clase": "1 – Infección",
-        "enunciado": "Riesgo de infección R/C inmunosupresión severa por VIH/SIDA, intubación orotraqueal, catéter venoso periférico, sonda vesical instalada, desnutrición y procedimientos invasivos múltiples.",
-        "noc": "0702 – Estado inmune (070212 Títulos de anticuerpos, 070225 Nivel de energía, 070207 Temperatura corporal).",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Inmunosupresión severa por VIH/SIDA, intubación orotraqueal, catéter venoso periférico, sonda vesical instalada, desnutrición y procedimientos invasivos múltiples",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070212 Títulos de anticuerpos",
+              "070225 Nivel de energía",
+              "070207 Temperatura corporal"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
         "nic": [
-          "Realizar higiene de manos estricta antes y después de cada contacto con el paciente, cumpliendo los 5 momentos establecidos por la OMS.",
-          "Asegurar técnica aséptica durante la manipulación de catéter venoso periférico, aspiración de secreciones, conexión/desconexión de circuitos y administración de medicamentos EV.",
-          "Revisar diariamente los puntos de inserción de dispositivos invasivos (catéter, sonda, SNG) en busca de signos de infección: enrojecimiento, dolor, exudado o calor.",
-          "Mantener al paciente en aislamiento respiratorio preventivo mientras se descarta TBC activa, utilizando EPP completo (mascarilla N95, bata, guantes y protector facial).",
-          "Realizar limpieza y desinfección de superficies cercanas al paciente cada turno, en coordinación con personal de limpieza, reforzando puntos críticos.",
-          "Educar a familiares que ingresen a observación sobre el uso correcto del EPP, y limitar las visitas innecesarias."
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos estricta antes y después de cada contacto con el paciente, cumpliendo los 5 momentos establecidos por la OMS.",
+              "Asegurar técnica aséptica durante la manipulación de catéter venoso periférico, aspiración de secreciones, conexión/desconexión de circuitos y administración de medicamentos EV.",
+              "Revisar diariamente los puntos de inserción de dispositivos invasivos (catéter, sonda, SNG) en busca de signos de infección: enrojecimiento, dolor, exudado o calor.",
+              "Mantener al paciente en aislamiento respiratorio preventivo mientras se descarta TBC activa, utilizando EPP completo (mascarilla N95, bata, guantes y protector facial).",
+              "Realizar limpieza y desinfección de superficies cercanas al paciente cada turno, en coordinación con personal de limpieza, reforzando puntos críticos.",
+              "Educar a familiares que ingresen a observación sobre el uso correcto del EPP, y limitar las visitas innecesarias."
+            ]
+          }
         ]
       },
       {
         "codigo": "00304",
         "etiqueta": "Riesgo de lesión por presión en adultos",
-        "dominio": "11 – Seguridad/protección",
-        "clase": "2 – Lesión física",
-        "enunciado": "Riesgo de lesión por presión en adultos R/C inmovilidad total por sedación y ventilación mecánica, nutrición deficiente (albúmina baja), humedad por uso de pañal y postración permanente.",
-        "noc": "1101 – Integridad tisular: piel y membranas mucosas.",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Inmovilidad total por sedación y ventilación mecánica, nutrición deficiente (albúmina baja), humedad por uso de pañal y postración permanente",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110101 Temperatura de la piel",
+              "110113 Integridad de la piel"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
         "nic": [
-          "Cambiar de posición al paciente cada 2 horas, alternando decúbito lateral izquierdo, derecho y supino, de acuerdo con tolerancia hemodinámica y oxigenación.",
-          "Utilizar almohadas, sábanas enrolladas o espumas entre las prominencias óseas (sacro, talones, codos, omóplatos) para evitar fricción y cizallamiento.",
-          "Verificar la alineación corporal y confort durante cada cambio de posición, evitando flexión excesiva de extremidades o torsión de la columna.",
-          "Coordinar los cambios de posición con la administración de analgésicos (si corresponde) para facilitar la tolerancia al movimiento.",
-          "Inspeccionar la piel en cada turno, especialmente en sacro, glúteos, talones y zonas con dispositivos (sondas, parches, tubos), documentando cualquier enrojecimiento o alteración.",
-          "Registrar en la hoja de enfermería el horario, tipo de posición aplicada y la respuesta del paciente posterior a cada movilización."
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Cambiar de posición al paciente cada 2 horas, alternando decúbito lateral izquierdo, derecho y supino, de acuerdo con tolerancia hemodinámica y oxigenación.",
+              "Utilizar almohadas, sábanas enrolladas o espumas entre las prominencias óseas (sacro, talones, codos, omóplatos) para evitar fricción y cizallamiento.",
+              "Verificar la alineación corporal y confort durante cada cambio de posición, evitando flexión excesiva de extremidades o torsión de la columna.",
+              "Coordinar los cambios de posición con la administración de analgésicos (si corresponde) para facilitar la tolerancia al movimiento.",
+              "Inspeccionar la piel en cada turno, especialmente en sacro, glúteos, talones y zonas con dispositivos (sondas, parches, tubos), documentando cualquier enrojecimiento o alteración.",
+              "Registrar en la hoja de enfermería el horario, tipo de posición aplicada y la respuesta del paciente posterior a cada movilización."
+            ]
+          }
         ]
       },
       {
         "codigo": "00400",
         "etiqueta": "Ansiedad",
-        "dominio": "9 – Afrontamiento/tolerancia al estrés",
-        "clase": "2 – Respuestas de afrontamiento",
-        "enunciado": "Ansiedad R/C estado clínico grave, diagnóstico de VIH/SIDA, dificultad respiratoria severa y hospitalización en emergencia E/P miedo verbalizado antes de la intubación, angustia, llanto y solicitud de asistencia espiritual por parte de familiares.",
-        "noc": "1211 – Nivel de ansiedad (121101 Inquietud, 121104 Angustia).",
+        "dominio": "9 Afrontamiento/tolerancia al estrés",
+        "clase": "2 Respuestas de afrontamiento",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Estado clínico grave, diagnóstico de VIH/SIDA, dificultad respiratoria severa y hospitalización en emergencia",
+        "evidenciadoPor": "Miedo verbalizado antes de la intubación, angustia, llanto y solicitud de asistencia espiritual por parte de familiares",
+        "noc": [
+          {
+            "codigo": "1211",
+            "resultado": "Nivel de ansiedad",
+            "dominio": "3 Salud psicosocial",
+            "clase": "M Bienestar psicológico",
+            "indicadores": [
+              "121101 Inquietud",
+              "121104 Angustia"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
         "nic": [
-          "Establecer contacto verbal suave y empático con el paciente en momentos de lucidez o antes de procedimientos, explicándole brevemente lo que se le va a realizar.",
-          "Favorecer un ambiente físico tranquilo: reducir ruidos innecesarios, mantener una iluminación suave durante la noche y minimizar interrupciones.",
-          "Facilitar la presencia breve de un familiar cercano en horarios controlados, siempre que las condiciones lo permitan, para apoyo emocional.",
-          "Promover pausas terapéuticas durante la atención, utilizando el tacto terapéutico para transmitir seguridad.",
-          "Identificar signos no verbales de ansiedad (agitación, gestos faciales, taquicardia, resistencia al procedimiento) y aplicar intervenciones no farmacológicas antes de requerir sedación.",
-          "Coordinar con el equipo médico la atención de salud espiritual a través de asistencia pastoral o guía religiosa, si el paciente o la familia lo solicita."
+          {
+            "codigo": "5820",
+            "intervencion": "Disminución de la ansiedad",
+            "dominio": "3 Conductual",
+            "clase": "T Favorecimiento del confort psicológico",
+            "actividades": [
+              "Establecer contacto verbal suave y empático con el paciente en momentos de lucidez o antes de procedimientos, explicándole brevemente lo que se le va a realizar.",
+              "Favorecer un ambiente físico tranquilo: reducir ruidos innecesarios, mantener una iluminación suave durante la noche y minimizar interrupciones.",
+              "Facilitar la presencia breve de un familiar cercano en horarios controlados, siempre que las condiciones lo permitan, para apoyo emocional.",
+              "Promover pausas terapéuticas durante la atención, utilizando el tacto terapéutico para transmitir seguridad.",
+              "Identificar signos no verbales de ansiedad (agitación, gestos faciales, taquicardia, resistencia al procedimiento) y aplicar intervenciones no farmacológicas antes de requerir sedación.",
+              "Coordinar con el equipo médico la atención de salud espiritual a través de asistencia pastoral o guía religiosa, si el paciente o la familia lo solicita."
+            ]
+          }
         ]
       }
     ]
