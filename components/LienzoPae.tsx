@@ -1,6 +1,38 @@
 ﻿"use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+
+export interface LienzoNocItem {
+  codigo: string;
+  resultado: string;
+  dominio?: string;
+  clase?: string;
+  indicadores: string[];
+  escala: string;
+}
+
+export interface LienzoNicItem {
+  codigo: string;
+  intervencion: string;
+  dominio?: string;
+  clase?: string;
+  actividades: string[];
+}
+
+export interface LienzoNandaItem {
+  codigo: string;
+  etiqueta: string;
+  dominio: string;
+  clase: string;
+  relacionadoCon?: string;
+  evidenciadoPor?: string;
+}
+
+interface LienzoPaeProps {
+  nandaCatalogo: LienzoNandaItem[];
+  nocCatalogo: LienzoNocItem[];
+  nicCatalogo: LienzoNicItem[];
+}
 
 interface FilaPae {
   id: string;
@@ -10,6 +42,8 @@ interface FilaPae {
   fundamento: string;
   evaluacion: string;
 }
+
+type TipoBusqueda = "nanda" | "noc" | "nic";
 
 const STORAGE_KEY = "pae-clinico-lienzo-v1";
 
@@ -24,6 +58,13 @@ function crearFilaVacia(): FilaPae {
   };
 }
 
+function normalizar(texto: string) {
+  return texto
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+}
+
 function escaparHtml(texto: string) {
   return texto
     .replace(/&/g, "&amp;")
@@ -32,11 +73,20 @@ function escaparHtml(texto: string) {
     .replace(/\n/g, "<br/>");
 }
 
-export default function LienzoPae() {
+export default function LienzoPae({
+  nandaCatalogo,
+  nocCatalogo,
+  nicCatalogo,
+}: LienzoPaeProps) {
   const [filas, setFilas] = useState<FilaPae[]>([crearFilaVacia()]);
+  const [filaActivaId, setFilaActivaId] = useState<string | null>(null);
   const [copiado, setCopiado] = useState(false);
 
-  // Cargar borrador guardado en el navegador
+  // Estado del buscador rápido interno
+  const [tipoBusqueda, setTipoBusqueda] = useState<TipoBusqueda>("nanda");
+  const [termino, setTermino] = useState("");
+  const [mostrarBuscador, setMostrarBuscador] = useState(true);
+
   useEffect(() => {
     try {
       const guardado = localStorage.getItem(STORAGE_KEY);
@@ -44,21 +94,63 @@ export default function LienzoPae() {
         const parsed = JSON.parse(guardado);
         if (Array.isArray(parsed) && parsed.length > 0) {
           setFilas(parsed);
+          setFilaActivaId(parsed[0].id);
         }
       }
     } catch {
-      // Si no hay datos válidos, dejamos una fila vacía
+      // Dejar fila vacía por defecto
     }
   }, []);
 
-  // Autoguardar cambios
   useEffect(() => {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(filas));
     } catch {
-      // Ignorar si localStorage no está disponible
+      // Ignorar si no hay almacenamiento
     }
   }, [filas]);
+
+  const idFilaDestino = useMemo(() => {
+    if (filaActivaId && filas.some((f) => f.id === filaActivaId)) {
+      return filaActivaId;
+    }
+    return filas[0]?.id ?? null;
+  }, [filaActivaId, filas]);
+
+  const indiceFilaDestino = filas.findIndex((f) => f.id === idFilaDestino);
+
+  const resultados = useMemo(() => {
+    const q = normalizar(termino.trim());
+    if (!q) {
+      if (tipoBusqueda === "nanda") return nandaCatalogo.slice(0, 6);
+      if (tipoBusqueda === "noc") return nocCatalogo.slice(0, 6);
+      return nicCatalogo.slice(0, 6);
+    }
+
+    if (tipoBusqueda === "nanda") {
+      return nandaCatalogo
+        .filter((item) =>
+          normalizar(`${item.codigo} ${item.etiqueta} ${item.dominio} ${item.clase}`).includes(q)
+        )
+        .slice(0, 8);
+    }
+    if (tipoBusqueda === "noc") {
+      return nocCatalogo
+        .filter((item) =>
+          normalizar(
+            `${item.codigo} ${item.resultado} ${item.dominio ?? ""} ${item.clase ?? ""} ${item.indicadores.join(" ")}`
+          ).includes(q)
+        )
+        .slice(0, 8);
+    }
+    return nicCatalogo
+      .filter((item) =>
+        normalizar(
+          `${item.codigo} ${item.intervencion} ${item.dominio ?? ""} ${item.clase ?? ""} ${item.actividades.join(" ")}`
+        ).includes(q)
+      )
+      .slice(0, 8);
+  }, [termino, tipoBusqueda, nandaCatalogo, nocCatalogo, nicCatalogo]);
 
   function actualizarCelda(id: string, campo: keyof Omit<FilaPae, "id">, valor: string) {
     setFilas((prev) =>
@@ -66,16 +158,45 @@ export default function LienzoPae() {
     );
   }
 
+  function insertarEnFila(campo: "nanda" | "noc" | "nic", textoNuevo: string) {
+    if (!idFilaDestino) return;
+    setFilas((prev) =>
+      prev.map((fila) => {
+        if (fila.id !== idFilaDestino) return fila;
+        const actual = fila[campo].trim();
+        return {
+          ...fila,
+          [campo]: actual ? `${actual}\n\n${textoNuevo}` : textoNuevo,
+        };
+      })
+    );
+  }
+
   function agregarFila() {
-    setFilas((prev) => [...prev, crearFilaVacia()]);
+    const nueva = crearFilaVacia();
+    setFilas((prev) => [...prev, nueva]);
+    setFilaActivaId(nueva.id);
   }
 
   function eliminarFila(id: string) {
-    setFilas((prev) => (prev.length === 1 ? [crearFilaVacia()] : prev.filter((f) => f.id !== id)));
+    setFilas((prev) => {
+      if (prev.length === 1) {
+        const nueva = crearFilaVacia();
+        setFilaActivaId(nueva.id);
+        return [nueva];
+      }
+      const restantes = prev.filter((f) => f.id !== id);
+      if (filaActivaId === id) {
+        setFilaActivaId(restantes[0]?.id ?? null);
+      }
+      return restantes;
+    });
   }
 
   function limpiarLienzo() {
-    setFilas([crearFilaVacia()]);
+    const nueva = crearFilaVacia();
+    setFilas([nueva]);
+    setFilaActivaId(nueva.id);
   }
 
   async function copiarParaWord() {
@@ -143,18 +264,25 @@ export default function LienzoPae() {
   }
 
   return (
-    <section className="rounded-2xl border border-[#DDD5C7] bg-white p-4 shadow-sm sm:p-6">
-      <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+    <section className="space-y-4 rounded-2xl border border-[#DDD5C7] bg-white p-4 shadow-sm sm:p-6">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h2 className="text-lg font-semibold text-[#152924]">
             Lienzo de Plan de Cuidados (PAE)
           </h2>
           <p className="text-xs text-[#645C4E]">
-            Escribe tu plan en la tabla. Se guarda automáticamente en tu navegador y puedes pegarlo directo en Word.
+            Busca e inserta NANDA, NOC o NIC directo en la fila #{indiceFilaDestino + 1} sin salir de esta pantalla.
           </p>
         </div>
 
         <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => setMostrarBuscador((v) => !v)}
+            className="rounded-xl border border-[#CFC6B5] bg-white px-3.5 py-2 text-xs font-medium text-[#152924] transition hover:bg-[#F7F4EE]"
+          >
+            {mostrarBuscador ? "Ocultar buscador" : "Mostrar buscador"}
+          </button>
           <button
             type="button"
             onClick={agregarFila}
@@ -179,6 +307,145 @@ export default function LienzoPae() {
         </div>
       </div>
 
+      {/* Buscador rápido integrado sin cambiar de pestaña */}
+      {mostrarBuscador && (
+        <div className="rounded-xl border border-[#DDD5C7] bg-[#FAF8F4] p-3.5">
+          <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+            <div className="flex gap-1.5">
+              {(["nanda", "noc", "nic"] as TipoBusqueda[]).map((tipo) => (
+                <button
+                  key={tipo}
+                  type="button"
+                  onClick={() => setTipoBusqueda(tipo)}
+                  className={`rounded-lg px-3 py-1.5 text-xs font-semibold uppercase tracking-wide transition ${
+                    tipoBusqueda === tipo
+                      ? "bg-[#152924] text-[#FAF8F4]"
+                      : "border border-[#CFC6B5] bg-white text-[#3A352D] hover:bg-[#EFEAE0]"
+                  }`}
+                >
+                  {tipo}
+                </button>
+              ))}
+            </div>
+
+            <input
+              type="text"
+              value={termino}
+              onChange={(e) => setTermino(e.target.value)}
+              placeholder={`Buscar ${tipoBusqueda.toUpperCase()} por código o nombre...`}
+              className="flex-1 rounded-lg border border-[#D8D0C1] bg-white px-3 py-1.5 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:outline-none"
+            />
+          </div>
+
+          <div className="mt-3 max-h-48 space-y-2 overflow-y-auto pr-1">
+            {resultados.length === 0 ? (
+              <p className="py-2 text-center text-xs text-[#7D7465]">
+                No se encontraron resultados para “{termino}”.
+              </p>
+            ) : tipoBusqueda === "nanda" ? (
+              (resultados as LienzoNandaItem[]).map((item) => (
+                <div
+                  key={item.codigo}
+                  className="flex items-start justify-between gap-3 rounded-lg border border-[#E5DFD3] bg-white px-3 py-2"
+                >
+                  <div className="min-w-0">
+                    <p className="truncate text-xs font-semibold text-[#152924]">
+                      [{item.codigo}] {item.etiqueta}
+                    </p>
+                    <p className="truncate text-[11px] text-[#645C4E]">
+                      {item.dominio} · {item.clase}
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const bloques = [`[${item.codigo}] ${item.etiqueta}`];
+                      if (item.dominio || item.clase) {
+                        bloques.push(`${item.dominio} · ${item.clase}`);
+                      }
+                      if (item.relacionadoCon) bloques.push(`r/c ${item.relacionadoCon}`);
+                      if (item.evidenciadoPor) bloques.push(`m/p ${item.evidenciadoPor}`);
+                      insertarEnFila("nanda", bloques.join("\n"));
+                    }}
+                    className="shrink-0 rounded-lg bg-[#1E433A] px-2.5 py-1 text-[11px] font-medium text-[#FAF8F4] transition hover:bg-[#152924]"
+                  >
+                    + Insertar
+                  </button>
+                </div>
+              ))
+            ) : tipoBusqueda === "noc" ? (
+              (resultados as LienzoNocItem[]).map((item) => (
+                <div
+                  key={item.codigo}
+                  className="flex items-start justify-between gap-3 rounded-lg border border-[#E5DFD3] bg-white px-3 py-2"
+                >
+                  <div className="min-w-0">
+                    <p className="truncate text-xs font-semibold text-[#152924]">
+                      [{item.codigo}] {item.resultado}
+                    </p>
+                    <p className="truncate text-[11px] text-[#645C4E]">
+                      Escala: {item.escala}
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const texto = [
+                        `[${item.codigo}] ${item.resultado}`,
+                        `Escala: ${item.escala}`,
+                        item.indicadores.length > 0
+                          ? `Indicadores:\n${item.indicadores.map((i) => `- ${i}`).join("\n")}`
+                          : "",
+                      ]
+                        .filter(Boolean)
+                        .join("\n");
+                      insertarEnFila("noc", texto);
+                    }}
+                    className="shrink-0 rounded-lg bg-[#1E433A] px-2.5 py-1 text-[11px] font-medium text-[#FAF8F4] transition hover:bg-[#152924]"
+                  >
+                    + Insertar
+                  </button>
+                </div>
+              ))
+            ) : (
+              (resultados as LienzoNicItem[]).map((item) => (
+                <div
+                  key={item.codigo}
+                  className="flex items-start justify-between gap-3 rounded-lg border border-[#E5DFD3] bg-white px-3 py-2"
+                >
+                  <div className="min-w-0">
+                    <p className="truncate text-xs font-semibold text-[#152924]">
+                      [{item.codigo}] {item.intervencion}
+                    </p>
+                    <p className="truncate text-[11px] text-[#645C4E]">
+                      {item.actividades.length} actividades
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const texto = [
+                        `[${item.codigo}] ${item.intervencion}`,
+                        item.actividades.length > 0
+                          ? `Actividades:\n${item.actividades.map((a) => `- ${a}`).join("\n")}`
+                          : "",
+                      ]
+                        .filter(Boolean)
+                        .join("\n");
+                      insertarEnFila("nic", texto);
+                    }}
+                    className="shrink-0 rounded-lg bg-[#1E433A] px-2.5 py-1 text-[11px] font-medium text-[#FAF8F4] transition hover:bg-[#152924]"
+                  >
+                    + Insertar
+                  </button>
+                </div>
+              ))
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Tabla PAE editable */}
       <div className="overflow-x-auto rounded-xl border border-[#D8D0C1]">
         <table className="w-full min-w-[900px] border-collapse text-left text-sm">
           <thead>
@@ -204,65 +471,82 @@ export default function LienzoPae() {
             </tr>
           </thead>
           <tbody>
-            {filas.map((fila) => (
-              <tr key={fila.id} className="border-t border-[#E5DFD3] align-top">
-                <td className="border-r border-[#E5DFD3] p-1.5">
-                  <textarea
-                    value={fila.nanda}
-                    onChange={(e) => actualizarCelda(fila.id, "nanda", e.target.value)}
-                    placeholder="Código, etiqueta, r/c, m/p..."
-                    rows={6}
-                    className="w-full resize-y rounded-lg border border-transparent bg-[#FAF8F4]/60 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
-                  />
-                </td>
-                <td className="border-r border-[#E5DFD3] p-1.5">
-                  <textarea
-                    value={fila.noc}
-                    onChange={(e) => actualizarCelda(fila.id, "noc", e.target.value)}
-                    placeholder="Resultado esperado, indicadores, escala..."
-                    rows={6}
-                    className="w-full resize-y rounded-lg border border-transparent bg-[#FAF8F4]/60 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
-                  />
-                </td>
-                <td className="border-r border-[#E5DFD3] p-1.5">
-                  <textarea
-                    value={fila.nic}
-                    onChange={(e) => actualizarCelda(fila.id, "nic", e.target.value)}
-                    placeholder="Intervenciones y actividades..."
-                    rows={6}
-                    className="w-full resize-y rounded-lg border border-transparent bg-[#FAF8F4]/60 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
-                  />
-                </td>
-                <td className="border-r border-[#E5DFD3] p-1.5">
-                  <textarea
-                    value={fila.fundamento}
-                    onChange={(e) => actualizarCelda(fila.id, "fundamento", e.target.value)}
-                    placeholder="Base científica de las intervenciones..."
-                    rows={6}
-                    className="w-full resize-y rounded-lg border border-transparent bg-[#FAF8F4]/60 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
-                  />
-                </td>
-                <td className="p-1.5">
-                  <textarea
-                    value={fila.evaluacion}
-                    onChange={(e) => actualizarCelda(fila.id, "evaluacion", e.target.value)}
-                    placeholder="Resultado final y puntuación diana..."
-                    rows={6}
-                    className="w-full resize-y rounded-lg border border-transparent bg-[#FAF8F4]/60 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
-                  />
-                </td>
-                <td className="p-1.5 text-center">
-                  <button
-                    type="button"
-                    onClick={() => eliminarFila(fila.id)}
-                    title="Eliminar fila"
-                    className="mt-1 rounded-lg px-2 py-1 text-xs text-[#8C3B2B] transition hover:bg-[#FCECE8]"
-                  >
-                    ✕
-                  </button>
-                </td>
-              </tr>
-            ))}
+            {filas.map((fila) => {
+              const activa = fila.id === idFilaDestino;
+              return (
+                <tr
+                  key={fila.id}
+                  onClick={() => setFilaActivaId(fila.id)}
+                  className={`border-t border-[#E5DFD3] align-top transition ${
+                    activa ? "bg-[#F4F1EA]/70" : "bg-white"
+                  }`}
+                >
+                  <td className="border-r border-[#E5DFD3] p-1.5">
+                    <textarea
+                      value={fila.nanda}
+                      onFocus={() => setFilaActivaId(fila.id)}
+                      onChange={(e) => actualizarCelda(fila.id, "nanda", e.target.value)}
+                      placeholder="Código, etiqueta, r/c, m/p..."
+                      rows={6}
+                      className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
+                    />
+                  </td>
+                  <td className="border-r border-[#E5DFD3] p-1.5">
+                    <textarea
+                      value={fila.noc}
+                      onFocus={() => setFilaActivaId(fila.id)}
+                      onChange={(e) => actualizarCelda(fila.id, "noc", e.target.value)}
+                      placeholder="Resultado esperado, indicadores, escala..."
+                      rows={6}
+                      className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
+                    />
+                  </td>
+                  <td className="border-r border-[#E5DFD3] p-1.5">
+                    <textarea
+                      value={fila.nic}
+                      onFocus={() => setFilaActivaId(fila.id)}
+                      onChange={(e) => actualizarCelda(fila.id, "nic", e.target.value)}
+                      placeholder="Intervenciones y actividades..."
+                      rows={6}
+                      className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
+                    />
+                  </td>
+                  <td className="border-r border-[#E5DFD3] p-1.5">
+                    <textarea
+                      value={fila.fundamento}
+                      onFocus={() => setFilaActivaId(fila.id)}
+                      onChange={(e) => actualizarCelda(fila.id, "fundamento", e.target.value)}
+                      placeholder="Base científica de las intervenciones..."
+                      rows={6}
+                      className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
+                    />
+                  </td>
+                  <td className="p-1.5">
+                    <textarea
+                      value={fila.evaluacion}
+                      onFocus={() => setFilaActivaId(fila.id)}
+                      onChange={(e) => actualizarCelda(fila.id, "evaluacion", e.target.value)}
+                      placeholder="Resultado final y puntuación diana..."
+                      rows={6}
+                      className="w-full resize-y rounded-lg border border-transparent bg-white/80 p-2 text-xs text-[#1C2421] placeholder:text-[#9A9182] focus:border-[#1E433A] focus:bg-white focus:outline-none"
+                    />
+                  </td>
+                  <td className="p-1.5 text-center">
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        eliminarFila(fila.id);
+                      }}
+                      title="Eliminar fila"
+                      className="mt-1 rounded-lg px-2 py-1 text-xs text-[#8C3B2B] transition hover:bg-[#FCECE8]"
+                    >
+                      ✕
+                    </button>
+                  </td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       </div>

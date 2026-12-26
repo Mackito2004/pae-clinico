@@ -1062,7 +1062,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
               {sala === "biblioteca" &&
                 "Biblioteca general: cada NANDA con sus NOC, NIC y actividades"}
               {sala === "lienzo" &&
-                "Arma tu propio PAE y c?pialo como tabla a Word"}
+                "Arma tu propio PAE y c\u00f3pialo como tabla a Word"}
             </h1>
           </div>
 
@@ -1784,7 +1784,11 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
         {/* ======== SALA 6: LIENZO PAE ======== */}
         {sala === "lienzo" && (
           <div className="mt-8">
-            <LienzoPae />
+            <LienzoPae
+              nandaCatalogo={nandaBiblioteca}
+              nocCatalogo={nocCatalogo}
+              nicCatalogo={nicCatalogo}
+            />
           </div>
         )}
 
