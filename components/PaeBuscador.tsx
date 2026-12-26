@@ -324,7 +324,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
       }
     >();
 
-    if (sala === "planes") for (const pae of paes) {
+    for (const pae of paes) {
       for (const dx of pae.diagnosticos) {
         for (const n of dx.noc) {
           let entry = mapa.get(n.codigo);
