@@ -6043,5 +6043,509 @@
         ]
       }
     ]
+  },{
+    "id": "PAE-027",
+    "titulo": "Dengue severo en remisión, derrame pleural, ascitis e infección bacteriana sobreagregada en paciente pediátrico",
+    "establecimiento": "Hospital II-1 Moyobamba",
+    "servicio": "Hospitalización Pediátrica / Unidad de Terapia Intensiva Pediátrica",
+    "paciente": {
+      "iniciales": "I.D.C.T.",
+      "edad": "6 años",
+      "sexo": "Masculino",
+      "peso": "24.5 kg",
+      "talla": "127 cm",
+      "etapa_vida": "Pediatría (escolar)"
+    },
+    "diagnostico_medico": [
+      "Dengue severo en remisión",
+      "Derrame pleural en remisión",
+      "Ascitis en remisión",
+      "Infección bacteriana sobreagregada en tratamiento",
+      "Trastorno de coagulación y trombocitopenia en evolución",
+      "Melena en remisión"
+    ],
+    "diagnosticos_nanda": [
+      {
+        "codigo": "00421",
+        "etiqueta": "Volumen de líquidos inadecuado",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "relacionado_con": "Aumento de la permeabilidad capilar secundario a dengue severo, pérdidas gastrointestinales previas y redistribución de líquidos hacia tercer espacio",
+        "manifestado_por": "Antecedente de oliguria transitoria, necesidad de hidratación endovenosa con NaCl 0,9 %, balance hídrico estricto, ascitis, derrame pleural, hipoalbuminemia e hipoproteinemia",
+        "noc": {
+          "codigo": "0601",
+          "etiqueta": "Equilibrio hídrico",
+          "dominio": "II Salud fisiológica",
+          "clase": "G Líquidos y electrolitos",
+          "escala": "1 Gravemente comprometido - 5 No comprometido",
+          "puntuacion_inicio": 3,
+          "indicadores": [
+            { "codigo": "060107", "descripcion": "Balance de entradas y salidas en 24 horas" },
+            { "codigo": "060101", "descripcion": "Presión arterial" },
+            { "codigo": "060135", "descripcion": "Ingesta de líquidos" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "4120",
+            "etiqueta": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Control de la perfusión tisular",
+            "actividades": [
+              "Controlar funciones vitales priorizando PA, FC, FR, temperatura, SatO₂ y PAM.",
+              "Realizar balance hídrico estricto cada 3 horas registrando ingresos y egresos.",
+              "Vigilar diuresis horaria asegurando >1,5 cc/kg/h e informar disminuciones.",
+              "Administrar hidratación EV con NaCl 0,9 % según prescripción médica verificando vía permeable.",
+              "Valorar signos clínicos de desequilibrio hídrico (mucosas, llenado capilar, edema, distensión abdominal)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "relacionado_con": "Proceso inflamatorio sistémico, distensión abdominal, ascitis y hepatomegalia secundaria a dengue severo",
+        "manifestado_por": "Dolor abdominal en flanco derecho, abdomen globuloso y distendido, dolor a la palpación, irritabilidad por momentos y necesidad de analgesia condicionada",
+        "noc": {
+          "codigo": "2102",
+          "etiqueta": "Nivel del dolor",
+          "dominio": "V Salud percibida",
+          "clase": "V Sintomatología",
+          "escala": "1 Grave - 5 Ninguno",
+          "puntuacion_inicio": 3,
+          "indicadores": [
+            { "codigo": "210201", "descripcion": "Intensidad del dolor referido" },
+            { "codigo": "210223", "descripcion": "Irritabilidad" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "1400",
+            "etiqueta": "Manejo del dolor",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Fomento de la comodidad física",
+            "actividades": [
+              "Valorar intensidad, localización y características del dolor abdominal con escala pediátrica de caras.",
+              "Observar signos de alarma asociados al dolor (distensión progresiva, vómitos persistentes, melena, hipotensión).",
+              "Administrar paracetamol VO condicionado a dolor o fiebre (evitar AINEs por riesgo hemorrágico).",
+              "Favorecer posición cómoda o antálgica, reposo relativo y ambiente tranquilo.",
+              "Vigilar tolerancia oral y coordinar ondansetrón EV ante náuseas o vómitos asociados."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "etiqueta": "Ingesta nutricional inadecuada",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
+        "relacionado_con": "Intolerancia oral parcial, náuseas, vómitos previos, dolor abdominal y proceso infeccioso sistémico",
+        "manifestado_por": "Dieta blanda severa a tolerancia, ingesta oral en pequeñas cantidades, necesidad de hidratación endovenosa, hipoalbuminemia e hipoproteinemia",
+        "noc": {
+          "codigo": "1008",
+          "etiqueta": "Estado nutricional: ingestión alimentaria y de líquidos",
+          "dominio": "II Salud fisiológica",
+          "clase": "K Nutrición",
+          "escala": "1 Desviación grave - 5 Sin desviación del rango normal",
+          "puntuacion_inicio": 3,
+          "indicadores": [
+            { "codigo": "100807", "descripcion": "Ingesta oral de alimentos" },
+            { "codigo": "100809", "descripcion": "Ingesta oral de líquidos" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "1100",
+            "etiqueta": "Manejo de la nutrición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Valorar tolerancia oral registrando cantidad de dieta blanda severa y líquidos aceptados.",
+              "Ofrecer dieta blanda severa fraccionada en pequeñas cantidades sin forzar la ingesta.",
+              "Vigilar y registrar episodios de náuseas o vómitos y administrar ondansetrón EV según indicación.",
+              "Mantener hidratación EV con NaCl 0,9 % mientras la ingesta oral sea insuficiente.",
+              "Controlar peso, diuresis, mucosas, albúmina, proteínas totales, electrolitos y transaminasas."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00374",
+        "etiqueta": "Riesgo de hemorragia excesiva",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "relacionado_con": "Trombocitopenia, alteración del perfil de coagulación, TTPA prolongado, tiempo de trombina elevado, fibrinógeno disminuido, dengue severo y antecedente de melena en remisión",
+        "manifestado_por": "",
+        "noc": {
+          "codigo": "0409",
+          "etiqueta": "Coagulación sanguínea",
+          "dominio": "II Salud fisiológica",
+          "clase": "E Cardiopulmonar",
+          "escala": "1 Desviación grave - 5 Sin desviación del rango normal",
+          "puntuacion_inicio": 3,
+          "indicadores": [
+            { "codigo": "040912", "descripcion": "Tiempo de protrombina (TP)" },
+            { "codigo": "040908", "descripcion": "Recuento de plaquetas" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "4010",
+            "etiqueta": "Precauciones ante hemorragias",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Control de la perfusión tisular",
+            "actividades": [
+              "Vigilar signos de sangrado: melena, hematemesis, epistaxis, gingivorragia, hematuria, petequias y equimosis.",
+              "Controlar funciones vitales y perfusión periférica (llenado capilar, palidez, frialdad distal).",
+              "Revisar y reportar plaquetas, hematocrito, TP, INR, TTPA, tiempo de trombina y fibrinógeno.",
+              "Administrar vitamina K y plasma fresco congelado según prescripción médica.",
+              "Evitar procedimientos invasivos innecesarios, inyecciones IM y manipulación brusca."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00205",
+        "etiqueta": "Riesgo de shock",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "relacionado_con": "Fuga plasmática secundaria a dengue severo, acumulación de líquidos en tercer espacio (ascitis, derrame pleural), hipoproteinemia, hipoalbuminemia y antecedente de oliguria transitoria",
+        "manifestado_por": "",
+        "noc": {
+          "codigo": "0401",
+          "etiqueta": "Estado circulatorio",
+          "dominio": "II Salud fisiológica",
+          "clase": "E Cardiopulmonar",
+          "escala": "1 Desviación grave - 5 Sin desviación del rango normal",
+          "puntuacion_inicio": 3,
+          "indicadores": [
+            { "codigo": "040104", "descripcion": "Presión arterial media (PAM)" },
+            { "codigo": "040140", "descripcion": "Diuresis" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "4260",
+            "etiqueta": "Prevención del shock",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Control de la perfusión tisular",
+            "actividades": [
+              "Controlar estrictamente funciones vitales priorizando PA y presión arterial media (meta >60 mmHg).",
+              "Valorar perfusión tisular periférica (llenado capilar, temperatura de piel, coloración y pulsos).",
+              "Vigilar diuresis horaria y balance hídrico estricto cada 3 horas informando si es <1,5 cc/kg/h.",
+              "Administrar NaCl 0,9 % regulando estrictamente velocidad de infusión según indicación.",
+              "Vigilar signos de alarma y comunicar de inmediato cualquier deterioro clínico."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-028",
+    "titulo": "Artrosis, dependencia funcional en silla de ruedas y riesgo de caídas en adulto mayor (cuidados paliativos)",
+    "establecimiento": "Hospital II-1 Rioja / Asilo de Nueva Cajamarca",
+    "servicio": "Cuidados del Adulto Mayor / Cuidados Paliativos",
+    "paciente": {
+      "iniciales": "E.A.C.",
+      "edad": "78 años",
+      "sexo": "Masculino",
+      "peso": "49 kg",
+      "talla": "1.50 m",
+      "imc": "21.8 kg/m²",
+      "etapa_vida": "Adulto mayor"
+    },
+    "diagnostico_medico": [
+      "M19.9 - Artrosis no especificada",
+      "E83.5 - Trastornos del metabolismo del calcio",
+      "E55.9 - Deficiencia de vitamina D",
+      "E64.3 - Secuelas de malnutrición",
+      "R29.6 - Tendencia a caídas",
+      "Z91.81 - Adherencia irregular al tratamiento",
+      "Z74.3 - Necesidad de asistencia en actividades básicas",
+      "Z99.3 - Dependencia de silla de ruedas",
+      "Z68.1 - Bajo peso corporal con IMC bajo"
+    ],
+    "diagnosticos_nanda": [
+      {
+        "codigo": "00133",
+        "etiqueta": "Dolor crónico",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "relacionado_con": "Procesos degenerativos articulares (artrosis), postura prolongada en silla de ruedas y debilidad muscular",
+        "manifestado_por": "Paciente verbaliza dolor en miembros inferiores, refiere EVA 5/10, manifiesta dificultad para dormir y movilizarse",
+        "noc": {
+          "codigo": "2102",
+          "etiqueta": "Nivel del dolor",
+          "dominio": "5 Salud y calidad de vida",
+          "clase": "V Sintomatología",
+          "escala": "1 Grave - 5 Ninguno",
+          "indicadores": [
+            { "codigo": "210201", "descripcion": "Intensidad del dolor referido" },
+            { "codigo": "210229", "descripcion": "Vocalización negativa" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "1415",
+            "etiqueta": "Manejo del dolor: crónico",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Valorar y registrar la intensidad del dolor usando la escala EVA en cada turno.",
+              "Aplicar masajes suaves en extremidades inferiores durante la higiene corporal.",
+              "Fomentar técnicas de relajación guiada y respiración profunda.",
+              "Proporcionar un ambiente cómodo con adecuada alineación corporal.",
+              "Ofrecer apoyo emocional con escucha activa y coordinar horario de analgesia prescrita."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "etiqueta": "Ingesta nutricional inadecuada",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
+        "relacionado_con": "Disminución del apetito, malestar digestivo, náuseas y dentadura incompleta",
+        "manifestado_por": "IMC bajo (21.8 kg/m²), malestar al comer, pérdida de peso y mucosa oral seca",
+        "noc": {
+          "codigo": "1008",
+          "etiqueta": "Estado nutricional: ingestión alimentaria y de líquidos",
+          "dominio": "2 Salud fisiológica",
+          "clase": "K Digestión y nutrición",
+          "escala": "1 Desviación grave - 5 Sin desviación del rango normal",
+          "indicadores": [
+            { "codigo": "100807", "descripcion": "Ingesta oral de alimentos" },
+            { "codigo": "100809", "descripcion": "Ingesta oral de líquidos" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "1100",
+            "etiqueta": "Manejo de la nutrición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Asistir durante la alimentación con utensilios adaptados y ritmo lento.",
+              "Ofrecer dieta blanda fraccionada en pequeñas porciones rica en proteínas y vitamina D.",
+              "Vigilar tolerancia alimentaria postprandial (náuseas, vómitos, regurgitación o dolor).",
+              "Mantener higiene oral antes y después de cada comida.",
+              "Proporcionar un ambiente tranquilo y sentado con apoyo postural adecuado."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad/reposo",
+        "clase": "2 Actividad/ejercicio",
+        "relacionado_con": "Dolor articular crónico, debilidad muscular y dependencia funcional",
+        "manifestado_por": "Uso permanente de silla de ruedas, dificultad para caminar y debilidad en miembros inferiores",
+        "noc": {
+          "codigo": "0201",
+          "etiqueta": "Ambular: silla de ruedas",
+          "dominio": "1 Salud funcional",
+          "clase": "C Movilidad",
+          "escala": "1 Nunca demostrado - 5 Siempre demostrado",
+          "indicadores": [
+            { "codigo": "020113", "descripcion": "Traslados desde y hacia la silla de ruedas" },
+            { "codigo": "020123", "descripcion": "Mantiene el funcionamiento de la silla de ruedas" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "0846",
+            "etiqueta": "Cambio de posición: silla de ruedas",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Realizar cambios de posición cada 2 horas usando cojines antiescaras.",
+              "Verificar alineación corporal ajustando respaldo, altura y reposapiés.",
+              "Proporcionar soporte lumbar y almohadas laterales para mayor confort.",
+              "Educar sobre microcambios de peso cada 15–30 minutos.",
+              "Inspeccionar piel en zona sacra, glúteos, isquiones y talones tras sedestación prolongada."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00337",
+        "etiqueta": "Patrón de sueño ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "1 Sueño/reposo",
+        "relacionado_con": "Dolor persistente, ansiedad e incomodidad física",
+        "manifestado_por": "Sueño fraccionado, insomnio, cansancio diurno y verbalización de mal descanso",
+        "noc": {
+          "codigo": "0004",
+          "etiqueta": "Sueño",
+          "dominio": "1 Salud funcional",
+          "clase": "A Mantenimiento de la energía",
+          "escala": "1 Gravemente comprometido - 5 No comprometido",
+          "indicadores": [
+            { "codigo": "000403", "descripcion": "Patrón de sueño" },
+            { "codigo": "000405", "descripcion": "Eficacia del sueño" },
+            { "codigo": "000410", "descripcion": "Se despierta a horas apropiadas" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "1850",
+            "etiqueta": "Mejora del sueño",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "F Facilitación del autocuidado",
+            "actividades": [
+              "Establecer rutina nocturna relajante con horarios fijos e iluminación tenue.",
+              "Evitar estímulos (TV, ruidos, luces intensas) la hora previa al descanso.",
+              "Aplicar técnicas de relajación guiada o respiración antes de dormir.",
+              "Controlar el dolor previo al descanso con analgesia prescrita y almohadas.",
+              "Evitar líquidos abundantes 2 horas antes de dormir y limitar siestas diurnas prolongadas."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00328",
+        "etiqueta": "Disminución de la capacidad de alimentación",
+        "dominio": "4 Actividad/reposo",
+        "clase": "5 Autocuidado",
+        "relacionado_con": "Debilidad muscular, limitación funcional y dependencia parcial",
+        "manifestado_por": "Requiere ayuda para alimentarse, no coordina movimientos para uso de utensilios y fatiga al comer",
+        "noc": {
+          "codigo": "0303",
+          "etiqueta": "Conducta de autocuidado: comer",
+          "dominio": "1 Salud funcional",
+          "clase": "D Autocuidado",
+          "escala": "1 Nunca demostrado - 5 Siempre demostrado",
+          "indicadores": [
+            { "codigo": "030326", "descripcion": "Se lleva la comida a la boca con un cubierto" },
+            { "codigo": "030327", "descripcion": "Bebe en taza o vaso" },
+            { "codigo": "030328", "descripcion": "Se lleva la comida a la boca" },
+            { "codigo": "030329", "descripcion": "Manipula la comida en la boca" },
+            { "codigo": "030330", "descripcion": "Mastica la comida" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "1050",
+            "etiqueta": "Alimentación",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Asistir en cada comida con pequeñas porciones respetando el ritmo de masticación.",
+              "Ofrecer utensilios adaptados (cucharas anatómicas, platos antideslizantes, vasos con asas).",
+              "Mantener sedestación con apoyo postural durante y 30 minutos después de comer.",
+              "Realizar higiene oral antes y después de la ingesta.",
+              "Brindar refuerzo positivo y registrar cantidad ingerida y signos de intolerancia."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00276",
+        "etiqueta": "Autogestión de la salud ineficaz",
+        "dominio": "1 Promoción de la salud",
+        "clase": "2 Gestión de la salud",
+        "relacionado_con": "Conocimiento insuficiente, adherencia irregular al tratamiento y recursos limitados",
+        "manifestado_por": "Refiere no seguir tratamientos anteriores y depende de otros para cumplir indicaciones médicas",
+        "noc": {
+          "codigo": "3102",
+          "etiqueta": "Automanejo: enfermedad crónica",
+          "dominio": "4 Conocimiento y conducta de salud",
+          "clase": "FF Manejo de la salud",
+          "escala": "1 Nunca demostrado - 5 Siempre demostrado",
+          "indicadores": [
+            { "codigo": "310211", "descripcion": "Sigue el tratamiento recomendado" },
+            { "codigo": "310223", "descripcion": "Busca ayuda para el autocuidado" },
+            { "codigo": "310228", "descripcion": "Utiliza estrategias de manejo del estrés" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "5616",
+            "etiqueta": "Enseñanza: medicamentos prescritos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "H Manejo de la medicación",
+            "actividades": [
+              "Explicar en lenguaje claro el propósito de cada medicamento (vitamina D, calcio, ibuprofeno, complejo B).",
+              "Usar pictogramas o tarjetas visuales con horarios de medicación.",
+              "Instruir sobre signos de alarma que debe comunicar al personal.",
+              "Involucrar al paciente en la organización diaria de sus tomas.",
+              "Verificar comprensión mediante repetición oral (técnica teach-back)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00303",
+        "etiqueta": "Riesgo de caídas en adultos",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "relacionado_con": "Debilidad muscular, uso de silla de ruedas y alteración del equilibrio",
+        "manifestado_por": "",
+        "noc": {
+          "codigo": "1909",
+          "etiqueta": "Conducta de prevención de caídas",
+          "dominio": "4 Conocimiento y conducta de salud",
+          "clase": "HH Seguridad",
+          "escala": "1 Nunca demostrado - 5 Siempre demostrado",
+          "indicadores": [
+            { "codigo": "190923", "descripcion": "Pide ayuda" },
+            { "codigo": "190928", "descripcion": "Presta atención al entorno" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "6490",
+            "etiqueta": "Prevención de caídas",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Evaluar diariamente el entorno y mantener el camino libre de obstáculos.",
+              "Ubicar timbre de llamada y objetos personales al alcance desde la silla de ruedas.",
+              "Verificar frenos, reposapiés y cojines de la silla antes y después de cada traslado.",
+              "Educar sobre la importancia de pedir ayuda antes de intentar levantarse.",
+              "Coordinar fisioterapia de tronco y miembros superiores y registrar cualquier desequilibrio."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00480",
+        "etiqueta": "Riesgo de autoestima inadecuada crónica",
+        "dominio": "6 Autopercepción",
+        "clase": "2 Autoestima",
+        "relacionado_con": "Dependencia de otros para actividades básicas, expresiones de frustración o inutilidad y preocupación extrema por la pérdida de autonomía",
+        "manifestado_por": "",
+        "noc": {
+          "codigo": "1205",
+          "etiqueta": "Autoestima",
+          "dominio": "3 Salud psicosocial",
+          "clase": "M Bienestar psicológico",
+          "escala": "1 Nunca positivo - 5 Siempre positivo",
+          "indicadores": [
+            { "codigo": "120501", "descripcion": "Expresión de autoaceptación" },
+            { "codigo": "120502", "descripcion": "Aceptación de las propias limitaciones" }
+          ]
+        },
+        "nic": [
+          {
+            "codigo": "5400",
+            "etiqueta": "Mejora de la autoestima",
+            "dominio": "3 Conductual",
+            "clase": "R Ayuda para el afrontamiento",
+            "actividades": [
+              "Escuchar activamente validando emociones y reforzando logros actuales.",
+              "Incluir al paciente en decisiones sencillas de su rutina diaria.",
+              "Fomentar participación en actividades recreativas grupales (dibujo, pintura, lectura).",
+              "Evitar infantilizar al paciente y dirigirse a él con respeto y tono adecuado.",
+              "Reforzar verbalmente su historia de vida y aportes familiares o comunitarios."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
