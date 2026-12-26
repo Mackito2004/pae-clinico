@@ -5527,5 +5527,521 @@
         ]
       }
     ]
+  },{
+    "id": "PAE-024",
+    "titulo": "PAE en neonatología: ictericia neonatal por hiperbilirrubinemia indirecta y antecedente de hematuria",
+    "patologia": "Ictericia neonatal (hiperbilirrubinemia de predominio indirecto)",
+    "area": "Neonatología",
+    "perfilPaciente": "Recién nacido a término de sexo masculino, 40 semanas de edad gestacional (Capurro), parto eutócico, ~2 días de vida, peso al nacer 3,370 g, APGAR 8/9 (caso anonimizado).",
+    "signosVitales": "FC 113 lpm · FR 54 rpm · T° 36.8 °C · SpO₂ 98 % · Peso actual 3,200 g · Bilirrubina total 16.70 mg/dL · Bilirrubina directa 0.51 mg/dL · Bilirrubina indirecta 16.19 mg/dL",
+    "resumen": "Neonato masculino de 2 días que ingresa a neonatología desde emergencia por coloración amarillenta generalizada de piel, con antecedente de hematuria (sin evidencia actual) y mucosas ligeramente secas compatibles con deshidratación leve. Activo, reactivo, con buen reflejo de succión/deglución, muñón umbilical limpio y seco. Manejo en servocuna con fototerapia continua y protección ocular, lactancia materna exclusiva a libre demanda, fluidoterapia EV (dextrosa 10 % + NaCl 20 % + KCl 20 %) y monitoreo continuo.",
+    "diagnosticosMedicos": [
+      "Ictericia neonatal (hiperbilirrubinemia indirecta)",
+      "Antecedente de hematuria (sin evidencia actual)"
+    ],
+    "palabrasClave": [
+      "neonatologia",
+      "ictericia neonatal",
+      "hiperbilirrubinemia",
+      "bilirrubina indirecta",
+      "fototerapia",
+      "deshidratacion leve",
+      "hematuria",
+      "volumen de liquidos inadecuado",
+      "riesgo de infeccion",
+      "lactancia materna exclusiva"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00194",
+        "etiqueta": "Hiperbilirrubinemia neonatal",
+        "dominio": "2 Nutrición",
+        "clase": "4 Metabolismo",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Conducta parental de alimentación inadecuada",
+        "evidenciadoPor": "Membranas mucosas amarillas, piel ictérica generalizada y bilirrubina total elevada (16.70 mg/dL; indirecta 16.19 mg/dL)",
+        "noc": [
+          {
+            "codigo": "0118",
+            "resultado": "Adaptación del recién nacido",
+            "dominio": "1 Salud funcional",
+            "clase": "B Crecimiento y desarrollo",
+            "indicadores": [
+              "011808 Color de la piel",
+              "011813 Reflejo de succión",
+              "011812 Tolerancia a la alimentación"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6924",
+            "intervencion": "Fototerapia: neonato",
+            "dominio": "5 Familia",
+            "clase": "W Cuidados de un nuevo bebé",
+            "actividades": [
+              "Realizar lavado de manos antes y después de atender al neonato.",
+              "Revisar los antecedentes maternos y del lactante para determinar los factores de riesgo de hiperbilirrubinemia.",
+              "Monitorizar signos de ictericia en piel, mucosas y escleras.",
+              "Solicitar y monitorizar análisis seriados de los niveles de bilirrubina según protocolo o indicación médica.",
+              "Colocar al lactante en incubadora o bajo calefactor radiante con protección ocular adecuada.",
+              "Vigilar la aparición de edema y exudado en los ojos, así como su color.",
+              "Cambiar de posición al lactante cada 3 horas para exposición uniforme.",
+              "Comprobar la temperatura cada 3 horas o según precise."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00421",
+        "etiqueta": "Volumen de líquidos inadecuado",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Ingesta inadecuada de líquidos",
+        "evidenciadoPor": "Piel seca, sequedad de membranas mucosas, signos de ligera deshidratación y descenso de peso de 3,370 g a 3,200 g",
+        "noc": [
+          {
+            "codigo": "0602",
+            "resultado": "Hidratación",
+            "dominio": "2 Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
+            "indicadores": [
+              "060230 Hidratación de la piel",
+              "060202 Membranas mucosas húmedas",
+              "060234 Color de la orina"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "2000",
+            "intervencion": "Manejo de electrólitos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "G Control de electrólitos y acidobásico",
+            "actividades": [
+              "Observar si hay manifestaciones de desequilibrio de electrólitos.",
+              "Mantener un acceso I.V. permeable.",
+              "Suministrar líquidos según la prescripción (dextrosa 10 % + NaCl 20 % + KCl 20 %).",
+              "Mantener una solución intravenosa que contenga electrólitos a un flujo constante, según corresponda.",
+              "Mantener un registro adecuado de entradas y salidas.",
+              "Observar y registrar las características de la orina, incluyendo color, cantidad y concentración."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Respuesta inmunitaria deficiente propia de la etapa neonatal",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1902",
+            "resultado": "Control del riesgo",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "T Control del riesgo",
+            "indicadores": [
+              "190220 Identificar los factores de riesgo",
+              "190209 Evitar la exposición a amenazas para la salud",
+              "190217 Monitorizar los cambios en el estado de salud general"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6540",
+            "intervencion": "Control de infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Lavarse las manos o utilizar desinfectante antimicrobiano antes y después de cada actividad asistencial.",
+              "Limpiar adecuadamente el entorno del área de cuidados después de cada uso, según las normas del centro.",
+              "Cambiar las vías intravenosas periféricas y los apósitos de acuerdo con las directrices actuales.",
+              "Limitar el uso de dispositivos invasivos para disminuir la susceptibilidad a infección y colonización, siempre que sea posible."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-025",
+    "titulo": "PAE en neonatología: SDR por probable taquipnea transitoria y sepsis neonatal probable",
+    "patologia": "Síndrome de dificultad respiratoria (probable TTRN) y sepsis neonatal probable",
+    "area": "Neonatología / Intermedios",
+    "perfilPaciente": "Recién nacido a término de sexo masculino, 4 días de vida, producto de cesárea, 39 semanas y 4/7, peso al nacer 3,385 g, talla 50 cm, PC 33.5 cm, antecedente materno de RPM ~24 h con líquido claro (caso anonimizado).",
+    "signosVitales": "T° 37.1 °C · FC 148 lpm · FR 44 rpm · SpO₂ 99 % · Peso actual 3,108 g (pérdida 277 g / 8.18 %) · HGT 142 mg/dL · Leucocitos 15.50 ×10³/µL · Abastonados 6 % · Hb 13.5 g/dL · Plaquetas 311 ×10³/µL · Flujo urinario 5.3 mL/kg/h",
+    "resumen": "Neonato masculino de 4 días ingresado por dificultad respiratoria desde el nacimiento con requerimiento inicial de oxígeno en hood (actualmente ventilando espontáneamente sin O₂), antecedente de RPM de 24 h, leucocitosis con desviación izquierda y hemocultivo pendiente. Presenta pérdida ponderal de 8.18 %, balance hídrico negativo (-52.71 mL) y succión en recuperación progresiva. Manejo con ampicilina y gentamicina EV, alimentación enteral 45–48 mL c/3 h (succión o gavage) y balance hídrico estricto.",
+    "diagnosticosMedicos": [
+      "RNAT de 39 semanas adecuado para edad gestacional",
+      "Síndrome de dificultad respiratoria (probable taquipnea transitoria del recién nacido tratada)",
+      "Sepsis neonatal probable",
+      "Riesgo metabólico"
+    ],
+    "palabrasClave": [
+      "neonatologia",
+      "intermedios",
+      "sindrome de dificultad respiratoria",
+      "taquipnea transitoria",
+      "sepsis neonatal",
+      "ruptura prematura de membranas",
+      "patron respiratorio ineficaz",
+      "respuesta ineficaz de succion-deglucion",
+      "ingesta nutricional inadecuada",
+      "riesgo de infeccion",
+      "riesgo de aspiracion",
+      "riesgo de volumen de liquido inadecuado",
+      "ampicilina",
+      "gentamicina",
+      "gavage"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00032",
+        "etiqueta": "Patrón respiratorio ineficaz",
+        "dominio": "4 Actividad/reposo",
+        "clase": "4 Respuestas cardiovasculares y pulmonares",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Proceso de adaptación pulmonar neonatal y retención transitoria de líquido pulmonar",
+        "evidenciadoPor": "Dificultad respiratoria desde el nacimiento, necesidad de oxigenoterapia mediante hood e intolerancia inicial al retiro del oxígeno",
+        "noc": [
+          {
+            "codigo": "0403",
+            "resultado": "Función respiratoria: ventilación",
+            "dominio": "2 Salud fisiológica",
+            "clase": "E Cardiopulmonar",
+            "indicadores": [
+              "040301 Frecuencia respiratoria",
+              "040302 Ritmo respiratorio",
+              "040303 Profundidad de la inspiración"
+            ],
+            "escala": "Desviación grave (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3350",
+            "intervencion": "Monitorización respiratoria",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Valorar y registrar la frecuencia, profundidad, ritmo y regularidad respiratoria durante un minuto completo en reposo.",
+              "Observar continuamente signos de dificultad respiratoria (aleteo nasal, quejido espiratorio, tiraje, retracción xifoidea, cianosis o apnea).",
+              "Monitorizar la saturación periférica de oxígeno y correlacionarla con coloración de piel, mucosas, FR y FC.",
+              "Auscultar ambos campos pulmonares valorando simetría del murmullo vesicular y presencia de ruidos agregados.",
+              "Mantener en posición supina con cabeza y cuello en alineación neutra y agrupar cuidados para evitar manipulación innecesaria."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00295",
+        "etiqueta": "Respuesta ineficaz de succión-deglución en el lactante",
+        "dominio": "13 Crecimiento/desarrollo",
+        "clase": "2 Desarrollo",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración transitoria de la coordinación succión-deglución-respiración",
+        "evidenciadoPor": "Succión inicialmente disminuida, necesidad de administrar alimentación mediante succión, goteo o gavage y mejoría progresiva",
+        "noc": [
+          {
+            "codigo": "1012",
+            "resultado": "Estado de deglución: fase oral",
+            "dominio": "2 Salud fisiológica",
+            "clase": "K Digestión y nutrición",
+            "indicadores": [
+              "101211 Eficacia de la succión"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1860",
+            "intervencion": "Terapia de deglución",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Valorar antes de cada alimentación la capacidad del neonato para iniciar y mantener la succión, observando el reflejo de búsqueda.",
+              "Colocar al recién nacido en posición semincorporada con cabeza y cuello alineados en posición neutra.",
+              "Proporcionar estimulación oral suave y succión no nutritiva antes de la alimentación con dedo enguantado o chupete neonatal.",
+              "Controlar durante la alimentación la FR, SpO₂, coloración de la piel y presencia de tos o atragantamiento.",
+              "Administrar la alimentación lentamente respetando las pausas espontáneas y suspender vía oral ante signos de fatiga."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "etiqueta": "Ingesta nutricional inadecuada",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Respuesta ineficaz de succión-deglución y dificultad para completar la alimentación exclusivamente por succión",
+        "evidenciadoPor": "Pérdida ponderal acumulada de 277 g (8.18 % del peso al nacer), succión inicialmente disminuida y necesidad de complementar con gavage",
+        "noc": [
+          {
+            "codigo": "1020",
+            "resultado": "Estado nutricional del lactante",
+            "dominio": "2 Salud fisiológica",
+            "clase": "K Digestión y nutrición",
+            "indicadores": [
+              "102026 Ingesta oral de líquidos",
+              "102046 Crecimiento"
+            ],
+            "escala": "Desviación grave (1) a Sin desviación del rango normal (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1160",
+            "intervencion": "Monitorización nutricional",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "D Apoyo nutricional",
+            "actividades": [
+              "Controlar y registrar diariamente el peso utilizando la misma balanza, a la misma hora, sin ropa ni pañal.",
+              "Registrar en cada toma el tipo de leche, volumen prescrito, ofrecido, ingerido y vía utilizada.",
+              "Valorar la tolerancia alimentaria antes, durante y después de cada toma (distensión abdominal, vómitos, regurgitación).",
+              "Favorecer leche materna directa o extraída proporcionando el volumen indicado de 45 a 48 mL cada 3 horas.",
+              "Controlar el balance hídrico registrando ingresos por vía oral/enteral, diuresis, deposiciones y pérdidas."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Inmadurez de las defensas inmunológicas propia del periodo neonatal, ruptura prolongada de membranas (~24 h) y presencia de vía venosa periférica",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070212 Títulos de anticuerpos",
+              "070223 Resistencia a las infecciones"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos antes y después de todo contacto con el recién nacido, unidad y dispositivos.",
+              "Aplicar técnica aséptica al manipular la vía periférica, administrar medicamentos EV y cambiar conexiones.",
+              "Valorar el sitio de inserción de la vía periférica en cada turno buscando enrojecimiento, calor, edema o induración.",
+              "Monitorizar temperatura, FC, FR, SpO₂, coloración, perfusión, actividad y tolerancia alimentaria.",
+              "Vigilar resultados del hemograma y hemocultivo, y administrar ampicilina y gentamicina según prescripción."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00039",
+        "etiqueta": "Riesgo de aspiración",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Respuesta inicialmente ineficaz de succión-deglución, alteración transitoria de coordinación succión-deglución-respiración y alimentación mediante gavage",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1935",
+            "resultado": "Control del riesgo: aspiración",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "T Control del riesgo",
+            "indicadores": [
+              "193502 Identifica los factores de riesgo de aspiración",
+              "193509 Se coloca en posición vertical para alimentación"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3200",
+            "intervencion": "Precauciones para evitar la aspiración",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Valorar antes de cada toma estado de alerta, reflejo de búsqueda y succión, deglución, FR y coordinación.",
+              "Colocar en posición semincorporada con cabeza y cuello alineados en posición neutra durante la alimentación.",
+              "Administrar la alimentación lentamente respetando el ritmo y pausas respiratorias del neonato.",
+              "Vigilar durante y después de la toma tos, atragantamiento, cambios de coloración, salida de leche por nariz, apnea o bradicardia.",
+              "En alimentación por gavage, comprobar ubicación y permeabilidad de la sonda antes de administrar."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00420",
+        "etiqueta": "Riesgo de volumen de líquido inadecuado",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Pérdida ponderal neonatal (8.18 %), ingesta oral inicialmente limitada por succión disminuida y balance hídrico negativo (-52.71 mL)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio hídrico",
+            "dominio": "2 Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
+            "indicadores": [
+              "060107 Balance de entradas y salidas en 24 horas",
+              "060127 Diuresis"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4130",
+            "intervencion": "Monitorización de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Registrar estrictamente ingresos de líquidos especificando tipo y volumen por succión o gavage.",
+              "Cuantificar egresos mediante pesaje de pañales y registrar frecuencia y características de diuresis y deposiciones.",
+              "Controlar diariamente el peso utilizando la misma balanza, a la misma hora y sin ropa ni pañal.",
+              "Valorar en cada turno humedad de mucosas, fontanelas, elasticidad cutánea y llenado capilar.",
+              "Calcular el balance hídrico y flujo urinario (mL/kg/h) al finalizar el turno comparándolo con registros previos."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-026",
+    "titulo": "PAE en traumatología: postoperatorio de RAFI de fémur izquierdo con placa y tornillo",
+    "patologia": "Fractura de fémur izquierdo (postoperatorio de RAFI)",
+    "area": "Hospitalización / Traumatología",
+    "perfilPaciente": "Adulta mayor femenina de 77 años, procedente de Tarapoto (San Martín), con antecedente de hipertensión arterial en tratamiento con losartán y amlodipino (caso anonimizado).",
+    "signosVitales": "PA 137/60 mmHg (control posterior 116/60 mmHg) · FC 80 lpm · FR 20 rpm · T° 36.2–36.5 °C (pico febril previo ~38.8 °C) · SpO₂ 94 % (aire ambiente)",
+    "resumen": "Paciente adulta mayor de 77 años hospitalizada en traumatología por fractura de fémur izquierdo tratada mediante reducción abierta y fijación interna (RAFI) con placa y tornillo. Lúcida, orientada, en reposo absoluto con limitación de movilidad del miembro inferior izquierdo, antecedente reciente de sonda vesical ya retirada y tolerancia a dieta blanda más líquidos. Manejo con tramadol, metamizol, dimenhidrinato, cefazolina, ácido tranexámico, omeprazol, losartán y amlodipino.",
+    "diagnosticosMedicos": [
+      "Fractura de fémur izquierdo",
+      "Postoperatorio de RAFI con placa y tornillo de fémur izquierdo",
+      "Hipertensión arterial"
+    ],
+    "palabrasClave": [
+      "traumatologia",
+      "hospitalizacion",
+      "fractura de femur",
+      "RAFI",
+      "placa y tornillo",
+      "postoperatorio",
+      "hipertension arterial",
+      "dolor agudo",
+      "movilidad fisica deteriorada",
+      "reposo absoluto",
+      "tramadol",
+      "metamizol",
+      "cefazolina",
+      "acido tranexamico"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Agente lesivo físico secundario a fractura de fémur izquierdo y procedimiento quirúrgico ortopédico",
+        "evidenciadoPor": "Diagnóstico de fractura de fémur izquierdo, postoperatorio de RAFI con placa y tornillo, necesidad de analgesia EV programada (tramadol y metamizol) y limitación funcional del miembro inferior izquierdo",
+        "noc": [
+          {
+            "codigo": "1605",
+            "resultado": "Control del dolor",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "Q Conducta de salud",
+            "indicadores": [
+              "160502 Reconoce el comienzo del dolor",
+              "160516 Describe el dolor"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Valorar sistemáticamente la intensidad, localización, duración y características del dolor.",
+              "Administrar tramadol 50 mg EV y metamizol 1 g EV según prescripción médica.",
+              "Mantener al paciente en reposo y evitar movimientos bruscos del miembro inferior izquierdo.",
+              "Brindar medidas de confort físico como ambiente tranquilo y posición cómoda.",
+              "Vigilar signos vitales posterior a la administración de analgesia EV."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Movilidad física deteriorada",
+        "dominio": "4 Actividad/reposo",
+        "clase": "2 Actividad/ejercicio",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración musculoesquelética secundaria a fractura de fémur izquierdo y procedimiento quirúrgico ortopédico",
+        "evidenciadoPor": "Limitación de movilidad del miembro inferior izquierdo, indicación de reposo absoluto, dependencia para movilización y postoperatorio de RAFI con placa y tornillo",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "020804 Movimiento articular",
+              "020805 Realización del traslado"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Valorar la capacidad de movilización y limitación funcional del miembro inferior izquierdo.",
+              "Realizar cambios de posición cada 2 horas manteniendo alineación corporal.",
+              "Mantener el miembro inferior izquierdo en posición funcional y evitar movimientos bruscos.",
+              "Ayudar al paciente en la movilización y transferencia cama-silla según tolerancia e indicación médica.",
+              "Vigilar signos de complicaciones por inmovilidad como edema, dolor o lesiones por presión."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
