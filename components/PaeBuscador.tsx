@@ -1,4 +1,5 @@
 "use client";
+import LienzoPae from "./LienzoPae";
 import { supabase } from "../lib/supabase";
 import { FormEvent, useMemo, useState, useEffect } from "react";
 
@@ -49,7 +50,7 @@ interface PaeBuscadorProps {
   paes: PaeRecord[];
 }
 
-type SalaId = "planes" | "nanda" | "noc" | "nic" | "biblioteca";
+type SalaId = "planes" | "nanda" | "noc" | "nic" | "biblioteca" | "lienzo";
 
 interface SugerenciaItem {
   tipo: "PAE" | "NANDA" | "NOC" | "NIC";
@@ -945,6 +946,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
     { id: "noc", label: "NOC", count: nocCatalogo.length },
     { id: "nic", label: "NIC", count: nicCatalogo.length },
     { id: "biblioteca", label: "Biblioteca", count: nandaBiblioteca.length },
+    { id: "lienzo", label: "Lienzo PAE", count: 1 },
   ];
 
   return (
@@ -1059,6 +1061,8 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
                 "Revisa intervenciones NIC y sus actividades propias"}
               {sala === "biblioteca" &&
                 "Biblioteca general: cada NANDA con sus NOC, NIC y actividades"}
+              {sala === "lienzo" &&
+                "Arma tu propio PAE y c?pialo como tabla a Word"}
             </h1>
           </div>
 
@@ -1775,6 +1779,13 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
               </div>
             )}
           </section>
+        )}
+
+        {/* ======== SALA 6: LIENZO PAE ======== */}
+        {sala === "lienzo" && (
+          <div className="mt-8">
+            <LienzoPae />
+          </div>
         )}
 
         {/* ======== SALA 5: BIBLIOTECA GENERAL (NANDA -> NOC -> NIC -> ACTIVIDADES) ======== */}
