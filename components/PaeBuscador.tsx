@@ -324,7 +324,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
       }
     >();
 
-    for (const pae of paes) {
+    if (sala === "planes") for (const pae of paes) {
       for (const dx of pae.diagnosticos) {
         for (const n of dx.noc) {
           let entry = mapa.get(n.codigo);
@@ -505,7 +505,7 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
     });
 
     return items.slice(0, 10);
-  }, [queryNormalizada, paes, nandaBiblioteca, nocCatalogo, nicCatalogo]);
+  }, [queryNormalizada, sala, paes, nandaBiblioteca, nocCatalogo, nicCatalogo]);
 
   // -------- FILTRADO POR SALA --------
   const resultados = useMemo(() => {
