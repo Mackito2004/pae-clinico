@@ -5293,5 +5293,239 @@
         ]
       }
     ]
+  },{
+    "id": "PAE-023",
+    "titulo": "PAE en emergencia: hemorragia digestiva baja, probable diverticulosis colónica y anemia severa",
+    "patologia": "Hemorragia digestiva baja (HDB) con anemia severa secundaria",
+    "area": "Emergencia / Observación",
+    "perfilPaciente": "Adulto mayor varón de 73 años, jubilado, casado, católico, residente en Rioja (San Martín), con antecedentes de hipertensión arterial y polipectomía intestinal previa (~28 años), sin alergias conocidas (caso anonimizado).",
+    "signosVitales": "PA 94/61 mmHg (PAM 72 mmHg) · FC 77 lpm · FR 20 rpm · T° 36.0 °C · SpO₂ 95 % (FiO₂ 21 %) · Glasgow 15/15 · Peso 59 kg · Talla 1.64 m (IMC 21.95) · Hb 6.7 g/dL · Hto 19.0 % · Hematíes 2.38 millones/μL · Plaquetas 82,000/μL",
+    "resumen": "Paciente varón de 73 años en observación de emergencia por sangrado rectal (hematoquecia) y melena de 2 días de evolución, acompañado de mareos, debilidad generalizada y palidez marcada en piel y mucosas. Presenta anemia severa (Hb 6.7 g/dL), trombocitopenia leve e hipotensión leve, con tolerancia a la vía oral. Manejo con transfusión de 1 paquete globular, NaCl 0.9 % EV, omeprazol 40 mg EV, ketoprofeno 100 mg EV (bajo vigilancia), dieta blanda atraumática y control de hemorragia.",
+    "diagnosticosMedicos": [
+      "Hemorragia digestiva baja (HDB)",
+      "Posible diverticulosis colónica",
+      "Anemia severa secundaria a pérdida aguda de sangre"
+    ],
+    "palabrasClave": [
+      "emergencia",
+      "observacion",
+      "hemorragia digestiva baja",
+      "HDB",
+      "melena",
+      "hematoquecia",
+      "diverticulosis colonica",
+      "anemia severa",
+      "trombocitopenia",
+      "volumen de liquidos inadecuado",
+      "autogestion de la salud ineficaz",
+      "autogestion de la fatiga ineficaz",
+      "riesgo de infeccion",
+      "riesgo de caidas",
+      "paquete globular",
+      "omeprazol",
+      "ketoprofeno"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00421",
+        "etiqueta": "Volumen de líquidos inadecuado",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Pérdida aguda de volumen sanguíneo secundario a hemorragia digestiva baja activa",
+        "evidenciadoPor": "Hemoglobina 6.7 g/dL, hematocrito 19 %, hipotensión (PA 94/61 mmHg), palidez mucosa, mareos y debilidad generalizada",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio hídrico",
+            "dominio": "2 Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
+            "indicadores": [
+              "060107 Balance de entradas y salidas en 24 horas",
+              "060101 Presión arterial",
+              "060119 Hematocrito"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Verificar las órdenes médicas sobre el tipo, velocidad y volumen de líquidos intravenosos indicados (ClNa 0.9 % y paquete globular), y registrar en el kardex y hoja de monitoreo.",
+              "Controlar signos vitales (PA, FC, FR y SpO₂) cada 4 horas, evaluando la respuesta hemodinámica al tratamiento de líquidos.",
+              "Valorar presencia de signos de hipovolemia: llenado capilar >3 segundos, turgencia cutánea, palidez, mareos y estado de conciencia.",
+              "Registrar con precisión las entradas y salidas de líquidos en el formato institucional cada 6 horas.",
+              "Observar e informar cualquier signo de sobrecarga de líquidos (disnea, edemas, ruidos respiratorios anormales).",
+              "Educar al paciente sobre la importancia de avisar si presenta mareos, fatiga intensa o dificultad para respirar, y reforzar la importancia de no ingerir líquidos sin autorización médica."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00276",
+        "etiqueta": "Autogestión de la salud ineficaz",
+        "dominio": "1 Promoción de la salud",
+        "clase": "2 Gestión de la salud",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Déficit en el procesamiento de información y comprensión del régimen terapéutico frente a condición médica aguda",
+        "evidenciadoPor": "Verbalización de dudas sobre su diagnóstico, dependencia parcial en actividades básicas y expresión de ansiedad relacionada con su recuperación",
+        "noc": [
+          {
+            "codigo": "0313",
+            "resultado": "Conducta de autocuidado",
+            "dominio": "1 Salud funcional",
+            "clase": "D Autocuidado",
+            "indicadores": [
+              "031316 Se baña solo",
+              "031317 Se viste solo",
+              "031319 Come solo",
+              "031320 Mantiene el aseo personal"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1800",
+            "intervencion": "Ayuda con el autocuidado",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "F Facilitación del autocuidado",
+            "actividades": [
+              "Asistir al paciente en el baño corporal parcial (tronco y extremidades), permitiéndole realizar lo que esté dentro de sus posibilidades físicas.",
+              "Coordinar con el personal técnico de enfermería turnos para brindar apoyo en higiene personal, cambio de ropa y cuidado de la piel.",
+              "Colocar todos los elementos personales del paciente (cepillo dental, peine, toalla, ropa) al alcance de la mano para promover su participación activa.",
+              "Fomentar que el paciente realice por sí mismo el lavado de cara y cepillado dental al despertar, con pausas y supervisión.",
+              "Evaluar diariamente el nivel de independencia en las actividades básicas utilizando una escala funcional (p. ej. Índice de Barthel).",
+              "Brindar orientación verbal sobre la importancia del autocuidado diario para conservar su funcionalidad y prevenir complicaciones derivadas del reposo prolongado."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00397",
+        "etiqueta": "Autogestión de la fatiga ineficaz",
+        "dominio": "1 Promoción de la salud",
+        "clase": "2 Gestión de la salud",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Disminución de la capacidad fisiológica para mantener esfuerzo físico debido a alteración hematológica aguda (anemia severa)",
+        "evidenciadoPor": "Necesidad de asistencia para movilización y actividades básicas, reducción de la fuerza muscular y expresión de agotamiento",
+        "noc": [
+          {
+            "codigo": "0007",
+            "resultado": "Nivel de fatiga",
+            "dominio": "1 Salud funcional",
+            "clase": "A Mantenimiento de la energía",
+            "indicadores": [
+              "000733 Cansancio",
+              "000734 Debilidad",
+              "000711 Mialgias"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0180",
+            "intervencion": "Manejo de la energía",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "A Manejo de la actividad y el ejercicio",
+            "actividades": [
+              "Planificar periodos de descanso entre actividades de autocuidado, alimentación y movilización para evitar agotamiento físico.",
+              "Indicar al paciente que notifique inmediatamente si percibe agotamiento al movilizarse, al sentarse o al caminar al baño.",
+              "Asegurar que la habitación esté libre de obstáculos, con la cama en posición baja y mesa auxiliar al alcance, para reducir el esfuerzo físico innecesario.",
+              "Observar signos de intolerancia a la actividad: disnea, palidez, diaforesis o taquicardia durante la movilización.",
+              "Educar al paciente sobre cómo alternar períodos breves de actividad con pausas de descanso durante el día.",
+              "Coordinar con el equipo médico y nutrición para establecer horarios de alimentación que no coincidan con actividades demandantes de energía."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Presencia de dispositivo invasivo (catéter periférico) e inmunocompromiso por alteración hematológica (anemia)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070212 Títulos de anticuerpos",
+              "070225 Nivel de energía",
+              "070207 Temperatura corporal"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Aplicar estrictamente la técnica aséptica durante la manipulación del catéter periférico y cambio de apósitos.",
+              "Valorar e inspeccionar cada turno el sitio de punción venosa para identificar enrojecimiento, dolor, secreción o induración.",
+              "Controlar temperatura corporal cada 6–8 horas como parámetro indirecto de infección sistémica.",
+              "Educar al paciente y familia sobre la importancia de no manipular el acceso venoso ni tocar el apósito sin guantes limpios.",
+              "Reforzar el lavado de manos del personal antes y después de todo contacto directo con el paciente o sus dispositivos.",
+              "Registrar hallazgos relacionados a signos de infección en el formato clínico institucional y notificar de inmediato si se identifican anormalidades."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00303",
+        "etiqueta": "Riesgo de caídas en adultos",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Alteración de la estabilidad postural secundaria a hipotensión ortostática y debilidad física generalizada",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1909",
+            "resultado": "Conducta de prevención de caídas",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "HH Seguridad",
+            "indicadores": [
+              "190923 Pide ayuda",
+              "190928 Presta atención al entorno"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6490",
+            "intervencion": "Prevención de caídas",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Colocar al paciente en cama baja, con barandas elevadas laterales, y asegurarse de que el timbre de llamada esté siempre al alcance.",
+              "Evaluar el nivel de orientación, equilibrio y fuerza muscular cada turno antes de permitir la movilización autónoma.",
+              "Coordinar con el personal de apoyo (técnicos de enfermería) para asistir al paciente en cada traslado al baño.",
+              "Indicar verbalmente al paciente que debe solicitar ayuda antes de levantarse de la cama o silla, reforzándolo cada turno.",
+              "Mantener el entorno libre de obstáculos, con buena iluminación, suelo seco y calzado antideslizante adecuado.",
+              "Registrar en la hoja de enfermería toda asistencia brindada durante movilización y reportar signos de desequilibrio o caídas previas."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
