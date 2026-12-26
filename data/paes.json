@@ -4422,5 +4422,385 @@
         ]
       }
     ]
+  },{
+    "id": "PAE-019",
+    "titulo": "PAE en emergencia: bloqueo auriculoventricular completo (III grado) con ICC descompensada",
+    "patologia": "Bloqueo auriculoventricular completo (BAV de III grado)",
+    "area": "Emergencia",
+    "perfilPaciente": "Adulta mayor femenina de 86 años, procedente de Moyobamba, casada, con antecedentes de hipertensión arterial y bloqueo AV de III grado, sin alergias ni cirugías previas (caso anonimizado).",
+    "signosVitales": "FC 33–38 lpm · PA hasta 193/55 mmHg (registro posterior 131/56 mmHg) · FR 16–18 rpm · T° 36.0 °C · SpO₂ 90–97 % · Glasgow 15/15 · Peso 50 kg · Diuresis 500 cc/12 h (BH -260 ml) · AGA: pH 7.482→7.390, pCO₂ 23.6→27.3 mmHg, pO₂ 71.6→69.9 mmHg, HCO₃⁻ 21→18.7 mmol/L · K⁺ 2.77→4.98 mmol/L · Na⁺ 136.7→135.4 mmol/L · Ca²⁺ 1.18→0.90 mmol/L · Glucosa 156.9→157.4 mg/dL · Lactato 1.29 mmol/L",
+    "resumen": "Paciente adulta mayor en emergencia con cuadro de 72 horas de palpitaciones, dolor retroesternal intenso, debilidad generalizada y fatiga progresiva. Presenta bradicardia severa (33–38 lpm), ruidos cardíacos arrítmicos, hipoxemia leve, hipokalemia severa inicial e hipocalcemia en segundo control. Manejo con oxigenoterapia, soporte vasoactivo con dopamina EV (10 cc/h), antiagregantes, analgesia, corrección electrolítica y monitorización continua a la espera de marcapasos.",
+    "diagnosticosMedicos": [
+      "Bloqueo auriculoventricular completo (BAV de III grado)",
+      "Insuficiencia cardíaca congestiva descompensada",
+      "Hipertensión arterial no controlada",
+      "Sospecha de síndrome coronario agudo"
+    ],
+    "palabrasClave": [
+      "emergencia",
+      "bloqueo AV completo",
+      "BAV tercer grado",
+      "bradicardia severa",
+      "insuficiencia cardiaca",
+      "hipertension arterial",
+      "hipokalemia",
+      "hipocalcemia",
+      "intercambio de gases deteriorado",
+      "tolerancia a la actividad disminuida",
+      "dolor agudo",
+      "dopamina",
+      "aspirina",
+      "clopidogrel",
+      "tramadol",
+      "metamizol",
+      "omeprazol"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00030",
+        "etiqueta": "Intercambio de gases deteriorado",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "4 Función respiratoria",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Desequilibrio ventilación-perfusión secundario a insuficiencia cardíaca congestiva descompensada",
+        "evidenciadoPor": "SatO₂ variable entre 90–97 %, pO₂ disminuida de 71.6 mmHg y 69.9 mmHg, murmullo vesicular disminuido e hipoxemia leve",
+        "noc": [
+          {
+            "codigo": "0402",
+            "resultado": "Función respiratoria: intercambio gaseoso",
+            "dominio": "2 Salud fisiológica",
+            "clase": "E Cardiopulmonar",
+            "indicadores": [
+              "040211 Saturación de oxígeno",
+              "040214 Equilibrio entre perfusión y ventilación"
+            ],
+            "escala": "Desviación grave (1) a Sin desviación (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3320",
+            "intervencion": "Oxigenoterapia",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "K Manejo respiratorio",
+            "actividades": [
+              "Valorar y registrar SatO₂, frecuencia respiratoria, patrón respiratorio y signos de dificultad respiratoria cada 1 hora o según condición clínica.",
+              "Administrar oxígeno suplementario según indicación médica y necesidad clínica, manteniendo dispositivos permeables y correctamente colocados.",
+              "Colocar a la paciente en posición semifowler, si no existe contraindicación hemodinámica, para favorecer la expansión pulmonar.",
+              "Vigilar resultados de gasometría arterial, especialmente pO₂, SatO₂, pCO₂, pH y HCO₃⁻, informando oportunamente valores alterados.",
+              "Mantener vigilancia conjunta cardiopulmonar: monitor cardíaco continuo, control de FC, PA y signos de bajo gasto cardíaco durante la oxigenoterapia."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00298",
+        "etiqueta": "Tolerancia a la actividad disminuida",
+        "dominio": "4 Actividad/reposo",
+        "clase": "3 Balance energético",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Desequilibrio entre aporte y demanda de oxígeno secundario a bradicardia severa y bloqueo auriculoventricular completo",
+        "evidenciadoPor": "Debilidad generalizada, fatiga progresiva, frecuencia cardíaca de 33–38 lpm, compromiso hemodinámico, necesidad de reposo y monitorización continua",
+        "noc": [
+          {
+            "codigo": "0005",
+            "resultado": "Tolerancia de la actividad",
+            "dominio": "1 Salud funcional",
+            "clase": "A Mantenimiento de la energía",
+            "indicadores": [
+              "000502 Frecuencia del pulso en respuesta a la actividad"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0180",
+            "intervencion": "Manejo de la energía",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "A Manejo de la actividad y el ejercicio",
+            "actividades": [
+              "Mantener a la paciente en reposo absoluto durante el periodo de inestabilidad hemodinámica, evitando esfuerzos innecesarios.",
+              "Agrupar los cuidados de enfermería durante el turno, alternando periodos de intervención con periodos de descanso.",
+              "Valorar respuesta hemodinámica antes, durante y después de cualquier movilización mínima en cama: FC, PA, SatO₂, FR, dolor torácico, mareo y fatiga.",
+              "Brindar ayuda total o parcial en actividades básicas en cama, como higiene, cambios de posición, alimentación y eliminación, evitando que la paciente realice esfuerzos.",
+              "Mantener monitorización cardíaca continua y comunicar de inmediato FC menor de 40 lpm, dolor torácico persistente, hipotensión, alteración del sensorio, disnea o desaturación."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Agente lesivo fisiológico secundario a probable compromiso cardiovascular/isquémico",
+        "evidenciadoPor": "Dolor retroesternal intenso, dolor epigástrico, dolor a la palpación en hemitórax derecho, conducta quejumbrosa e indicación de analgesia",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Intensidad del dolor referido",
+              "210229 Vocalización negativa"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Valorar el dolor de forma sistemática: localización, intensidad, duración, irradiación, tipo de dolor, factores desencadenantes y respuesta al tratamiento.",
+              "Mantener reposo absoluto y posición semifowler, evitando esfuerzos que incrementen el consumo miocárdico de oxígeno.",
+              "Administrar analgesia prescrita, como tramadol 100 mg y/o metamizol según indicación médica, verificando los correctos de administración y respuesta clínica.",
+              "Reevaluar el dolor después de la administración analgésica, registrando intensidad, alivio, persistencia del dolor retroesternal y aparición de efectos adversos.",
+              "Vigilar signos de alarma asociados al dolor: incremento del dolor torácico, diaforesis, disnea, desaturación, hipotensión, alteración del sensorio o FC menor de 40 lpm, comunicando inmediatamente al médico."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-020",
+    "titulo": "PAE en emergencia: dolor abdominal, constipación y anemia moderada en paciente con DM2 y amputación",
+    "patologia": "Dolor abdominal inespecífico y constipación funcional",
+    "area": "Emergencia / Observación",
+    "perfilPaciente": "Adulto varón de 46 años, procedente de Bellavista (San Martín), con antecedentes de diabetes mellitus tipo 2, hipertensión arterial y amputación previa de pie derecho con muñón limpio (caso anonimizado).",
+    "signosVitales": "PA 140/90 mmHg (posterior hasta 157/96 mmHg) · FC 113 lpm · FR 24 rpm · T° 36.2 °C · SpO₂ 98 % · Glasgow 15/15 · Peso 65 kg · Talla 158 cm (IMC 26.03 kg/m²) · Hb 8.6 g/dL",
+    "resumen": "Paciente varón de 46 años en observación de emergencia por dolor abdominal tipo cólico de 24 horas y constipación de 48 horas. Al examen destaca palidez marcada (+++/+++), abdomen globoso y doloroso sin irritación peritoneal, edema de miembros inferiores hasta rodillas y muñón de amputación de pie derecho sin signos de infección. Recibe analgesia EV (tramadol, dexametasona), transfusión de paquete globular y manejo con lactulosa.",
+    "diagnosticosMedicos": [
+      "Dolor abdominal inespecífico asociado a constipación",
+      "Anemia moderada (Hb 8.6 g/dL)",
+      "Diabetes mellitus tipo 2",
+      "Hipertensión arterial",
+      "Post-amputación de pie derecho"
+    ],
+    "palabrasClave": [
+      "emergencia",
+      "observacion",
+      "dolor abdominal",
+      "constipacion funcional",
+      "anemia moderada",
+      "diabetes mellitus tipo 2",
+      "hipertension arterial",
+      "amputacion",
+      "dolor agudo",
+      "volumen de liquidos excesivo",
+      "movilidad fisica deteriorada",
+      "riesgo de infeccion",
+      "tramadol",
+      "lactulosa",
+      "dexametasona"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Proceso inflamatorio abdominal",
+        "evidenciadoPor": "Verbalización de dolor abdominal tipo cólico, abdomen globoso y doloroso a la palpación, postura antiálgica y necesidad de analgesia EV",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel de dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Informe del dolor",
+              "210202 Señales no verbales de dolor",
+              "210203 Respuesta fisiológica al dolor"
+            ],
+            "escala": "Ningún dolor (1) a Dolor muy intenso (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Evaluar la intensidad, localización, tipo, duración y factores que alivian o agravan el dolor utilizando una escala validada (EVA) al ingreso y durante el turno.",
+              "Aplicar tramadol 100 mg EV en 100 ml, observando la respuesta clínica del paciente y sus efectos secundarios (náuseas, hipotensión, somnolencia).",
+              "Evaluar la efectividad del tratamiento farmacológico a los 30–45 minutos post administración.",
+              "Acomodar al paciente en decúbito dorsal semi-Fowler o en posición antiálgica tolerada, con soporte de almohadas, evitando presión sobre zonas doloridas.",
+              "Disminuir el ruido, luces intensas o interrupciones innecesarias, brindando un ambiente calmado durante la estancia en observación.",
+              "Educar al paciente sobre la importancia de comunicar precozmente el dolor."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00235",
+        "etiqueta": "Constipación funcional",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "2 Función gastrointestinal",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Disminución de la motilidad intestinal, baja ingesta de fibra y líquidos e inactividad física por amputación",
+        "evidenciadoPor": "Ausencia de deposiciones en las últimas 48 horas, dolor abdominal tipo cólico, abdomen distendido y malestar referido por el paciente",
+        "noc": [
+          {
+            "codigo": "0501",
+            "resultado": "Eliminación intestinal",
+            "dominio": "2 Salud fisiológica",
+            "clase": "F Eliminación",
+            "indicadores": [
+              "050130 Ganas de defecar"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0450",
+            "intervencion": "Manejo del estreñimiento",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "B Manejo de la evacuación",
+            "actividades": [
+              "Preguntar sobre la frecuencia, consistencia, esfuerzo al evacuar y posibles antecedentes de estreñimiento crónico.",
+              "Realizar inspección, auscultación y palpación para detectar distensión, dolor, ruidos peristálticos disminuidos o masas fecales.",
+              "Promover el consumo de 1500 a 2000 mL diarios de agua o líquidos no irritantes, fraccionados durante el día.",
+              "Administrar 20 cc de lactulosa cada 8 horas según indicación médica.",
+              "Enseñar rutinas como respetar el reflejo gastrocólico post desayuno, sentarse en posición fisiológica y realizar respiración abdominal.",
+              "Ayudarlo a sentarse en el borde de la cama o movilizarse en silla de ruedas al baño, si su condición lo permite."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00026",
+        "etiqueta": "Volumen de líquido excesivo",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Alteración del retorno venoso por movilidad limitada y desequilibrio hidroelectrolítico en contexto de comorbilidades crónicas (DM2 y HTA)",
+        "evidenciadoPor": "Presencia de edema en miembros inferiores hasta las rodillas, ascitis, palidez cutánea y piel poco elástica",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio hídrico",
+            "dominio": "2 Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
+            "indicadores": [
+              "060107 Balance de entradas y salidas en 24 horas",
+              "060118 Electrólitos séricos"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Realizar control de PA y FR cada 4 a 6 horas, registrando cualquier elevación persistente o signos de dificultad respiratoria.",
+              "Registrar con precisión la cantidad de líquidos administrados y eliminados por vía urinaria u otras pérdidas visibles.",
+              "Observar miembros inferiores, región sacra y abdomen para identificar edema, registrar grado (1+ a 4+) y evolución durante el turno.",
+              "Pesar al paciente cada mañana, en ayunas, y registrar los valores comparativos en la historia clínica.",
+              "Medir el perímetro abdominal a nivel del ombligo cada 8 o 12 horas, marcando el sitio para mantener uniformidad.",
+              "Informar sobre la evolución clínica del edema, el balance hídrico y los signos vitales para la toma de decisiones terapéuticas."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Movilidad física deteriorada",
+        "dominio": "4 Actividad – reposo",
+        "clase": "2 Actividad – ejercicio",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Amputación de pie derecho",
+        "evidenciadoPor": "Dificultad para desplazarse, necesidad de asistencia para algunas actividades y limitación funcional observada durante el turno",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "020801 Mantenimiento del equilibrio",
+              "020816 Fuerza de la pierna derecha",
+              "020817 Fuerza de la pierna izquierda"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Observar si el paciente puede girar, incorporarse, sentarse o pararse con o sin ayuda.",
+              "Apoyar al paciente durante la movilización manteniendo una alineación corporal correcta y evitando tracciones o movimientos bruscos.",
+              "Facilitar el desplazamiento con seguridad utilizando los medios físicos adecuados según el estado del paciente.",
+              "Demostrar el paso a paso de cómo sentarse, levantarse o trasladarse de un lugar a otro sin riesgo de caída.",
+              "Observar si el paciente presenta palidez, sudoración, taquicardia o sensación de agotamiento tras el esfuerzo físico.",
+              "Motivar al paciente a colaborar activamente durante la movilización, reforzando su seguridad y autonomía progresiva."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Presencia de herida quirúrgica (muñón post-amputación), inmunocompromiso por DM2 y anemia moderada",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070212 Títulos de anticuerpos",
+              "070225 Nivel de energía",
+              "070207 Temperatura corporal"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Lavar o desinfectar las manos con técnica adecuada antes y después de cualquier procedimiento o manipulación del paciente.",
+              "Observar signos locales de infección como enrojecimiento, calor, secreción purulenta, mal olor o dolor localizado.",
+              "Mantener el sitio de amputación limpio, seco y con apósito estéril según protocolo.",
+              "Evaluar la presencia de fiebre, taquicardia o taquipnea que puedan sugerir un proceso infeccioso en desarrollo.",
+              "Coordinar el control de glucosa capilar según protocolo y notificar al médico ante valores alterados.",
+              "Informar sobre la importancia de la higiene, reconocer signos de infección en el muñón y evitar automedicación o manipulación inadecuada."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
