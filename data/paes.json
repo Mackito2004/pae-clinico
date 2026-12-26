@@ -3300,7 +3300,7 @@
       "emergencia",
       "IRA",
       "insuficiencia respiratoria aguda",
-      "neumonia",
+      "neumonía",
       "EPID",
       "falla cardiaca",
       "patron respiratorio ineficaz",
@@ -4218,7 +4218,7 @@
       "IRA tipo I",
       "VIH",
       "SIDA",
-      "neumonia severa",
+      "neumonía severa",
       "neurotoxoplasmosis",
       "tuberculosis",
       "ventilacion mecanica",
@@ -6059,12 +6059,12 @@
   },
   {
     "id": "PAE-027",
-    "titulo": "PAE en paciente escolar con dengue severo en remisi?n",
-    "patologia": "Dengue severo en remisi?n",
-    "area": "Pediatr?a",
-    "perfilPaciente": "Escolar masculino de 6 a?os, 24.5 kg, 127 cm (caso anonimizado)",
-    "signosVitales": "Monitoreo estricto de PA, PAM (>60 mmHg), FC, FR, T?, SatO? y diuresis horaria (>1.5 cc/kg/h)",
-    "resumen": "Dengue severo en remisi?n con derrame pleural, ascitis, infecci?n bacteriana sobreagregada, trastorno de coagulaci?n y melena en remisi?n.",
+    "titulo": "PAE en paciente escolar con dengue severo en remisión",
+    "patologia": "Dengue severo en remisión",
+    "area": "Pediatría",
+    "perfilPaciente": "Escolar masculino de 6 años, 24.5 kg, 127 cm (caso anonimizado)",
+    "signosVitales": "Monitoreo estricto de PA, PAM (>60 mmHg), FC, FR, T?, SatO₂ y diuresis horaria (>1.5 cc/kg/h)",
+    "resumen": "Dengue severo en remisión con derrame pleural, ascitis, infección bacteriana sobreagregada, trastorno de coagulación y melena en remisión.",
     "diagnosticosMedicos": [
       "Dengue severo en remisión",
       "Derrame pleural en remisión",
@@ -6282,7 +6282,7 @@
     "titulo": "PAE en adulto mayor con artrosis y cuidados paliativos",
     "patologia": "Artrosis y dependencia funcional en silla de ruedas",
     "area": "Adulto Mayor / Cuidados Paliativos",
-    "perfilPaciente": "Adulto mayor masculino de 78 a?os, 49 kg, 1.50 m, IMC 21.8 kg/m? (caso anonimizado)",
+    "perfilPaciente": "Adulto mayor masculino de 78 años, 49 kg, 1.50 m, IMC 21.8 kg/m² (caso anonimizado)",
     "signosVitales": "Dolor EVA 5/10 en miembros inferiores; control de signos vitales y riesgo de ca?das en silla de ruedas",
     "resumen": "Adulto mayor dependiente de silla de ruedas por artrosis, hipocalcemia, d?ficit de vitamina D, bajo peso y riesgo de ca?das.",
     "diagnosticosMedicos": [
@@ -6620,21 +6620,21 @@
   },
   {
     "id": "PAE-029",
-    "titulo": "PAE en paciente escolar con neumon?a aspirativa",
-    "patologia": "Neumon?a aspirativa",
-    "area": "Pediatr?a",
-    "perfilPaciente": "Escolar masculino de 6 a?os, hospitalizado en cama 607 (caso anonimizado)",
-    "signosVitales": "FC 88?130 lpm ? FR 24?38 rpm ? T? 36.6?38.5 ?C ? SatO? 94?99 % con O? por c?nula binasal a 2 L/min",
-    "resumen": "Neumon?a aspirativa con colestasis leve en estudio, desnutrici?n aguda leve, hipertermia y riesgo de infecci?n sist?mica.",
+    "titulo": "PAE en paciente escolar con neumonía aspirativa",
+    "patologia": "Neumonía aspirativa",
+    "area": "Pediatría",
+    "perfilPaciente": "Escolar masculino de 6 años, hospitalizado en cama 607 (caso anonimizado)",
+    "signosVitales": "FC 88?130 lpm · FR 24?38 rpm · T? 36.6?38.5 °C · SatO₂ 94?99 % con O? por cánula binasal a 2 L/min",
+    "resumen": "Neumonía aspirativa con colestasis leve en estudio, desnutrición aguda leve, hipertermia y riesgo de infección sist?mica.",
     "diagnosticosMedicos": [
-      "Neumon?a aspirativa",
+      "Neumonía aspirativa",
       "Colestasis leve en estudio",
-      "Desnutrici?n aguda leve",
-      "Vigilancia por riesgo de infecci?n sist?mica"
+      "Desnutrición aguda leve",
+      "Vigilancia por riesgo de infección sist?mica"
     ],
     "palabrasClave": [
-      "neumonia",
-      "neumonia aspirativa",
+      "neumonía",
+      "neumonía aspirativa",
       "pediatria",
       "hipertermia",
       "desnutricion",
@@ -6650,34 +6650,34 @@
         "clase": "4 Cardiopulmonar",
         "prioridad": "Alta",
         "estado": "completo",
-        "relacionadoCon": "Acumulaci?n de secreciones en las v?as respiratorias secundarias a neumon?a aspirativa",
-        "evidenciadoPor": "Estertores crepitantes bilaterales, taquipnea (FR 24?38 rpm), uso de ox?geno suplementario por c?nula binasal a 2 L/min, postura pasiva y tos productiva persistente",
+        "relacionadoCon": "Acumulación de secreciones en las vías respiratorias secundarias a neumonía aspirativa",
+        "evidenciadoPor": "Estertores crepitantes bilaterales, taquipnea (FR 24?38 rpm), uso de oxígeno suplementario por cánula binasal a 2 L/min, postura pasiva y tos productiva persistente",
         "noc": [
           {
             "codigo": "0410",
-            "resultado": "Funci?n respiratoria: permeabilidad de las v?as respiratorias",
-            "dominio": "2 Salud fisiol?gica",
+            "resultado": "Función respiratoria: permeabilidad de las vías respiratorias",
+            "dominio": "2 Salud fisiológica",
             "clase": "E Cardiopulmonar",
             "indicadores": [
               "041004 - Frecuencia respiratoria",
               "041005 - Ritmo respiratorio",
-              "041018 - Uso de m?sculos accesorios"
+              "041018 - Uso de músculos accesorios"
             ],
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
+            "escala": "1 Desviación grave del rango normal - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "3390",
-            "intervencion": "Ayuda a la ventilaci?n",
-            "dominio": "2 Fisiol?gico: complejo",
+            "intervencion": "Ayuda a la ventilación",
+            "dominio": "2 Fisiológico: complejo",
             "clase": "K Manejo respiratorio",
             "actividades": [
-              "Colocar al paciente en posici?n de semi-Fowler para facilitar la expansi?n tor?cica.",
-              "Administrar ox?geno seg?n prescripci?n m?dica y vigilar su eficacia (SatO?).",
+              "Colocar al paciente en posición de semi-Fowler para facilitar la expansión tor?cica.",
+              "Administrar oxígeno según prescripción médica y vigilar su eficacia (SatO₂).",
               "Auscultar ruidos respiratorios cada 4 horas para valorar la permeabilidad pulmonar.",
-              "Vigilar signos de dificultad respiratoria (retracciones, aleteo nasal, uso de m?sculos accesorios).",
-              "Favorecer la eliminaci?n de secreciones mediante hidrataci?n y estimulaci?n de la tos eficaz.",
+              "Vigilar signos de dificultad respiratoria (retracciones, aleteo nasal, uso de músculos accesorios).",
+              "Favorecer la eliminación de secreciones mediante hidratación y estimulación de la tos eficaz.",
               "Educar a la madre sobre los signos de alarma respiratoria y medidas de confort."
             ]
           }
@@ -6686,36 +6686,36 @@
       {
         "codigo": "00343",
         "etiqueta": "Ingesta nutricional inadecuada",
-        "dominio": "2 Nutrici?n",
+        "dominio": "2 Nutrición",
         "clase": "1 Ingesta alimentaria",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "Disminuci?n del apetito y v?mitos biliosos secundarios a infecci?n respiratoria aguda",
-        "evidenciadoPor": "Hiporexia, v?mitos, mucosas secas, palidez, aspecto delgado y signos de desnutrici?n aguda leve",
+        "relacionadoCon": "Disminución del apetito y vómitos biliosos secundarios a infección respiratoria aguda",
+        "evidenciadoPor": "Hiporexia, vómitos, mucosas secas, palidez, aspecto delgado y signos de desnutrición aguda leve",
         "noc": [
           {
             "codigo": "1008",
-            "resultado": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
-            "dominio": "2 Salud fisiol?gica",
-            "clase": "K Digesti?n y nutrici?n",
+            "resultado": "Estado nutricional: ingestión alimentaria y de líquidos",
+            "dominio": "2 Salud fisiológica",
+            "clase": "K Digestión y nutrición",
             "indicadores": [
               "100807 - Ingesta oral de alimentos",
-              "100809 - Ingesta oral de l?quidos"
+              "100809 - Ingesta oral de líquidos"
             ],
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
+            "escala": "1 Desviación grave del rango normal - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "1100",
-            "intervencion": "Manejo de la nutrici?n",
-            "dominio": "1 Fisiol?gico: b?sico",
+            "intervencion": "Manejo de la nutrición",
+            "dominio": "1 Fisiológico: básico",
             "clase": "D Apoyo nutricional",
             "actividades": [
-              "Evaluar la tolerancia oral del paciente, observando signos de n?useas, v?mitos o distensi?n abdominal.",
-              "Administrar alimentos o l?quidos en peque?as cantidades, fraccionados y de f?cil digesti?n.",
-              "Registrar la ingesta diaria de l?quidos y alimentos, cuantificando volumen y tipo de nutrientes.",
-              "Fomentar el consumo de l?quidos orales claros y sueros rehidratantes seg?n indicaci?n m?dica.",
+              "Evaluar la tolerancia oral del paciente, observando signos de náuseas, vómitos o distensión abdominal.",
+              "Administrar alimentos o líquidos en pequeñas cantidades, fraccionados y de f?cil digestión.",
+              "Registrar la ingesta diaria de líquidos y alimentos, cuantificando volumen y tipo de nutrientes.",
+              "Fomentar el consumo de líquidos orales claros y sueros rehidratantes según indicación médica.",
               "Observar y registrar cambios en el estado nutricional del paciente (peso, palidez, turgor, masa muscular).",
               "Educar a la madre sobre la importancia del soporte nutricional durante la enfermedad y alimentos recomendados post alta."
             ]
@@ -6725,56 +6725,56 @@
       {
         "codigo": "00007",
         "etiqueta": "Hipertermia",
-        "dominio": "11 Seguridad/protecci?n",
-        "clase": "1 Respuesta inmunol?gica",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Respuesta inmunológica",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "Procesos infecciosos pulmonares (neumon?a aspirativa)",
-        "evidenciadoPor": "Temperatura de hasta 38.5 ?C, piel caliente y h?meda, decaimiento general y leucocitosis (13,120 /?L) con neutrofilia (75 %)",
+        "relacionadoCon": "Procesos infecciosos pulmonares (neumonía aspirativa)",
+        "evidenciadoPor": "Temperatura de hasta 38.5 °C, piel caliente y h?meda, decaimiento general y leucocitosis (13,120 /µL) con neutrofilia (75 %)",
         "noc": [
           {
             "codigo": "0800",
-            "resultado": "Estado t?rmico",
-            "dominio": "2 Fisiol?gico: B?sico",
-            "clase": "A Regulaci?n de la temperatura",
+            "resultado": "Estado térmico",
+            "dominio": "2 Fisiológico: Básico",
+            "clase": "A Regulación de la temperatura",
             "indicadores": [
               "080001 - Temperatura corporal dentro del rango normal",
               "080002 - P?rdida de calor adecuada"
             ],
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
+            "escala": "1 Desviación grave del rango normal - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "3786",
             "intervencion": "Manejo de la hipertermia",
-            "dominio": "2 Fisiol?gico: complejo",
-            "clase": "M Termorregulaci?n",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "M Termorregulación",
             "actividades": [
-              "Controlar y registrar la temperatura corporal cada 4 horas o seg?n evoluci?n.",
-              "Administrar medicamentos antipir?ticos seg?n indicaci?n m?dica (paracetamol SOS).",
+              "Controlar y registrar la temperatura corporal cada 4 horas o según evolución.",
+              "Administrar medicamentos antipiréticos según indicación médica (paracetamol SOS).",
               "Retirar el exceso de ropa y cubrir solo con s?banas ligeras.",
-              "Favorecer la ingesta de l?quidos para prevenir deshidrataci?n por fiebre.",
+              "Favorecer la ingesta de líquidos para prevenir deshidratación por fiebre.",
               "Evaluar signos de malestar asociado a la fiebre (escalofr?os, irritabilidad, decaimiento).",
-              "Educar a la madre sobre medidas f?sicas seguras para el control de la fiebre (ba?o tibio, ambiente ventilado)."
+              "Educar a la madre sobre medidas físicas seguras para el control de la fiebre (baño tibio, ambiente ventilado)."
             ]
           }
         ]
       },
       {
         "codigo": "00004",
-        "etiqueta": "Riesgo de infecci?n",
-        "dominio": "11 Seguridad/protecci?n",
-        "clase": "1 Respuesta inmunol?gica",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Respuesta inmunológica",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "Acceso venoso perif?rico, desnutrici?n leve, hospitalizaci?n prolongada, inmovilidad y antibioterapia de amplio espectro",
+        "relacionadoCon": "Acceso venoso periférico, desnutrición leve, hospitalización prolongada, inmovilidad y antibioterapia de amplio espectro",
         "evidenciadoPor": "",
         "noc": [
           {
             "codigo": "0702",
             "resultado": "Estado inmune",
-            "dominio": "2 Salud fisiol?gica",
+            "dominio": "2 Salud fisiológica",
             "clase": "H Respuesta inmune",
             "indicadores": [
               "070207 - Temperatura corporal",
@@ -6786,15 +6786,15 @@
         "nic": [
           {
             "codigo": "6550",
-            "intervencion": "Protecci?n contra las infecciones",
+            "intervencion": "Protección contra las infecciones",
             "dominio": "4 Seguridad",
             "clase": "V Manejo del riesgo",
             "actividades": [
-              "Realizar higiene de manos antes y despu?s de todo contacto con el paciente o su entorno.",
-              "Vigilar diariamente el sitio de venoclisis en busca de signos de flebitis o infecci?n local.",
+              "Realizar higiene de manos antes y después de todo contacto con el paciente o su entorno.",
+              "Vigilar diariamente el sitio de venoclisis en busca de signos de flebitis o infección local.",
               "Cambiar ap?sitos h?medos, sucios o despegados de manera oportuna, manteniendo la piel seca y limpia.",
               "Limitar el acceso al paciente solo a personal autorizado y evitar visitas innecesarias.",
-              "Observar signos tempranos de infecci?n sist?mica: fiebre persistente, leucocitosis, taquicardia, decaimiento.",
+              "Observar signos tempranos de infección sist?mica: fiebre persistente, leucocitosis, taquicardia, decaimiento.",
               "Educar a la madre sobre medidas de higiene y cuidado del entorno inmediato (ropa, manos, utensilios)."
             ]
           }
@@ -6803,12 +6803,12 @@
       {
         "codigo": "00046",
         "etiqueta": "Integridad de la piel comprometida",
-        "dominio": "11 Seguridad/protecci?n",
-        "clase": "2 Lesi?n f?sica",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "Inmovilidad prolongada, desnutrici?n, fiebre y estado hipoh?drico",
-        "evidenciadoPor": "Enrojecimiento localizado en gl?teo izquierdo, piel seca, postura en dec?bito mantenida y ?rea de presi?n con hiperemia",
+        "relacionadoCon": "Inmovilidad prolongada, desnutrición, fiebre y estado hipohídrico",
+        "evidenciadoPor": "Enrojecimiento localizado en glúteo izquierdo, piel seca, postura en dec?bito mantenida y área de presión con hiperemia",
         "noc": [
           {
             "codigo": "1102",
@@ -6816,26 +6816,26 @@
             "dominio": "1 Salud funcional",
             "clase": "L Integridad tisular: piel y membranas mucosas",
             "indicadores": [
-              "110201 - Coloraci?n de la piel",
+              "110201 - Coloración de la piel",
               "110202 - Textura de la piel",
               "110204 - Integridad de la piel"
             ],
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
+            "escala": "1 Desviación grave del rango normal - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "3584",
-            "intervencion": "Cuidados de la piel: tratamiento t?pico",
-            "dominio": "2 Fisiol?gico: complejo",
+            "intervencion": "Cuidados de la piel: tratamiento tópico",
+            "dominio": "2 Fisiológico: complejo",
             "clase": "L Manejo de la piel/heridas",
             "actividades": [
-              "Observar la piel en ?reas de presi?n al menos cada turno y registrar hallazgos.",
-              "Aplicar cremas protectoras con base de ?xido de zinc o vaselina l?quida en zonas enrojecidas o expuestas a fricci?n.",
+              "Observar la piel en áreas de presión al menos cada turno y registrar hallazgos.",
+              "Aplicar cremas protectoras con base de óxido de zinc o vaselina l?quida en zonas enrojecidas o expuestas a fricción.",
               "Realizar higiene suave con agua tibia y jab?n neutro, evitando el uso de productos irritantes.",
-              "Secar cuidadosamente la piel con movimientos suaves, sin frotar, y mantener las ?reas de pliegues completamente secas.",
-              "Cambiar la posici?n del paciente al menos cada 2 horas si el estado general lo permite.",
-              "Educar a la madre sobre signos de da?o cut?neo temprano y c?mo colaborar en el cuidado t?pico domiciliario."
+              "Secar cuidadosamente la piel con movimientos suaves, sin frotar, y mantener las áreas de pliegues completamente secas.",
+              "Cambiar la posición del paciente al menos cada 2 horas si el estado general lo permite.",
+              "Educar a la madre sobre signos de daño cut?neo temprano y c?mo colaborar en el cuidado tópico domiciliario."
             ]
           }
         ]
@@ -6847,14 +6847,14 @@
         "clase": "2 Respuestas de afrontamiento",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "Hospitalizaci?n y exposici?n a procedimientos invasivos en ambiente extra?o",
-        "evidenciadoPor": "Llanto frecuente, postura defensiva, evitaci?n del contacto visual, expresi?n de temor y necesidad constante de la madre",
+        "relacionadoCon": "Hospitalización y exposición a procedimientos invasivos en ambiente extraño",
+        "evidenciadoPor": "Llanto frecuente, postura defensiva, evitación del contacto visual, expresión de temor y necesidad constante de la madre",
         "noc": [
           {
             "codigo": "1211",
             "resultado": "Nivel de ansiedad",
             "dominio": "3 Salud psicosocial",
-            "clase": "M Bienestar psicol?gico",
+            "clase": "M Bienestar psicológico",
             "indicadores": [
               "121104 - Angustia",
               "121101 - Inquietud"
@@ -6865,16 +6865,16 @@
         "nic": [
           {
             "codigo": "5820",
-            "intervencion": "Disminuci?n de la ansiedad",
+            "intervencion": "Disminución de la ansiedad",
             "dominio": "3 Conductual",
-            "clase": "T Favorecimiento del confort psicol?gico",
+            "clase": "T Favorecimiento del confort psicológico",
             "actividades": [
-              "Permanecer con el ni?o durante procedimientos dolorosos o invasivos siempre que sea posible.",
-              "Favorecer el acompa?amiento permanente de la madre durante la hospitalizaci?n.",
+              "Permanecer con el niño durante procedimientos dolorosos o invasivos siempre que sea posible.",
+              "Favorecer el acompa?amiento permanente de la madre durante la hospitalización.",
               "Explicar al paciente con lenguaje comprensible y apropiado para su edad los procedimientos que se le van a realizar.",
-              "Utilizar t?cnicas de distracci?n durante procedimientos, como juegos, cuentos o canciones infantiles.",
-              "Permitir que el ni?o conserve un objeto de apego (mu?eco, manta, juguete) si lo desea.",
-              "Fomentar un ambiente tranquilo, con iluminaci?n suave, ruidos controlados y trato c?lido por parte del personal."
+              "Utilizar t?cnicas de distracción durante procedimientos, como juegos, cuentos o canciones infantiles.",
+              "Permitir que el niño conserve un objeto de apego (mu?eco, manta, juguete) si lo desea.",
+              "Fomentar un ambiente tranquilo, con iluminación suave, ruidos controlados y trato c?lido por parte del personal."
             ]
           }
         ]
@@ -6884,16 +6884,16 @@
   {
     "id": "PAE-030",
     "titulo": "PAE en adolescente con ITU y probable pielonefritis",
-    "patologia": "Infecci?n del tracto urinario / probable pielonefritis",
-    "area": "Pediatr?a",
-    "perfilPaciente": "Adolescente femenina de 14 a?os, 39?41 kg, 1.40?1.49 m, IMC 18.4 kg/m? (caso anonimizado)",
-    "signosVitales": "PA 90/60 mmHg ? FC 90?120 lpm ? FR 20 rpm ? T? 36.2?37 ?C ? SatO? 96?97 % (FiO? 21 %)",
-    "resumen": "ITU en resoluci?n con probable pielonefritis, dolor abdominal/lumbar (EVA 5/10), v?mitos persistentes, cetonuria 2++ e intolerancia oral inicial.",
+    "patologia": "Infección del tracto urinario / probable pielonefritis",
+    "area": "Pediatría",
+    "perfilPaciente": "Adolescente femenina de 14 años, 39?41 kg, 1.40?1.49 m, IMC 18.4 kg/m² (caso anonimizado)",
+    "signosVitales": "PA 90/60 mmHg · FC 90?120 lpm · FR 20 rpm · T? 36.2?37 °C · SatO₂ 96?97 % (FiO₂ 21 %)",
+    "resumen": "ITU en resolución con probable pielonefritis, dolor abdominal/lumbar (EVA 5/10), vómitos persistentes, cetonuria 2++ e intolerancia oral inicial.",
     "diagnosticosMedicos": [
-      "Infecci?n del tracto urinario en resoluci?n",
-      "Probable pielonefritis (pendiente de correlaci?n con ecograf?a renal)",
+      "Infección del tracto urinario en resolución",
+      "Probable pielonefritis (pendiente de correlación con ecograf?a renal)",
       "Dolor abdominal/lumbar asociado a proceso infeccioso urinario",
-      "N?useas y v?mitos con intolerancia inicial a la v?a oral"
+      "Náuseas y vómitos con intolerancia inicial a la vía oral"
     ],
     "palabrasClave": [
       "ITU",
@@ -6910,17 +6910,17 @@
         "codigo": "00132",
         "etiqueta": "Dolor agudo",
         "dominio": "12 Confort",
-        "clase": "1 Confort f?sico",
+        "clase": "1 Confort físico",
         "prioridad": "Alta",
         "estado": "completo",
         "relacionadoCon": "Proceso inflamatorio e infeccioso del tracto urinario, probable compromiso renal y respuesta inflamatoria local",
-        "evidenciadoPor": "Verbalizaci?n de dolor abdominal y lumbar, EVA 5/10, dolor a la palpaci?n abdominal, pu?o percusi?n lumbar derecha positiva y facies de malestar",
+        "evidenciadoPor": "Verbalización de dolor abdominal y lumbar, EVA 5/10, dolor a la palpación abdominal, puño percusión lumbar derecha positiva y facies de malestar",
         "noc": [
           {
             "codigo": "2102",
             "resultado": "Nivel del dolor",
             "dominio": "V Salud y calidad de vida",
-            "clase": "V Sintomatolog?a",
+            "clase": "V Sintomatología",
             "indicadores": [
               "210201 - Intensidad del dolor referido",
               "210206 - Expresiones faciales de dolor"
@@ -6932,13 +6932,13 @@
           {
             "codigo": "1410",
             "intervencion": "Manejo del dolor: agudo",
-            "dominio": "1 Fisiol?gico: b?sico",
-            "clase": "E Favorecimiento del confort f?sico",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
             "actividades": [
-              "Valorar el dolor mediante escala EVA, identificando localizaci?n, intensidad y caracter?sticas antes y despu?s de administrar analgesia.",
-              "Administrar metamizol 800 mg EV seg?n indicaci?n m?dica, verificando previamente los correctos de administraci?n segura.",
-              "Reevaluar la intensidad del dolor entre 30 a 60 minutos despu?s de la administraci?n del analg?sico EV.",
-              "Colocar a la paciente en posici?n c?moda y realizar cambios de posici?n seg?n tolerancia, evitando presi?n sobre la zona lumbar dolorosa.",
+              "Valorar el dolor mediante escala EVA, identificando localización, intensidad y caracter?sticas antes y después de administrar analgesia.",
+              "Administrar metamizol 800 mg EV según indicación médica, verificando previamente los correctos de administración segura.",
+              "Reevaluar la intensidad del dolor entre 30 a 60 minutos después de la administración del analgésico EV.",
+              "Colocar a la paciente en posición cómoda y realizar cambios de posición según tolerancia, evitando presión sobre la zona lumbar dolorosa.",
               "Mantener un ambiente tranquilo y favorecer el soporte familiar."
             ]
           }
@@ -6946,22 +6946,22 @@
       },
       {
         "codigo": "00421",
-        "etiqueta": "Volumen de l?quidos inadecuado",
-        "dominio": "2 Nutrici?n",
-        "clase": "5 Hidrataci?n",
+        "etiqueta": "Volumen de líquidos inadecuado",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "P?rdidas gastrointestinales secundarias a v?mitos persistentes y disminuci?n de la ingesta oral",
-        "evidenciadoPor": "Mucosas semihidratadas, n?useas y v?mitos posteriores a la ingesta, intolerancia inicial a dieta blanda y cetonas 2++ en orina",
+        "relacionadoCon": "P?rdidas gastrointestinales secundarias a vómitos persistentes y disminución de la ingesta oral",
+        "evidenciadoPor": "Mucosas semihidratadas, náuseas y vómitos posteriores a la ingesta, intolerancia inicial a dieta blanda y cetonas 2++ en orina",
         "noc": [
           {
             "codigo": "0602",
-            "resultado": "Hidrataci?n",
-            "dominio": "II Salud fisiol?gica",
-            "clase": "G L?quidos y electr?litos",
+            "resultado": "Hidratación",
+            "dominio": "II Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
             "indicadores": [
               "060202 - Membranas mucosas h?medas",
-              "060215 - Ingesta de l?quidos en los niveles recomendados"
+              "060215 - Ingesta de líquidos en los niveles recomendados"
             ],
             "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
@@ -6969,15 +6969,15 @@
         "nic": [
           {
             "codigo": "4120",
-            "intervencion": "Manejo de l?quidos",
-            "dominio": "2 Fisiol?gico: complejo",
-            "clase": "N Manejo de la perfusi?n tisular",
+            "intervencion": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
             "actividades": [
-              "Controlar funciones vitales durante el turno, valorando frecuencia cardiaca, presi?n arterial, temperatura, frecuencia respiratoria y saturaci?n de ox?geno.",
-              "Mantener la hidrataci?n endovenosa indicada con NaCl 0.9 % a 78 cc/h, verificando permeabilidad de la v?a venosa.",
-              "Observar signos de infiltraci?n, dolor, edema o enrojecimiento en el sitio de punci?n.",
-              "Registrar ingresos y egresos durante el turno, considerando l?quidos EV, ingesta oral, diuresis y episodios de v?mito.",
-              "Vigilar tolerancia a l?quidos y dieta blanda, registrando presencia de n?useas o v?mitos posterior a la ingesta."
+              "Controlar funciones vitales durante el turno, valorando frecuencia cardiaca, presión arterial, temperatura, frecuencia respiratoria y saturación de oxígeno.",
+              "Mantener la hidratación endovenosa indicada con NaCl 0.9 % a 78 cc/h, verificando permeabilidad de la vía venosa.",
+              "Observar signos de infiltración, dolor, edema o enrojecimiento en el sitio de punción.",
+              "Registrar ingresos y egresos durante el turno, considerando líquidos EV, ingesta oral, diuresis y episodios de v?mito.",
+              "Vigilar tolerancia a líquidos y dieta blanda, registrando presencia de náuseas o vómitos posterior a la ingesta."
             ]
           }
         ]
@@ -6985,56 +6985,56 @@
       {
         "codigo": "00343",
         "etiqueta": "Ingesta nutricional inadecuada",
-        "dominio": "2 Nutrici?n",
-        "clase": "1 Ingesti?n",
+        "dominio": "2 Nutrición",
+        "clase": "1 Ingestión",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "N?useas, v?mitos, disminuci?n del apetito e intolerancia inicial a la dieta",
-        "evidenciadoPor": "Rechazo o baja tolerancia a dieta blanda, v?mitos posteriores a la ingesta, apetito disminuido, cetonuria 2++ y palidez",
+        "relacionadoCon": "Náuseas, vómitos, disminución del apetito e intolerancia inicial a la dieta",
+        "evidenciadoPor": "Rechazo o baja tolerancia a dieta blanda, vómitos posteriores a la ingesta, apetito disminuido, cetonuria 2++ y palidez",
         "noc": [
           {
             "codigo": "1008",
-            "resultado": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
-            "dominio": "II Salud fisiol?gica",
-            "clase": "K Digesti?n y nutrici?n",
+            "resultado": "Estado nutricional: ingestión alimentaria y de líquidos",
+            "dominio": "II Salud fisiológica",
+            "clase": "K Digestión y nutrición",
             "indicadores": [
               "100807 - Ingesta oral de alimentos",
-              "100809 - Ingesta oral de l?quidos"
+              "100809 - Ingesta oral de líquidos"
             ],
-            "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
+            "escala": "1 Desviación grave del rango normal - 5 Sin desviación del rango normal"
           }
         ],
         "nic": [
           {
             "codigo": "1100",
-            "intervencion": "Manejo de la nutrici?n",
-            "dominio": "1 Fisiol?gico: b?sico",
+            "intervencion": "Manejo de la nutrición",
+            "dominio": "1 Fisiológico: básico",
             "clase": "D Apoyo nutricional",
             "actividades": [
-              "Valorar la tolerancia a la dieta blanda durante el turno, observando aceptaci?n, rechazo, n?useas o v?mitos posteriores a la ingesta.",
-              "Ofrecer la dieta indicada en peque?as cantidades, respetando el ritmo y tolerancia de la paciente.",
-              "Administrar ondansetr?n 6 mg EV seg?n indicaci?n m?dica si presenta n?useas o v?mitos.",
-              "Registrar la cantidad aproximada de alimentos y l?quidos tolerados durante el turno.",
-              "Mantener a la paciente en posici?n semifowler durante y despu?s de la alimentaci?n."
+              "Valorar la tolerancia a la dieta blanda durante el turno, observando aceptación, rechazo, náuseas o vómitos posteriores a la ingesta.",
+              "Ofrecer la dieta indicada en pequeñas cantidades, respetando el ritmo y tolerancia de la paciente.",
+              "Administrar ondansetrón 6 mg EV según indicación médica si presenta náuseas o vómitos.",
+              "Registrar la cantidad aproximada de alimentos y líquidos tolerados durante el turno.",
+              "Mantener a la paciente en posición semifowler durante y después de la alimentación."
             ]
           }
         ]
       },
       {
         "codigo": "00016",
-        "etiqueta": "Eliminaci?n urinaria deficiente",
-        "dominio": "3 Eliminaci?n e intercambio",
-        "clase": "1 Funci?n urinaria",
+        "etiqueta": "Eliminación urinaria deficiente",
+        "dominio": "3 Eliminación e intercambio",
+        "clase": "1 Función urinaria",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "Proceso infeccioso del tracto urinario y probable compromiso de v?as urinarias altas",
-        "evidenciadoPor": "Diagn?stico m?dico de infecci?n del tracto urinario, orina turbia, leucocitos 20?25 por campo, bacterias en cantidad regular y hemat?es 4?6 por campo",
+        "relacionadoCon": "Proceso infeccioso del tracto urinario y probable compromiso de vías urinarias altas",
+        "evidenciadoPor": "Diagn?stico médico de infección del tracto urinario, orina turbia, leucocitos 20?25 por campo, bacterias en cantidad regular y hemat?es 4?6 por campo",
         "noc": [
           {
             "codigo": "0503",
-            "resultado": "Eliminaci?n urinaria",
-            "dominio": "II Salud fisiol?gica",
-            "clase": "F Eliminaci?n",
+            "resultado": "Eliminación urinaria",
+            "dominio": "II Salud fisiológica",
+            "clase": "F Eliminación",
             "indicadores": [
               "050304 - Color de la orina",
               "050303 - Cantidad de orina"
@@ -7045,38 +7045,38 @@
         "nic": [
           {
             "codigo": "0590",
-            "intervencion": "Manejo de la eliminaci?n urinaria",
-            "dominio": "1 Fisiol?gico: b?sico",
-            "clase": "B Manejo de la evacuaci?n",
+            "intervencion": "Manejo de la eliminación urinaria",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "B Manejo de la evacuación",
             "actividades": [
-              "Controlar y registrar la frecuencia de micci?n durante el turno, verificando si la paciente mantiene diuresis espont?nea.",
+              "Controlar y registrar la frecuencia de micción durante el turno, verificando si la paciente mantiene diuresis espont?nea.",
               "Observar caracter?sticas de la orina, considerando color, aspecto, olor y presencia de turbidez.",
-              "Vigilar presencia de dolor lumbar, dolor abdominal, disuria, fiebre o malestar durante la micci?n.",
-              "Administrar amikacina 500 mg EV cada 12 horas seg?n indicaci?n m?dica y observar tolerancia al tratamiento.",
-              "Favorecer la ingesta de l?quidos seg?n tolerancia y prescripci?n m?dica, manteniendo vigilancia de n?useas o v?mitos."
+              "Vigilar presencia de dolor lumbar, dolor abdominal, disuria, fiebre o malestar durante la micción.",
+              "Administrar amikacina 500 mg EV cada 12 horas según indicación médica y observar tolerancia al tratamiento.",
+              "Favorecer la ingesta de líquidos según tolerancia y prescripción médica, manteniendo vigilancia de náuseas o vómitos."
             ]
           }
         ]
       },
       {
         "codigo": "00380",
-        "etiqueta": "Confort f?sico deteriorado",
+        "etiqueta": "Confort físico deteriorado",
         "dominio": "12 Confort",
-        "clase": "1 Confort f?sico",
+        "clase": "1 Confort físico",
         "prioridad": "Media",
         "estado": "completo",
-        "relacionadoCon": "Proceso infeccioso agudo, hospitalizaci?n, dolor abdominal/lumbar, n?useas, v?mitos y presencia de v?a venosa perif?rica",
-        "evidenciadoPor": "Paciente deca?da, poco animada, somnolienta por momentos, en reposo y con necesidad de cambios de posici?n",
+        "relacionadoCon": "Proceso infeccioso agudo, hospitalización, dolor abdominal/lumbar, náuseas, vómitos y presencia de vía venosa periférica",
+        "evidenciadoPor": "Paciente deca?da, poco animada, somnolienta por momentos, en reposo y con necesidad de cambios de posición",
         "noc": [
           {
             "codigo": "2010",
-            "resultado": "Estado de comodidad: f?sica",
+            "resultado": "Estado de comodidad: física",
             "dominio": "V Salud y calidad de vida",
-            "clase": "U Salud y situaci?n vital percibidas",
+            "clase": "U Salud y situación vital percibidas",
             "indicadores": [
-              "201002 - Bienestar f?sico",
-              "201004 - Posici?n c?moda",
-              "201009 - Nivel de energ?a"
+              "201002 - Bienestar físico",
+              "201004 - Posición cómoda",
+              "201009 - Nivel de energía"
             ],
             "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
@@ -7085,13 +7085,13 @@
           {
             "codigo": "6482",
             "intervencion": "Manejo del confort",
-            "dominio": "1 Fisiol?gico: b?sico",
-            "clase": "E Favorecimiento del confort f?sico",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
             "actividades": [
-              "Mantener a la paciente en posici?n c?moda, realizando cambios de posici?n seg?n tolerancia y evitando presi?n sobre la zona lumbar dolorosa.",
+              "Mantener a la paciente en posición cómoda, realizando cambios de posición según tolerancia y evitando presión sobre la zona lumbar dolorosa.",
               "Brindar comodidad en la unidad, verificando cama limpia, ropa seca, ambiente tranquilo y objetos personales al alcance.",
-              "Valorar presencia de dolor, n?useas, v?mitos o malestar general durante el turno y registrar la respuesta a los cuidados brindados.",
-              "Administrar tratamiento indicado para dolor o n?useas, como metamizol u ondansetr?n EV, seg?n prescripci?n m?dica y necesidad cl?nica.",
+              "Valorar presencia de dolor, náuseas, vómitos o malestar general durante el turno y registrar la respuesta a los cuidados brindados.",
+              "Administrar tratamiento indicado para dolor o náuseas, como metamizol u ondansetrón EV, según prescripción médica y necesidad clínica.",
               "Favorecer la permanencia de la madre junto a la paciente y explicar los cuidados de forma sencilla antes de realizarlos."
             ]
           }
