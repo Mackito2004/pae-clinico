@@ -4802,5 +4802,496 @@
         ]
       }
     ]
+  },{
+    "id": "PAE-021",
+    "titulo": "PAE en cirugía: postoperatorio inmediato de colecistectomía laparoscópica (colelap)",
+    "patologia": "Litiasis vesicular sintomática (postoperatorio de colecistectomía laparoscópica)",
+    "area": "Hospitalización / Cirugía",
+    "perfilPaciente": "Adulta madura femenina de 51 años, procedente de zona urbana de Nueva Cajamarca (San Martín), sin alergias ni enfermedades crónicas diagnosticadas (caso anonimizado).",
+    "signosVitales": "PA 80/60 mmHg · FC 66 lpm · FR 20 rpm · T° 36.8 °C · SpO₂ 96 % (FiO₂ 21 %) · Hb 11.2 g/dL · Hto 34 % · Leucocitos 13,500/mm³ · Glucosa 142 mg/dL · Creatinina 0.88 mg/dL · Urea 32 mg/dL · Na⁺ 134 mEq/L · K⁺ 3.3 mEq/L · TGO 48 U/L · TGP 55 U/L",
+    "resumen": "Paciente mujer de 51 años en recuperación postoperatoria inmediata tras colecistectomía laparoscópica bajo anestesia general balanceada. Presenta dolor en hipocondrio derecho (EVA 7/10), náuseas, vómitos, intolerancia oral (NPO), hipotensión leve, piel fría y palidez leve, con apósito quirúrgico limpio y seco. Manejo con NaCl 0.9 %, ceftriaxona, metamizol, dimenhidrinato, ranitidina y deambulación progresiva.",
+    "diagnosticosMedicos": [
+      "Litiasis vesicular sintomática resuelta por colecistectomía laparoscópica",
+      "Hipotensión leve postoperatoria",
+      "Hipokalemia leve"
+    ],
+    "palabrasClave": [
+      "cirugia",
+      "hospitalizacion",
+      "colecistectomia laparoscopica",
+      "colelap",
+      "litiasis vesicular",
+      "postoperatorio",
+      "dolor agudo",
+      "deterioro de la movilidad fisica",
+      "integridad de la piel comprometida",
+      "ansiedad",
+      "riesgo de infeccion",
+      "riesgo de lesion por presion",
+      "metamizol",
+      "ceftriaxona",
+      "dimenhidrinato",
+      "ranitidina"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "etiqueta": "Dolor agudo",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Agentes lesivos físicos (procedimiento quirúrgico: colecistectomía laparoscópica)",
+        "evidenciadoPor": "Verbalización del dolor (EVA 7/10), expresión facial de molestia, quejumbrosa, somnolienta y movilidad limitada por dolor",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Dolor referido",
+              "210202 Expresiones no verbales de dolor"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Valorar de forma sistemática el dolor cada 2–4 horas utilizando la escala EVA.",
+              "Colocar a la paciente en una posición de semi-Fowler o decúbito lateral derecho según tolerancia.",
+              "Administrar analgésicos prescritos (metamizol EV 2 g cada 8 h) y evaluar su efectividad posterior.",
+              "Aplicar medidas no farmacológicas complementarias como compresas tibias locales si no hay contraindicación.",
+              "Educar a la paciente sobre la importancia de reportar el dolor y no minimizarlo."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad – reposo",
+        "clase": "2 Actividad – ejercicio",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Dolor postoperatorio y debilidad generalizada",
+        "evidenciadoPor": "Requiere asistencia para movilización en cama, evita deambulación por incomodidad, somnolencia y rigidez corporal",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "020810 Marcha",
+              "020805 Realización del traslado"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Valorar la capacidad funcional de la paciente antes de iniciar cualquier traslado (fuerza, orientación, estabilidad).",
+              "Colaborar en el primer cambio de posición en cama de manera suave y progresiva.",
+              "Asistir en la transferencia desde la cama al sillón en turnos programados.",
+              "Utilizar dispositivos de ayuda (barandas, almohadas de soporte) según necesidad y protocolo del servicio.",
+              "Registrar la tolerancia al traslado y las manifestaciones asociadas (mareos, dolor, fatiga)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00046",
+        "etiqueta": "Integridad de la piel comprometida",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Incisión quirúrgica en hipocondrio derecho",
+        "evidenciadoPor": "Presencia de herida quirúrgica con apósito limpio y seco, piel fría al tacto, ligera palidez y restricción de movilidad",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110113 Integridad de la piel",
+              "110104 Hidratación"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3440",
+            "intervencion": "Cuidados del sitio de incisión",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "L Control de la piel/heridas",
+            "actividades": [
+              "Valorar diariamente el sitio quirúrgico en busca de signos de enrojecimiento, secreción, edema o dehiscencia.",
+              "Mantener el apósito limpio, seco y correctamente fijado, cambiándolo solo según indicación médica o si está contaminado.",
+              "Realizar la higiene de manos estricta antes y después de manipular el área quirúrgica o la vía venosa.",
+              "Aplicar técnica aséptica rigurosa durante el cambio de apósito y manipulación del sitio operatorio.",
+              "Educar a la paciente sobre signos de alarma en su incisión (dolor intenso, fiebre, exudado fétido)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00400",
+        "etiqueta": "Ansiedad",
+        "dominio": "9 Afrontamiento/tolerancia al estrés",
+        "clase": "2 Respuestas de afrontamiento",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Situación de salud (intervención quirúrgica reciente e incertidumbre sobre evolución)",
+        "evidenciadoPor": "Expresa preocupación verbal sobre el resultado de la cirugía, rostro tenso e inquietud por síntomas postoperatorios",
+        "noc": [
+          {
+            "codigo": "1211",
+            "resultado": "Nivel de ansiedad",
+            "dominio": "3 Salud psicosocial",
+            "clase": "M Bienestar psicológico",
+            "indicadores": [
+              "121104 Angustia"
+            ],
+            "escala": "Grave (1) a Ninguno (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5820",
+            "intervencion": "Disminución de la ansiedad",
+            "dominio": "3 Conductual",
+            "clase": "T Fomento de la comodidad psicológica",
+            "actividades": [
+              "Informar a la paciente, en términos sencillos y comprensibles, sobre la evolución postoperatoria esperada y efectos secundarios comunes.",
+              "Fomentar la expresión verbal de sus temores, dudas o preocupaciones en un ambiente de confianza.",
+              "Crear un entorno físico tranquilo en la unidad: controlar el ruido, regular la iluminación y minimizar interrupciones durante el descanso.",
+              "Permanecer disponible y brindar compañía activa durante los primeros turnos postoperatorios.",
+              "Involucrar a la paciente en decisiones simples sobre su autocuidado."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad/protección",
+        "clase": "1 Infección",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Herida quirúrgica reciente, presencia de vía venosa periférica, respuesta inflamatoria postoperatoria e inmunocompromiso leve",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1924",
+            "resultado": "Control del riesgo: proceso infeccioso",
+            "dominio": "4 Conocimiento y conducta de salud",
+            "clase": "T Control del riesgo",
+            "indicadores": [
+              "192405 Identifica signos y síntomas de infección",
+              "192411 Mantiene un entorno limpio"
+            ],
+            "escala": "Nunca demostrado (1) a Siempre demostrado (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Observar diariamente el sitio quirúrgico y la zona pericatéter en busca de signos de infección: enrojecimiento, calor, exudado o dolor localizado.",
+              "Mantener técnicas asépticas rigurosas durante el cambio de apósitos, administración de medicamentos EV y cuidado de la vía periférica.",
+              "Educar a la paciente sobre la importancia de la higiene de manos y la no manipulación del acceso venoso y del apósito quirúrgico.",
+              "Administrar antibióticos prescritos (ceftriaxona 2 g/24 h EV) y observar efectos adversos.",
+              "Evitar acumulación de secreciones mediante control de vómitos, adecuada higiene bucal y monitoreo del estado de conciencia."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00286",
+        "etiqueta": "Riesgo de lesión por presión en el adulto",
+        "dominio": "11 Seguridad/protección",
+        "clase": "2 Lesión física",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Disminución de la movilidad física, hipotensión arterial, somnolencia y permanencia prolongada en cama",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110113 Integridad de la piel"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Cambiar la posición de la paciente cada 2 horas, respetando su tolerancia al movimiento y evitando la presión prolongada en zonas de riesgo.",
+              "Colocar almohadas o cojines terapéuticos entre prominencias óseas, especialmente en codos, sacro y talones.",
+              "Valorar la integridad cutánea a cada turno, especialmente en las zonas de apoyo, registrando signos de enrojecimiento persistente o humedad.",
+              "Mantener la ropa de cama limpia, seca y sin arrugas.",
+              "Educar a la paciente y/o familiar sobre la importancia de la movilización y la colaboración en los cambios posturales."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-022",
+    "titulo": "PAE en emergencia: dolor crónico oncológico, anemia severa e ITU complicada en neoplasia ginecológica",
+    "patologia": "Neoplasia ginecológica avanzada (probable cáncer cervicouterino)",
+    "area": "Emergencia",
+    "perfilPaciente": "Adulta femenina separada, ama de casa, católica, con antecedentes de gastritis/úlceras, neoplasia ginecológica avanzada, legrado uterino y laparotomía exploratoria previa (~1 año), sin alergias conocidas (caso anonimizado).",
+    "signosVitales": "PA 94/56 mmHg (PAM 68.7 mmHg; registro previo 79/49 mmHg) · FC 98 lpm · FR 22 rpm · T° 36.7 °C · SpO₂ 94 % (FiO₂ 21 %) · Glasgow 15/15 · Peso 52 kg · Talla 1.58 m (IMC 20.8) · Glucosa 98 mg/dL",
+    "resumen": "Paciente en emergencia postrada con dolor crónico oncológico severo (EVA 7–9/10) irradiado a cadera y miembro inferior izquierdo, dependencia total, hipotensión, deshidratación moderada con intolerancia oral parcial, estreñimiento y sonda vesical con orina turbia y olor fuerte. Manejo con morfina EV, hidratación parenteral (NaCl 0.9 % / Ringer lactato), antibioticoterapia (meropenem y ceftriaxona), cuidados de sonda Foley y prevención de lesiones por presión.",
+    "diagnosticosMedicos": [
+      "Neoplasia ginecológica avanzada (probable cáncer cervicouterino)",
+      "Anemia crónica severa",
+      "Infección urinaria complicada",
+      "Dolor crónico oncológico"
+    ],
+    "palabrasClave": [
+      "emergencia",
+      "neoplasia ginecologica",
+      "cancer cervicouterino",
+      "dolor cronico",
+      "oncologico",
+      "anemia severa",
+      "infeccion urinaria",
+      "sonda foley",
+      "volumen de liquidos inadecuado",
+      "deterioro de la movilidad fisica",
+      "riesgo de infeccion",
+      "riesgo de lesion por presion",
+      "morfina",
+      "meropenem",
+      "ceftriaxona"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00133",
+        "etiqueta": "Dolor crónico",
+        "dominio": "12 Confort",
+        "clase": "1 Confort físico",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Procesos neoplásicos y compresión nerviosa por tumoración pélvica",
+        "evidenciadoPor": "Verbalización de dolor intenso EVA 7–9/10 en miembro inferior izquierdo, uso de morfina EV, alteración del descanso, limitación de la movilidad y evolución mayor a 3 meses",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel de dolor",
+            "dominio": "5 Salud percibida",
+            "clase": "V Sintomatología",
+            "indicadores": [
+              "210201 Informe del dolor",
+              "210202 Señales no verbales de dolor",
+              "210203 Respuesta fisiológica al dolor"
+            ],
+            "escala": "Ningún dolor (1) a Dolor muy intenso (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1415",
+            "intervencion": "Manejo del dolor: crónico",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "E Favorecimiento del confort físico",
+            "actividades": [
+              "Evaluar características del dolor (intensidad, localización, irradiación, duración, factores agravantes y atenuantes) al menos cada 4 horas.",
+              "Administrar la medicación analgésica prescrita (morfina EV) en la dosis y horario indicado, asegurando la evaluación previa del nivel de dolor.",
+              "Vigilar efectos adversos del tratamiento analgésico opioide (sedación excesiva, depresión respiratoria, náuseas, estreñimiento).",
+              "Aplicar medidas no farmacológicas complementarias como cambios de posición, masajes suaves, ambiente tranquilo o paños tibios si es tolerado.",
+              "Educar a la paciente y familia sobre la naturaleza del dolor crónico y la importancia de cumplir con el esquema analgésico.",
+              "Registrar de forma continua la evolución del dolor, respuesta a los analgésicos y medidas aplicadas en la hoja de enfermería."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00421",
+        "etiqueta": "Volumen de líquidos inadecuado",
+        "dominio": "2 Nutrición",
+        "clase": "5 Hidratación",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Pérdida activa de líquidos, intolerancia oral y necesidad de hidratación parenteral",
+        "evidenciadoPor": "Hipotensión (PA 94/56 mmHg; previo 79/49 mmHg), mucosas orales secas, labios agrietados, sed aumentada e intolerancia oral parcial",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio hídrico",
+            "dominio": "2 Salud fisiológica",
+            "clase": "G Líquidos y electrólitos",
+            "indicadores": [
+              "060107 Balance de entradas y salidas en 24 horas",
+              "060101 Presión arterial",
+              "060119 Hematocrito"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de líquidos",
+            "dominio": "2 Fisiológico: complejo",
+            "clase": "N Manejo de la perfusión tisular",
+            "actividades": [
+              "Monitorizar signos vitales (presión arterial, frecuencia cardiaca, temperatura) y signos clínicos de deshidratación al menos cada 4 horas.",
+              "Controlar estrictamente el balance hídrico: registrar la ingesta (sueros EV, VO) y egresos (diuresis, pérdidas insensibles) cada turno.",
+              "Administrar soluciones endovenosas prescritas (NaCl 0.9 %, Ringer lactato) según el esquema establecido y respetar ritmo de infusión indicado.",
+              "Observar signos clínicos de sobrecarga de volumen (edemas, ingurgitación yugular, disnea).",
+              "Vigilar características de la diuresis (volumen, color, olor, presencia de sedimentos), especialmente ante el uso de sonda vesical.",
+              "Educar a la paciente y familia sobre la importancia de la hidratación y signos de alarma."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "etiqueta": "Deterioro de la movilidad física",
+        "dominio": "4 Actividad / reposo",
+        "clase": "2 Actividad / ejercicio",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Dolor intenso en miembro inferior izquierdo y debilidad post anémica",
+        "evidenciadoPor": "Dificultad para levantarse, sedestarse o deambular, requerimiento de ayuda para movilizarse y paciente postrada en cama",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "1 Salud funcional",
+            "clase": "C Movilidad",
+            "indicadores": [
+              "020801 Mantenimiento del equilibrio",
+              "020810 Marcha",
+              "020805 Realización del traslado"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1806",
+            "intervencion": "Ayuda con el autocuidado: transferencia",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Evaluar el nivel actual de movilidad de la paciente (capacidad para cambiar de posición, tolerancia a la sedestación, uso de extremidades inferiores).",
+              "Asistir a la paciente en el traslado de la cama a la silla o al uso del cómodo, empleando técnicas seguras para evitar caídas y lesiones.",
+              "Coordinar el uso de dispositivos de ayuda (silla de ruedas, barandas, cojines antiescaras) disponibles en el servicio.",
+              "Enseñar a la paciente y familia técnicas seguras de movilización y apoyo físico.",
+              "Estimular breves periodos de sedestación progresiva con apoyo, al menos 2 veces por turno, si el estado general lo permite.",
+              "Registrar las respuestas de la paciente durante y después de cada intento de transferencia."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "etiqueta": "Riesgo de infección",
+        "dominio": "11 Seguridad / protección",
+        "clase": "1 Infección",
+        "prioridad": "Alta",
+        "estado": "completo",
+        "relacionadoCon": "Neoplasia avanzada, inmunosupresión, uso de sonda vesical, infección urinaria complicada y tratamiento antibiótico en curso",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "2 Salud fisiológica",
+            "clase": "H Respuesta inmune",
+            "indicadores": [
+              "070207 Temperatura corporal",
+              "070223 Resistencia a las infecciones"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protección contra las infecciones",
+            "dominio": "4 Seguridad",
+            "clase": "V Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos antes y después del contacto con la paciente o con dispositivos invasivos, siguiendo los 5 momentos de la OMS.",
+              "Vigilar el sitio de inserción de la sonda Foley: verificar fijación, ausencia de secreciones, color de la orina y sistema cerrado.",
+              "Mantener técnica aséptica al administrar medicamentos endovenosos, cambiar sistemas de infusión o manipular accesos vasculares.",
+              "Fomentar el cambio regular de ropa de cama y prendas del paciente, especialmente si se detecta sudoración o humedad.",
+              "Limitar las visitas y controlar el uso de equipos de protección personal.",
+              "Educar a la paciente y a sus familiares sobre los signos de alarma de infección y cuándo reportarlos."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00304",
+        "etiqueta": "Riesgo de lesión por presión en el adulto",
+        "dominio": "11 Seguridad / protección",
+        "clase": "2 Lesiones físicas",
+        "prioridad": "Media",
+        "estado": "completo",
+        "relacionadoCon": "Inmovilidad física, estado nutricional deteriorado, humedad por sonda vesical y perfusión tisular reducida",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1101",
+            "resultado": "Integridad tisular: piel y membranas mucosas",
+            "dominio": "2 Salud fisiológica",
+            "clase": "L Integridad tisular",
+            "indicadores": [
+              "110101 Temperatura de la piel",
+              "110113 Integridad de la piel"
+            ],
+            "escala": "Gravemente comprometido (1) a No comprometido (5)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0840",
+            "intervencion": "Cambio de posición",
+            "dominio": "1 Fisiológico: básico",
+            "clase": "C Manejo de la inmovilidad",
+            "actividades": [
+              "Cambiar de posición a la paciente cada 2 horas, alternando decúbito dorsal, lateral derecho e izquierdo, usando técnicas seguras.",
+              "Evaluar la integridad de la piel en zonas de riesgo (sacro, talones, caderas, omóplatos) en cada cambio de posición.",
+              "Utilizar almohadas, paños doblados o dispositivos antiescaras para reducir la presión sobre prominencias óseas.",
+              "Evitar el arrastre directo del cuerpo al movilizar a la paciente; utilizar técnicas de deslizamiento con sábanas para prevenir fricción.",
+              "Colocar al alcance de la paciente el timbre de llamada y objetos de uso frecuente.",
+              "Registrar en la hoja de enfermería cada cambio postural realizado, tolerancia de la paciente y estado de la piel."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
