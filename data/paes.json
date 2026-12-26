@@ -6100,18 +6100,9 @@
             "dominio": "II Salud fisiológica",
             "clase": "G Líquidos y electrolitos",
             "indicadores": [
-              {
-                "codigo": "060107",
-                "descripcion": "Balance de entradas y salidas en 24 horas"
-              },
-              {
-                "codigo": "060101",
-                "descripcion": "Presión arterial"
-              },
-              {
-                "codigo": "060135",
-                "descripcion": "Ingesta de líquidos"
-              }
+              "060107 - Balance de entradas y salidas en 24 horas",
+              "060101 - Presión arterial",
+              "060135 - Ingesta de líquidos"
             ],
             "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
@@ -6148,14 +6139,8 @@
             "dominio": "V Salud percibida",
             "clase": "V Sintomatología",
             "indicadores": [
-              {
-                "codigo": "210201",
-                "descripcion": "Intensidad del dolor referido"
-              },
-              {
-                "codigo": "210223",
-                "descripcion": "Irritabilidad"
-              }
+              "210201 - Intensidad del dolor referido",
+              "210223 - Irritabilidad"
             ],
             "escala": "1 Grave - 5 Ninguno"
           }
@@ -6192,14 +6177,8 @@
             "dominio": "II Salud fisiológica",
             "clase": "K Nutrición",
             "indicadores": [
-              {
-                "codigo": "100807",
-                "descripcion": "Ingesta oral de alimentos"
-              },
-              {
-                "codigo": "100809",
-                "descripcion": "Ingesta oral de líquidos"
-              }
+              "100807 - Ingesta oral de alimentos",
+              "100809 - Ingesta oral de líquidos"
             ],
             "escala": "1 Desviación grave - 5 Sin desviación del rango normal"
           }
@@ -6236,14 +6215,8 @@
             "dominio": "II Salud fisiológica",
             "clase": "E Cardiopulmonar",
             "indicadores": [
-              {
-                "codigo": "040912",
-                "descripcion": "Tiempo de protrombina (TP)"
-              },
-              {
-                "codigo": "040908",
-                "descripcion": "Recuento de plaquetas"
-              }
+              "040912 - Tiempo de protrombina (TP)",
+              "040908 - Recuento de plaquetas"
             ],
             "escala": "1 Desviación grave - 5 Sin desviación del rango normal"
           }
@@ -6280,14 +6253,8 @@
             "dominio": "II Salud fisiológica",
             "clase": "E Cardiopulmonar",
             "indicadores": [
-              {
-                "codigo": "040104",
-                "descripcion": "Presión arterial media (PAM)"
-              },
-              {
-                "codigo": "040140",
-                "descripcion": "Diuresis"
-              }
+              "040104 - Presión arterial media (PAM)",
+              "040140 - Diuresis"
             ],
             "escala": "1 Desviación grave - 5 Sin desviación del rango normal"
           }
@@ -6356,14 +6323,8 @@
             "dominio": "5 Salud y calidad de vida",
             "clase": "V Sintomatología",
             "indicadores": [
-              {
-                "codigo": "210201",
-                "descripcion": "Intensidad del dolor referido"
-              },
-              {
-                "codigo": "210229",
-                "descripcion": "Vocalización negativa"
-              }
+              "210201 - Intensidad del dolor referido",
+              "210229 - Vocalización negativa"
             ],
             "escala": "1 Grave - 5 Ninguno"
           }
@@ -6400,14 +6361,8 @@
             "dominio": "2 Salud fisiológica",
             "clase": "K Digestión y nutrición",
             "indicadores": [
-              {
-                "codigo": "100807",
-                "descripcion": "Ingesta oral de alimentos"
-              },
-              {
-                "codigo": "100809",
-                "descripcion": "Ingesta oral de líquidos"
-              }
+              "100807 - Ingesta oral de alimentos",
+              "100809 - Ingesta oral de líquidos"
             ],
             "escala": "1 Desviación grave - 5 Sin desviación del rango normal"
           }
@@ -6444,14 +6399,8 @@
             "dominio": "1 Salud funcional",
             "clase": "C Movilidad",
             "indicadores": [
-              {
-                "codigo": "020113",
-                "descripcion": "Traslados desde y hacia la silla de ruedas"
-              },
-              {
-                "codigo": "020123",
-                "descripcion": "Mantiene el funcionamiento de la silla de ruedas"
-              }
+              "020113 - Traslados desde y hacia la silla de ruedas",
+              "020123 - Mantiene el funcionamiento de la silla de ruedas"
             ],
             "escala": "1 Nunca demostrado - 5 Siempre demostrado"
           }
@@ -6488,18 +6437,9 @@
             "dominio": "1 Salud funcional",
             "clase": "A Mantenimiento de la energía",
             "indicadores": [
-              {
-                "codigo": "000403",
-                "descripcion": "Patrón de sueño"
-              },
-              {
-                "codigo": "000405",
-                "descripcion": "Eficacia del sueño"
-              },
-              {
-                "codigo": "000410",
-                "descripcion": "Se despierta a horas apropiadas"
-              }
+              "000403 - Patrón de sueño",
+              "000405 - Eficacia del sueño",
+              "000410 - Se despierta a horas apropiadas"
             ],
             "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
@@ -6536,26 +6476,11 @@
             "dominio": "1 Salud funcional",
             "clase": "D Autocuidado",
             "indicadores": [
-              {
-                "codigo": "030326",
-                "descripcion": "Se lleva la comida a la boca con un cubierto"
-              },
-              {
-                "codigo": "030327",
-                "descripcion": "Bebe en taza o vaso"
-              },
-              {
-                "codigo": "030328",
-                "descripcion": "Se lleva la comida a la boca"
-              },
-              {
-                "codigo": "030329",
-                "descripcion": "Manipula la comida en la boca"
-              },
-              {
-                "codigo": "030330",
-                "descripcion": "Mastica la comida"
-              }
+              "030326 - Se lleva la comida a la boca con un cubierto",
+              "030327 - Bebe en taza o vaso",
+              "030328 - Se lleva la comida a la boca",
+              "030329 - Manipula la comida en la boca",
+              "030330 - Mastica la comida"
             ],
             "escala": "1 Nunca demostrado - 5 Siempre demostrado"
           }
@@ -6592,18 +6517,9 @@
             "dominio": "4 Conocimiento y conducta de salud",
             "clase": "FF Manejo de la salud",
             "indicadores": [
-              {
-                "codigo": "310211",
-                "descripcion": "Sigue el tratamiento recomendado"
-              },
-              {
-                "codigo": "310223",
-                "descripcion": "Busca ayuda para el autocuidado"
-              },
-              {
-                "codigo": "310228",
-                "descripcion": "Utiliza estrategias de manejo del estrés"
-              }
+              "310211 - Sigue el tratamiento recomendado",
+              "310223 - Busca ayuda para el autocuidado",
+              "310228 - Utiliza estrategias de manejo del estrés"
             ],
             "escala": "1 Nunca demostrado - 5 Siempre demostrado"
           }
@@ -6640,14 +6556,8 @@
             "dominio": "4 Conocimiento y conducta de salud",
             "clase": "HH Seguridad",
             "indicadores": [
-              {
-                "codigo": "190923",
-                "descripcion": "Pide ayuda"
-              },
-              {
-                "codigo": "190928",
-                "descripcion": "Presta atención al entorno"
-              }
+              "190923 - Pide ayuda",
+              "190928 - Presta atención al entorno"
             ],
             "escala": "1 Nunca demostrado - 5 Siempre demostrado"
           }
@@ -6684,14 +6594,8 @@
             "dominio": "3 Salud psicosocial",
             "clase": "M Bienestar psicológico",
             "indicadores": [
-              {
-                "codigo": "120501",
-                "descripcion": "Expresión de autoaceptación"
-              },
-              {
-                "codigo": "120502",
-                "descripcion": "Aceptación de las propias limitaciones"
-              }
+              "120501 - Expresión de autoaceptación",
+              "120502 - Aceptación de las propias limitaciones"
             ],
             "escala": "1 Nunca positivo - 5 Siempre positivo"
           }
@@ -6755,18 +6659,9 @@
             "dominio": "2 Salud fisiol?gica",
             "clase": "E Cardiopulmonar",
             "indicadores": [
-              {
-                "codigo": "041004",
-                "descripcion": "Frecuencia respiratoria"
-              },
-              {
-                "codigo": "041005",
-                "descripcion": "Ritmo respiratorio"
-              },
-              {
-                "codigo": "041018",
-                "descripcion": "Uso de m?sculos accesorios"
-              }
+              "041004 - Frecuencia respiratoria",
+              "041005 - Ritmo respiratorio",
+              "041018 - Uso de m?sculos accesorios"
             ],
             "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
@@ -6804,14 +6699,8 @@
             "dominio": "2 Salud fisiol?gica",
             "clase": "K Digesti?n y nutrici?n",
             "indicadores": [
-              {
-                "codigo": "100807",
-                "descripcion": "Ingesta oral de alimentos"
-              },
-              {
-                "codigo": "100809",
-                "descripcion": "Ingesta oral de l?quidos"
-              }
+              "100807 - Ingesta oral de alimentos",
+              "100809 - Ingesta oral de l?quidos"
             ],
             "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
@@ -6849,14 +6738,8 @@
             "dominio": "2 Fisiol?gico: B?sico",
             "clase": "A Regulaci?n de la temperatura",
             "indicadores": [
-              {
-                "codigo": "080001",
-                "descripcion": "Temperatura corporal dentro del rango normal"
-              },
-              {
-                "codigo": "080002",
-                "descripcion": "P?rdida de calor adecuada"
-              }
+              "080001 - Temperatura corporal dentro del rango normal",
+              "080002 - P?rdida de calor adecuada"
             ],
             "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
@@ -6894,14 +6777,8 @@
             "dominio": "2 Salud fisiol?gica",
             "clase": "H Respuesta inmune",
             "indicadores": [
-              {
-                "codigo": "070207",
-                "descripcion": "Temperatura corporal"
-              },
-              {
-                "codigo": "070223",
-                "descripcion": "Resistencia a las infecciones"
-              }
+              "070207 - Temperatura corporal",
+              "070223 - Resistencia a las infecciones"
             ],
             "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
@@ -6939,18 +6816,9 @@
             "dominio": "1 Salud funcional",
             "clase": "L Integridad tisular: piel y membranas mucosas",
             "indicadores": [
-              {
-                "codigo": "110201",
-                "descripcion": "Coloraci?n de la piel"
-              },
-              {
-                "codigo": "110202",
-                "descripcion": "Textura de la piel"
-              },
-              {
-                "codigo": "110204",
-                "descripcion": "Integridad de la piel"
-              }
+              "110201 - Coloraci?n de la piel",
+              "110202 - Textura de la piel",
+              "110204 - Integridad de la piel"
             ],
             "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
@@ -6988,14 +6856,8 @@
             "dominio": "3 Salud psicosocial",
             "clase": "M Bienestar psicol?gico",
             "indicadores": [
-              {
-                "codigo": "121104",
-                "descripcion": "Angustia"
-              },
-              {
-                "codigo": "121101",
-                "descripcion": "Inquietud"
-              }
+              "121104 - Angustia",
+              "121101 - Inquietud"
             ],
             "escala": "1 Grave - 5 Ninguno"
           }
@@ -7060,14 +6922,8 @@
             "dominio": "V Salud y calidad de vida",
             "clase": "V Sintomatolog?a",
             "indicadores": [
-              {
-                "codigo": "210201",
-                "descripcion": "Intensidad del dolor referido"
-              },
-              {
-                "codigo": "210206",
-                "descripcion": "Expresiones faciales de dolor"
-              }
+              "210201 - Intensidad del dolor referido",
+              "210206 - Expresiones faciales de dolor"
             ],
             "escala": "1 Grave - 5 Ninguno"
           }
@@ -7104,14 +6960,8 @@
             "dominio": "II Salud fisiol?gica",
             "clase": "G L?quidos y electr?litos",
             "indicadores": [
-              {
-                "codigo": "060202",
-                "descripcion": "Membranas mucosas h?medas"
-              },
-              {
-                "codigo": "060215",
-                "descripcion": "Ingesta de l?quidos en los niveles recomendados"
-              }
+              "060202 - Membranas mucosas h?medas",
+              "060215 - Ingesta de l?quidos en los niveles recomendados"
             ],
             "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
@@ -7148,14 +6998,8 @@
             "dominio": "II Salud fisiol?gica",
             "clase": "K Digesti?n y nutrici?n",
             "indicadores": [
-              {
-                "codigo": "100807",
-                "descripcion": "Ingesta oral de alimentos"
-              },
-              {
-                "codigo": "100809",
-                "descripcion": "Ingesta oral de l?quidos"
-              }
+              "100807 - Ingesta oral de alimentos",
+              "100809 - Ingesta oral de l?quidos"
             ],
             "escala": "1 Desviaci?n grave del rango normal - 5 Sin desviaci?n del rango normal"
           }
@@ -7192,14 +7036,8 @@
             "dominio": "II Salud fisiol?gica",
             "clase": "F Eliminaci?n",
             "indicadores": [
-              {
-                "codigo": "050304",
-                "descripcion": "Color de la orina"
-              },
-              {
-                "codigo": "050303",
-                "descripcion": "Cantidad de orina"
-              }
+              "050304 - Color de la orina",
+              "050303 - Cantidad de orina"
             ],
             "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
@@ -7236,18 +7074,9 @@
             "dominio": "V Salud y calidad de vida",
             "clase": "U Salud y situaci?n vital percibidas",
             "indicadores": [
-              {
-                "codigo": "201002",
-                "descripcion": "Bienestar f?sico"
-              },
-              {
-                "codigo": "201004",
-                "descripcion": "Posici?n c?moda"
-              },
-              {
-                "codigo": "201009",
-                "descripcion": "Nivel de energ?a"
-              }
+              "201002 - Bienestar f?sico",
+              "201004 - Posici?n c?moda",
+              "201009 - Nivel de energ?a"
             ],
             "escala": "1 Gravemente comprometido - 5 No comprometido"
           }
