@@ -1,5 +1,6 @@
 "use client";
 import LienzoPae from "./LienzoPae";
+import PremiumPlanes from "./PremiumPlanes";
 import { supabase } from "../lib/supabase";
 import { FormEvent, useMemo, useState, useEffect } from "react";
 
@@ -177,7 +178,7 @@ function estiloBadgeTipo(tipo: SugerenciaItem["tipo"]): string {
 }
 
 export default function PaeBuscador({ paes }: PaeBuscadorProps) {
-  const [vista, setVista] = useState<"inicio" | "buscador">("inicio");
+  const [vista, setVista] = useState<"inicio" | "buscador" | "premium">("inicio");
   const [sala, setSala] = useState<SalaId>("planes");
   const [correo, setCorreo] = useState("");
   const [clave, setClave] = useState("");
@@ -705,6 +706,14 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
     }
   }
 
+  if (vista === "premium") {
+    return (
+      <PremiumPlanes
+        volver={() => setVista("buscador")}
+      />
+    );
+  }
+
   // -------- VISTA 1: PORTADA EDITORIAL --------
   if (vista === "inicio") {
     return (
@@ -985,6 +994,13 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
           </button>
 
           <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
+            <button
+              type="button"
+              onClick={() => setVista("premium")}
+              className="rounded-full bg-[#D49A4A] px-4 py-2 text-xs font-bold text-[#152924] transition hover:bg-[#E6B873]"
+            >
+              ⭐ Premium
+            </button>
             <span className="rounded-full border border-[#D8D0C1] bg-white px-3 py-1 text-[#4A4439]">
               {paes.length} {paes.length === 1 ? "caso" : "casos"}
             </span>
