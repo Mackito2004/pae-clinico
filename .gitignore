@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+data/paes.backup.json
+
+components/PaeBuscador.tsx.backup
+
+data/paes_importacion.csv

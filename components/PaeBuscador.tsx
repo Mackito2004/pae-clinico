@@ -1,8 +1,11 @@
 "use client";
+
 import LienzoPae from "./LienzoPae";
 import PremiumPlanes from "./PremiumPlanes";
-import { supabase } from "../lib/supabase";
+import { crearSupabaseBrowser } from "../lib/supabase-ssr-browser";
 import { FormEvent, useMemo, useState, useEffect } from "react";
+
+const supabase = crearSupabaseBrowser();
 
 export interface NocItem {
   codigo: string;
