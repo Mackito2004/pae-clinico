@@ -8,7 +8,7 @@ export const instant = false;
 
 const PAES_GRATUITOS = new Set(["PAE-001", "PAE-002", "PAE-003"]);
 
-export default async function Home() {
+async function ContenidoPrincipal() {
   let estadoPremium: EstadoPremium = {
     esPremium: false,
     plan: null,
@@ -25,6 +25,10 @@ export default async function Home() {
       estadoPremium = await verificarPremium(user.id);
     }
   } catch (err) {
+    const digest = (err as { digest?: string })?.digest;
+    if (digest === "HANGING_PROMISE_REJECTION") {
+      throw err;
+    }
     console.error("No se pudo verificar el estado Premium en servidor:", err);
   }
 
@@ -44,8 +48,14 @@ export default async function Home() {
       );
 
   return (
+    <PaeBuscador paes={paesParaCliente} estadoPremium={estadoPremium} />
+  );
+}
+
+export default function Home() {
+  return (
     <Suspense fallback={null}>
-      <PaeBuscador paes={paesParaCliente} estadoPremium={estadoPremium} />
+      <ContenidoPrincipal />
     </Suspense>
   );
 }
