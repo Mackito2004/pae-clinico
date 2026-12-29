@@ -11009,5 +11009,982 @@
                                          }
                              }
                          ]
+    },
+    {
+        "id":  "PAE-052",
+        "titulo":  "Preoperatorio de TEC severo con hemorragia intracraneal",
+        "area":  "Cirugía",
+        "servicio":  "Hospitalización / UCI – Cirugía",
+        "etapa":  "Preoperatorio",
+        "paciente":  {
+                         "perfil":  "Adolescente masculino de 15 años, sin antecedentes patológicos previos",
+                         "diagnostico_medico":  "Traumatismo craneoencefálico (TEC) severo con hemorragia intracraneal, programado para craneotomía",
+                         "estancia":  "Hospital II-1 (anonimizado)"
+                     },
+        "situacion_problema":  "Adolescente masculino de 15 años llevado a emergencia tras caída en bicicleta con impacto craneal directo. Ingresa inconsciente (Glasgow 7/15), con hematoma frontotemporal y sangrado leve, pupilas anisocóricas (OD 3 mm, OI 5 mm, reflejo fotomotor disminuido), bradicardia (60 lpm) y signos de hipertensión intracraneal. En UCI se conecta a ventilación mecánica (TET fijado), drenaje/transductor de PIC, SNG, CVC, dos vías periféricas y sonda vesical (diuresis escasa, orina concentrada color ámbar). En espera de craneotomía de emergencia.",
+        "valoracion":  {
+                           "datos_subjetivos":  [
+                                                    "El paciente no puede verbalizar molestias ni sensaciones por estado de inconsciencia (Glasgow 7/15) y ventilación mecánica.",
+                                                    "La madre refiere que su hijo no tenía antecedentes patológicos y que el accidente ocurrió súbitamente mientras se desplazaba en bicicleta.",
+                                                    "La madre expresa: «Estoy muy asustada, no quiero que le suceda nada… ayúdenlo, por favor».",
+                                                    "Familiares manifiestan profunda preocupación, angustia y miedo ante posibles complicaciones quirúrgicas y pronóstico."
+                                                ],
+                           "datos_objetivos":  [
+                                                   "Masculino, 15 años; estado crítico pero estable, en ayuno estricto (NPO).",
+                                                   "Glasgow 7/15, inconsciente, ausencia de respuesta motora voluntaria y reflejos abolidos.",
+                                                   "Pupilas anisocóricas (OD 3 mm, OI 5 mm) con reflejo fotomotor izquierdo disminuido.",
+                                                   "Piel pálida, ligeramente ictérica; edema facial y equimosis periorbitaria bilateral («ojos de mapache»).",
+                                                   "Hematoma frontotemporal con drenaje funcional y apósito limpio; equimosis en rodillas y herida suturada en muslo izquierdo.",
+                                                   "TET fijado en ventilación mecánica; ruidos pulmonares con crepitantes bilaterales leves y secreciones traqueales moderadas.",
+                                                   "SNG permeable sin sangrado; abdomen blando y depresible (RHA+); sonda vesical con hipodiuresis (orina ámbar concentrada, 40–50 mL/h).",
+                                                   "Transductor de PIC funcional con valores fluctuantes; entorno familiar tenso con llanto y ansiedad."
+                                               ],
+                           "signos_vitales":  {
+                                                  "T":  "38.3 °C (fiebre / hipertermia)",
+                                                  "FC":  "60 lpm (bradicardia)",
+                                                  "FR":  "12 rpm (asistida por ventilador mecánico)",
+                                                  "PA":  "135/100 mmHg",
+                                                  "SpO2":  "88 %"
+                                              },
+                           "laboratorio":  [
+                                               {
+                                                   "examen":  "Hemoglobina",
+                                                   "valor":  "7.3 g/dL",
+                                                   "referencia":  "12–17.5 g/dL",
+                                                   "interpretacion":  "Anemia severa; compromete oxigenación tisular y cerebral"
+                                               },
+                                               {
+                                                   "examen":  "Hematocrito",
+                                                   "valor":  "26 %",
+                                                   "referencia":  "36–50 %",
+                                                   "interpretacion":  "Disminuido, compatible con pérdida sanguínea o hemodilución"
+                                               },
+                                               {
+                                                   "examen":  "Leucocitos",
+                                                   "valor":  "12 720/mm³",
+                                                   "referencia":  "5 000–10 000/mm³",
+                                                   "interpretacion":  "Leucocitosis leve"
+                                               },
+                                               {
+                                                   "examen":  "PCR",
+                                                   "valor":  "26.7 mg/L",
+                                                   "referencia":  "0–5 mg/L",
+                                                   "interpretacion":  "Elevada, proceso inflamatorio activo"
+                                               },
+                                               {
+                                                   "examen":  "Plaquetas",
+                                                   "valor":  "210 000/mm³",
+                                                   "referencia":  "150 000–450 000/mm³",
+                                                   "interpretacion":  "Normal"
+                                               },
+                                               {
+                                                   "examen":  "Glucosa",
+                                                   "valor":  "106 mg/dL",
+                                                   "referencia":  "70–110 mg/dL",
+                                                   "interpretacion":  "Normal"
+                                               },
+                                               {
+                                                   "examen":  "Creatinina / Urea",
+                                                   "valor":  "1.0 mg/dL / 32 mg/dL",
+                                                   "referencia":  "0.6–1.3 / 10–50",
+                                                   "interpretacion":  "Función renal conservada"
+                                               },
+                                               {
+                                                   "examen":  "Electrolitos (Na/K/Cl)",
+                                                   "valor":  "138 / 3.9 / 102 mEq/L",
+                                                   "referencia":  "135–145 / 3.5–5.0 / 98–107",
+                                                   "interpretacion":  "Normales"
+                                               },
+                                               {
+                                                   "examen":  "AGA (pH / PaCO2)",
+                                                   "valor":  "pH 7.33 / PaCO2 48 mmHg",
+                                                   "referencia":  "7.35–7.45 / 35–45",
+                                                   "interpretacion":  "Acidemia leve / acidosis respiratoria compensada"
+                                               }
+                                           ]
+                       },
+        "tratamiento":  [
+                            "Fenitoína sódica 140 mg EV c/8 h",
+                            "Manitol 20 % 37 g EV c/8 h",
+                            "Dexametasona 4 mg EV c/8 h",
+                            "Ceftriaxona 1 g EV c/12 h",
+                            "Vancomicina 450 mg EV c/6 h",
+                            "Metamizol sódico 1.5 g EV STAT, luego PRN si T° \u003e 38 °C",
+                            "Omeprazol 40 mg EV c/24 h",
+                            "Dextrosa 5 % 1500 cc / 24 h",
+                            "Lactato de Ringer 1600 cc / 24 h",
+                            "Transfusión de paquete globular: 2 unidades en 2 h",
+                            "Reposo absoluto con cabecera elevada 30°, aspiración de secreciones PRN, monitoreo de PIC c/4 h y Glasgow horario, balance hídrico"
+                        ],
+        "diagnosticos":  [
+                             {
+                                 "nanda":  "00204",
+                                 "etiqueta":  "Perfusión periférica ineficaz",
+                                 "dominio":  "Dominio 4 – Actividad / Reposo",
+                                 "clase":  "Clase 4 – Respuestas cardiovasculares / pulmonares",
+                                 "rc":  "aumento de la presión intracraneal y compromiso hemodinámico",
+                                 "ep":  "bradicardia (60 lpm), piel pálida y saturación de O₂ disminuida (88 %)",
+                                 "noc":  {
+                                             "codigo":  "0406",
+                                             "resultado":  "Perfusión tisular: cerebral",
+                                             "indicadores":  [
+                                                                 "040602 Presión intracraneal",
+                                                                 "040624 Bradicardia",
+                                                                 "040619 Disminución del nivel de conciencia"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "2550",
+                                             "intervencion":  "Favorecimiento de la perfusión cerebral",
+                                             "actividades":  [
+                                                                 "Elevar cabecera a 30° con alineación cervical neutra",
+                                                                 "Monitorear PAM, FC y SpO₂ cada 15–30 min",
+                                                                 "Controlar PIC cada 4 h correlacionando con Glasgow y pupilas",
+                                                                 "Administrar manitol según prescripción y vigilar balance hídrico/diuresis",
+                                                                 "Aspirar secreciones y ajustar ventilación para PaCO₂ 35–45 mmHg y PaO₂ ≥ 90 mmHg",
+                                                                 "Mantener ambiente de baja estimulación"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00132",
+                                 "etiqueta":  "Dolor agudo",
+                                 "dominio":  "Dominio 12 – Confort",
+                                 "clase":  "Clase 1 – Confort físico",
+                                 "rc":  "daño tisular secundario a traumatismo craneal",
+                                 "ep":  "expresión facial tensa, aumento de la presión arterial y agitación refleja",
+                                 "noc":  {
+                                             "codigo":  "2102",
+                                             "resultado":  "Nivel del dolor",
+                                             "indicadores":  [
+                                                                 "210223 Irritabilidad",
+                                                                 "210209 Tensión muscular",
+                                                                 "210224 Inquietud"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1410",
+                                             "intervencion":  "Manejo del dolor: agudo",
+                                             "actividades":  [
+                                                                 "Administrar analgesia prescrita (metamizol 1.5 g EV STAT y PRN T° \u003e 38 °C) antes de procedimientos",
+                                                                 "Evaluar signos indirectos de dolor cada hora",
+                                                                 "Mantener ambiente de bajo estímulo",
+                                                                 "Aplicar medidas no farmacológicas (posicionamiento, higiene oral suave)",
+                                                                 "Vigilar respuesta analgésica cada 2 h"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00400",
+                                 "etiqueta":  "Ansiedad del cuidador principal",
+                                 "dominio":  "Dominio 9 – Afrontamiento / Tolerancia al estrés",
+                                 "clase":  "Clase 2 – Respuestas de afrontamiento",
+                                 "rc":  "situación crítica del familiar hospitalizado y falta de control sobre el resultado quirúrgico",
+                                 "ep":  "llanto, tensión emocional, búsqueda constante de información y preocupación visible",
+                                 "noc":  {
+                                             "codigo":  "2208",
+                                             "resultado":  "Factores estresantes del cuidador familiar",
+                                             "indicadores":  [
+                                                                 "220805 Conflicto del rol",
+                                                                 "220820 Carga percibida de problemas de salud progresivos del receptor de los cuidados",
+                                                                 "220827 Preocupaciones económicas"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "5610",
+                                             "intervencion":  "Enseñanza: preoperatoria",
+                                             "actividades":  [
+                                                                 "Entrevistar al cuidador principal para identificar inquietudes y nivel de comprensión",
+                                                                 "Ofrecer educación estructurada sobre cirugía y cuidados preoperatorios",
+                                                                 "Facilitar acompañamiento supervisado en UCI",
+                                                                 "Brindar escucha activa y apoyo emocional",
+                                                                 "Proporcionar material educativo impreso o digital",
+                                                                 "Coordinar reunión interdisciplinaria para dudas y consentimiento informado"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00004",
+                                 "etiqueta":  "Riesgo de infección",
+                                 "dominio":  "Dominio 11 – Seguridad / Protección",
+                                 "clase":  "Clase 1 – Infección",
+                                 "rc":  "presencia de dispositivos invasivos múltiples (TET, CVC, SNG, drenaje de PIC, sonda vesical)",
+                                 "ep":  null,
+                                 "noc":  {
+                                             "codigo":  "0702",
+                                             "resultado":  "Estado inmune",
+                                             "indicadores":  [
+                                                                 "070204 Función respiratoria",
+                                                                 "070207 Temperatura corporal"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6545",
+                                             "intervencion":  "Control de infecciones: intraoperatorio",
+                                             "actividades":  [
+                                                                 "Higiene de manos rigurosa",
+                                                                 "Revisar permeabilidad, adherencia y limpieza de dispositivos cada turno",
+                                                                 "Higiene bucal con clorhexidina 0.12 % c/8 h y cabecera 30°",
+                                                                 "Mantener circuitos cerrados en drenaje de PIC y bolsa colectora",
+                                                                 "Técnica estéril en curaciones y vías centrales",
+                                                                 "Administrar profilaxis antibiótica (ceftriaxona, vancomicina)"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00087",
+                                 "etiqueta":  "Riesgo de lesión por posicionamiento perioperatorio",
+                                 "dominio":  "Dominio 11 – Seguridad / Protección",
+                                 "clase":  "Clase 2 – Lesión física",
+                                 "rc":  "pérdida de movilidad y estado de inconsciencia durante el procedimiento quirúrgico",
+                                 "ep":  null,
+                                 "noc":  {
+                                             "codigo":  "1913",
+                                             "resultado":  "Severidad de la lesión física",
+                                             "indicadores":  [
+                                                                 "191301 Abrasiones cutáneas"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "2920",
+                                             "intervencion":  "Precauciones quirúrgicas",
+                                             "actividades":  [
+                                                                 "Verificar plan de posicionamiento neutro para craneotomía",
+                                                                 "Fijar extremidades con almohadillas acolchadas",
+                                                                 "Proteger prominencias óseas (codos, talones, sacro, escápulas)",
+                                                                 "Asegurar ubicación e integridad de dispositivos invasivos antes del traslado",
+                                                                 "Movilizar en bloque entre 3–4 personas",
+                                                                 "Registrar lesiones cutáneas preexistentes"
+                                                             ]
+                                         }
+                             }
+                         ],
+        "soapie":  {
+                       "S":  "Paciente sin verbalizaciones por inconsciencia (Glasgow 7). Madre refiere: «Estoy muy asustada, no quiero que le suceda nada… ayúdenlo, por favor».",
+                       "O":  "Glasgow 7/15, pupilas anisocóricas, FC 60 lpm, PA 135/100 mmHg, FR 12 rpm, T° 38.3 °C, SpO₂ 88 %. TET, CVC, SNG, SV y drenaje de PIC permeables. Palidez, equimosis frontotemporal, edema facial, diuresis 40–50 mL/h, movilidad ausente.",
+                       "A":  "00204 Perfusión periférica ineficaz; 00132 Dolor agudo; 00400 Ansiedad del cuidador principal; 00004 Riesgo de infección; 00087 Riesgo de lesión por posicionamiento perioperatorio.",
+                       "P":  "Mantener estabilidad hemodinámica y perfusión cerebral, minimizar dolor y evitar picos de PIC, disminuir ansiedad del cuidador, reducir riesgo de infección y prevenir lesiones por posicionamiento.",
+                       "I":  "Monitoreo de PIC, FC, PA y SpO₂ c/30 min; cabecera 30° neutra; fluidoterapia, manitol y analgesia prescrita; ambiente de baja estimulación; higiene oral con clorhexidina 0.12 % y aspiración aséptica; acolchado de prominencias óseas y traslado en bloque con 4 personas; educación y apoyo emocional a la madre.",
+                       "E":  "Signos vitales y PIC estables en márgenes preoperatorios, reducción de signos indirectos de dolor, madre más tranquila, dispositivos limpios sin infección y piel intacta al traslado a quirófano."
+                   },
+        "teorias":  [
+                        "Modelo de Sistemas de Betty Neuman",
+                        "Teoría del Déficit de Autocuidado de Dorothea Orem"
+                    ],
+        "nota_revision":  "Se corrigió el cruce entre Datos Objetivos y Subjetivos del documento original y se precisó Hb 7.3 g/dL como anemia severa."
+    },
+    {
+        "id":  "PAE-053",
+        "titulo":  "Litiasis vesicular – Colecistectomía laparoscópica (Colelap)",
+        "area":  "Cirugía",
+        "servicio":  "Hospitalización – Cirugía",
+        "etapa":  "Postoperatorio",
+        "paciente":  {
+                         "perfil":  "Paciente femenina adulta mayor de 68 años, ama de casa, grado de instrucción primaria, soltera",
+                         "diagnostico_medico":  "Litiasis vesicular (postoperada de colecistectomía laparoscópica)",
+                         "estancia":  "Hospital II-1 (anonimizado)"
+                     },
+        "situacion_problema":  "Adulta mayor de 68 años ingresa por emergencia con dolor abdominal intenso acompañado de náuseas y vómitos esporádicos. Ecografía abdominal confirma litiasis vesicular y es sometida a colecistectomía laparoscópica (colelap). En el postoperatorio se encuentra lúcida y orientada, con abdomen blando, depresible y doloroso en herida quirúrgica; refiere dificultad para dormir por el dolor y necesidad de ayuda para ir al baño.",
+        "valoracion":  {
+                           "datos_subjetivos":  [
+                                                    "«No puedo dormir por el dolor en mi abdomen.»",
+                                                    "«El dolor es constante y empeora cuando intento moverme o respirar profundamente.»",
+                                                    "Refiere necesitar ayuda para ir al baño debido al dolor."
+                                                ],
+                           "datos_objetivos":  [
+                                                   "Paciente femenina de 68 años, lúcida, orientada en tiempo, espacio y persona, regular estado general y nutricional.",
+                                                   "Abdomen blando, depresible, doloroso en región de herida quirúrgica (sin signos de infección).",
+                                                   "Cabeza y cuello móviles, pupilas normales, ventilación adecuada, piel y mucosas hidratadas."
+                                               ],
+                           "signos_vitales":  {
+                                                  "T":  "36.6 °C",
+                                                  "FC":  "70 lpm",
+                                                  "FR":  "20 rpm",
+                                                  "PA":  "110/80 mmHg",
+                                                  "SpO2":  "97 %"
+                                              },
+                           "laboratorio":  [
+
+                                           ]
+                       },
+        "tratamiento":  [
+                            "Cefazolina 2 g EV dosis única",
+                            "Metamizol 2 g EV c/8 h",
+                            "Tramadol 100 mg SC c/12 h",
+                            "Dimenhidrinato 50 mg EV dosis única",
+                            "Ácido tranexámico 1 g EV c/12 h"
+                        ],
+        "diagnosticos":  [
+                             {
+                                 "nanda":  "00132",
+                                 "etiqueta":  "Dolor agudo",
+                                 "dominio":  "Dominio 12 – Confort",
+                                 "clase":  "Clase 1 – Confort físico",
+                                 "rc":  "lesión por agente físico (colecistectomía laparoscópica)",
+                                 "ep":  "conducta expresiva de dolor y verbalización del mismo",
+                                 "noc":  {
+                                             "codigo":  "3016",
+                                             "resultado":  "Satisfacción del paciente/usuario: manejo del dolor",
+                                             "indicadores":  [
+                                                                 "013016 Dolor controlado"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "2210",
+                                             "intervencion":  "Administración de analgésicos",
+                                             "actividades":  [
+                                                                 "Comprobar órdenes médicas (fármaco, dosis, frecuencia)",
+                                                                 "Verificar respuesta previa a analgésicos",
+                                                                 "Mantener dosificación precisa 24 h",
+                                                                 "Evaluar eficacia periódicamente",
+                                                                 "Documentar respuesta y efectos adversos"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00198",
+                                 "etiqueta":  "Patrón de sueño alterado",
+                                 "dominio":  "Dominio 4 – Actividad / Reposo",
+                                 "clase":  "Clase 1 – Sueño / Reposo",
+                                 "rc":  "dolor agudo postoperatorio y ambiente hospitalario",
+                                 "ep":  "dificultad para iniciar el sueño y verbalización de descanso insuficiente",
+                                 "noc":  {
+                                             "codigo":  "0004",
+                                             "resultado":  "Sueño",
+                                             "indicadores":  [
+                                                                 "050004 Eficiencia de sueño"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1850",
+                                             "intervencion":  "Mejorar el sueño",
+                                             "actividades":  [
+                                                                 "Valorar patrón de sueño y circunstancias físicas",
+                                                                 "Ajustar ambiente (luz, ruido, temperatura)",
+                                                                 "Adecuar horario de medicamentos",
+                                                                 "Educar a paciente y familia sobre técnicas que favorezcan el sueño"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00085",
+                                 "etiqueta":  "Deterioro de la movilidad física",
+                                 "dominio":  "Dominio 4 – Actividad / Reposo",
+                                 "clase":  "Clase 2 – Actividad / Ejercicio",
+                                 "rc":  "dolor postcirugía colelap y debilidad",
+                                 "ep":  "dificultad para ir al baño y necesidad de asistencia en actividades básicas",
+                                 "noc":  {
+                                             "codigo":  "0300",
+                                             "resultado":  "Autocuidados: actividades de la vida diaria (AVD)",
+                                             "indicadores":  [
+                                                                 "080300 Ambulación"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "0221",
+                                             "intervencion":  "Terapia de ejercicios: ambulación",
+                                             "actividades":  [
+                                                                 "Ayudar a sentarse al borde de la cama",
+                                                                 "Asistir en deambulación inicial",
+                                                                 "Apoyar en traslados seguros",
+                                                                 "Enseñar postura correcta durante traslados"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00266",
+                                 "etiqueta":  "Riesgo de infección de la herida quirúrgica",
+                                 "dominio":  "Dominio 11 – Seguridad / Protección",
+                                 "clase":  "Clase 1 – Infección",
+                                 "rc":  "procedimientos invasivos / herida quirúrgica reciente",
+                                 "ep":  null,
+                                 "noc":  {
+                                             "codigo":  "1924",
+                                             "resultado":  "Control del riesgo: proceso infeccioso",
+                                             "indicadores":  [
+                                                                 "051924 Identifica signos y síntomas de infección",
+                                                                 "111924 Mantiene un entorno limpio"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6550",
+                                             "intervencion":  "Protección contra las infecciones",
+                                             "actividades":  [
+                                                                 "Observar signos locales y sistémicos de infección",
+                                                                 "Mantener asepsia rigurosa",
+                                                                 "Fomentar ingesta adecuada de líquidos",
+                                                                 "Notificar sospecha de infección al equipo correspondiente"
+                                                             ]
+                                         }
+                             }
+                         ],
+        "soapie":  {
+                       "S":  "«No puedo dormir por el dolor en mi abdomen»; refiere que empeora al moverse o respirar profundo y necesita ayuda para ir al baño.",
+                       "O":  "PA 110/80 mmHg, FC 70 lpm, FR 20 rpm, T° 36.6 °C, SpO₂ 97 %. Abdomen blando, depresible, doloroso en herida quirúrgica.",
+                       "A":  "Dolor agudo R/C lesión por agente físico (colelap) E/P conducta expresiva de dolor; patrón de sueño alterado; deterioro de movilidad física; riesgo de infección de herida quirúrgica.",
+                       "P":  "Disminuir dolor a EVA ≤ 3/10 en 48 h, lograr sueño nocturno ≥ 6 h en 3 días, realizar AVD con mínima asistencia en 72 h y mantener herida libre de infección.",
+                       "I":  "Administración de analgesia prescrita, compresas tibias y relajación, ambiente nocturno tranquilo, asistencia en movilización temprana y cuidados asépticos de la herida.",
+                       "E":  "Paciente reporta dolor leve (≤ 3/10), logra conciliar el sueño ≥ 6 h, realiza AVD con apoyo y herida quirúrgica permanece libre de signos de infección."
+                   },
+        "teorias":  [
+
+                    ],
+        "nota_revision":  "Anonimizado y conclusiones ajustadas a población adulta mayor (68 años)."
+    },
+    {
+        "id":  "PAE-054",
+        "titulo":  "Preoperatorio de fractura de clavícula derecha y herida infectada en rodilla",
+        "area":  "Cirugía",
+        "servicio":  "Hospitalización – Traumatología / Cirugía",
+        "etapa":  "Preoperatorio",
+        "paciente":  {
+                         "perfil":  "Paciente masculino de 27 años, 70 kg, principal sustento económico de su familia",
+                         "diagnostico_medico":  "Fractura desplazada de clavícula derecha + herida cortante profunda en rodilla derecha con compromiso óseo e infección localizada",
+                         "estancia":  "Hospital II-1 (anonimizado)"
+                     },
+        "situacion_problema":  "Paciente masculino de 27 años ingresa tras accidente de tránsito con dolor intenso en hombro derecho y rodilla derecha. Presenta deformidad e inflamación clavicular derecha con limitación funcional y herida cortante profunda en rodilla derecha con exposición ósea, tejido desvitalizado, eritema, calor y exudado purulento. Hemograma evidencia leucocitosis (17 900/mm³) y neutrofilia (88,1 %). Permanece en espera de intervención quirúrgica bajo antibioticoterapia EV.",
+        "valoracion":  {
+                           "datos_subjetivos":  [
+                                                    "Refiere dolor intenso en hombro y rodilla derecha (EVA 8/10) tras accidente.",
+                                                    "Manifiesta incapacidad para mover el brazo derecho y dificultad para caminar.",
+                                                    "Expresa preocupación por su salud, temor ante la cirugía y angustia por ser el sustento económico familiar.",
+                                                    "Refiere no haber ingerido sólidos desde el ingreso y sentirse fatigado."
+                                                ],
+                           "datos_objetivos":  [
+                                                   "Masculino, 27 años, 70 kg, consciente, alerta, orientado (LOTEP) y cooperador.",
+                                                   "Fractura desplazada de clavícula derecha con deformidad ósea y dolor a la palpación.",
+                                                   "Herida cortante profunda en rodilla derecha con compromiso óseo, eritema, calor local, edema y exudado purulento.",
+                                                   "Movilidad limitada, dependiente parcial para higiene y traslados; en reposo pendiente de cirugía."
+                                               ],
+                           "signos_vitales":  {
+                                                  "T":  "38.2 °C (fiebre)",
+                                                  "FC":  "86 lpm",
+                                                  "FR":  "20 rpm",
+                                                  "PA":  "110/70 mmHg",
+                                                  "SpO2":  "95 %"
+                                              },
+                           "laboratorio":  [
+                                               {
+                                                   "examen":  "Leucocitos",
+                                                   "valor":  "17 900/mm³",
+                                                   "referencia":  "4 000–11 000/mm³",
+                                                   "interpretacion":  "Leucocitosis marcada compatible con infección aguda"
+                                               },
+                                               {
+                                                   "examen":  "Neutrófilos",
+                                                   "valor":  "88.1 %",
+                                                   "referencia":  "40–75 %",
+                                                   "interpretacion":  "Neutrofilia significativa, infección bacteriana aguda"
+                                               },
+                                               {
+                                                   "examen":  "Glucosa",
+                                                   "valor":  "Elevada (sin dato exacto)",
+                                                   "referencia":  "70–110 mg/dL",
+                                                   "interpretacion":  "Hiperglucemia transitoria probable por estrés traumático"
+                                               }
+                                           ]
+                       },
+        "tratamiento":  [
+                            "Ceftriaxona 1 g EV c/12 h",
+                            "Clindamicina 600 mg EV c/8 h",
+                            "Ketorolaco 30 mg EV c/8 h",
+                            "Metamizol 1 g EV c/8 h",
+                            "Tramadol 50 mg EV SOS",
+                            "Dimenhidrinato 50 mg EV SOS",
+                            "Hidratación parenteral (solución salina / glucosada)",
+                            "Curaciones locales en rodilla 1–2 veces/día"
+                        ],
+        "diagnosticos":  [
+                             {
+                                 "nanda":  "00132",
+                                 "etiqueta":  "Dolor agudo",
+                                 "dominio":  "Dominio 12 – Confort",
+                                 "clase":  "Clase 1 – Confort físico",
+                                 "rc":  "lesión traumática en clavícula y rodilla",
+                                 "ep":  "verbalización de dolor (EVA 8/10), limitación para movilizarse, expresión facial de incomodidad",
+                                 "noc":  {
+                                             "codigo":  "2102",
+                                             "resultado":  "Nivel de dolor",
+                                             "indicadores":  [
+                                                                 "210201 Informe del dolor",
+                                                                 "210202 Señales no verbales de dolor",
+                                                                 "210203 Respuesta fisiológica al dolor"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1410",
+                                             "intervencion":  "Manejo del dolor agudo",
+                                             "actividades":  [
+                                                                 "Valorar EVA cada 4 h",
+                                                                 "Administrar analgésicos prescritos (ketorolaco, metamizol, tramadol)",
+                                                                 "Reevaluar eficacia 30–60 min postdosis",
+                                                                 "Enseñar técnicas no farmacológicas",
+                                                                 "Educar sobre el procedimiento quirúrgico"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00044",
+                                 "etiqueta":  "Integridad tisular deteriorada",
+                                 "dominio":  "Dominio 11 – Seguridad / Protección",
+                                 "clase":  "Clase 2 – Lesión física",
+                                 "rc":  "herida traumática con compromiso óseo e infección activa",
+                                 "ep":  "exudado purulento, inflamación localizada, alteración de continuidad del tejido",
+                                 "noc":  {
+                                             "codigo":  "1104",
+                                             "resultado":  "Regeneración ósea",
+                                             "indicadores":  [
+                                                                 "110404 Osificación, consolidación y remodelación",
+                                                                 "110405 Circulación periférica intacta",
+                                                                 "110407 Dolor",
+                                                                 "110411 Infección ósea"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "3670",
+                                             "intervencion":  "Cuidados de las heridas: protección",
+                                             "actividades":  [
+                                                                 "Valorar profundidad, bordes y exudado",
+                                                                 "Curación húmeda aséptica con solución salina estéril",
+                                                                 "Apósitos estériles no adherentes",
+                                                                 "Vigilar signos sistémicos de infección",
+                                                                 "Notificar empeoramiento al equipo médico"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00085",
+                                 "etiqueta":  "Movilidad física deteriorada",
+                                 "dominio":  "Dominio 4 – Actividad / Reposo",
+                                 "clase":  "Clase 2 – Movilidad",
+                                 "rc":  "dolor musculoesquelético y trauma ortopédico",
+                                 "ep":  "dificultad para deambular y movilizar extremidades, dependencia parcial para higiene",
+                                 "noc":  {
+                                             "codigo":  "0208",
+                                             "resultado":  "Movilidad",
+                                             "indicadores":  [
+                                                                 "020801 Mantenimiento del equilibrio",
+                                                                 "020816 Fuerza de pierna derecha",
+                                                                 "020817 Fuerza de pierna izquierda"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1806",
+                                             "intervencion":  "Ayuda con el autocuidado: transferencia",
+                                             "actividades":  [
+                                                                 "Evaluar capacidad funcional para transferencias",
+                                                                 "Asistencia física con ergonomía adecuada",
+                                                                 "Instruir sobre movilidad segura y uso de apoyos",
+                                                                 "Reforzar pedir ayuda antes de movilizarse"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00400",
+                                 "etiqueta":  "Ansiedad",
+                                 "dominio":  "Dominio 9 – Afrontamiento / Tolerancia al estrés",
+                                 "clase":  "Clase 2 – Respuestas de afrontamiento",
+                                 "rc":  "cambio en el estado de salud, hospitalización y cirugía próxima",
+                                 "ep":  "expresión verbal de preocupación, temor al procedimiento, inquietud e inseguridad",
+                                 "noc":  {
+                                             "codigo":  "1211",
+                                             "resultado":  "Nivel de ansiedad",
+                                             "indicadores":  [
+                                                                 "121101 Inquietud",
+                                                                 "121104 Angustia"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "2930",
+                                             "intervencion":  "Preparación quirúrgica",
+                                             "actividades":  [
+                                                                 "Explicar procedimiento, riesgos y cuidados postoperatorios",
+                                                                 "Brindar ambiente tranquilo",
+                                                                 "Fomentar expresión de temores y dudas",
+                                                                 "Enseñar respiración diafragmática",
+                                                                 "Verificar protocolos preoperatorios"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00397",
+                                 "etiqueta":  "Autogestión de la fatiga ineficaz",
+                                 "dominio":  "Dominio 1 – Promoción de la salud",
+                                 "clase":  "Clase 2 – Gestión de la salud",
+                                 "rc":  "dolor persistente y disminución de energía postraumática",
+                                 "ep":  "fatiga referida, reducción de actividad habitual, dificultad para cuidados básicos",
+                                 "noc":  {
+                                             "codigo":  "0007",
+                                             "resultado":  "Nivel de fatiga",
+                                             "indicadores":  [
+                                                                 "000729 Energía insuficiente",
+                                                                 "000734 Debilidad"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "0180",
+                                             "intervencion":  "Manejo de la energía",
+                                             "actividades":  [
+                                                                 "Evaluar energía e impacto del dolor",
+                                                                 "Alternar actividades básicas con reposo",
+                                                                 "Fomentar delegación de tareas no prioritarias",
+                                                                 "Promover técnicas de respiración y descanso activo"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00004",
+                                 "etiqueta":  "Riesgo de infección",
+                                 "dominio":  "Dominio 11 – Seguridad / Protección",
+                                 "clase":  "Clase 1 – Infección",
+                                 "rc":  "solución de continuidad de la piel, herida contaminada, leucocitosis y neutrofilia",
+                                 "ep":  null,
+                                 "noc":  {
+                                             "codigo":  "0702",
+                                             "resultado":  "Estado inmune",
+                                             "indicadores":  [
+                                                                 "070207 Temperatura corporal",
+                                                                 "070223 Resistencia a las infecciones"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6550",
+                                             "intervencion":  "Protección contra las infecciones",
+                                             "actividades":  [
+                                                                 "Lavado de manos riguroso",
+                                                                 "Técnica aséptica en heridas y dispositivos",
+                                                                 "Vigilar signos de infección local/sistémica",
+                                                                 "Controlar temperatura cada 4–6 h",
+                                                                 "Educar a paciente y familia en higiene"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00303",
+                                 "etiqueta":  "Riesgo de caídas en adultos",
+                                 "dominio":  "Dominio 11 – Seguridad / Protección",
+                                 "clase":  "Clase 2 – Lesión física",
+                                 "rc":  "deterioro de movilidad física, dolor, inestabilidad postural y alteración de marcha",
+                                 "ep":  null,
+                                 "noc":  {
+                                             "codigo":  "1909",
+                                             "resultado":  "Conducta de prevención de caídas",
+                                             "indicadores":  [
+                                                                 "190923 Pide ayuda"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6490",
+                                             "intervencion":  "Prevención de caídas",
+                                             "actividades":  [
+                                                                 "Evaluar riesgo con escala validada (Morse/STRATIFY)",
+                                                                 "Barandas elevadas, cama baja y timbre al alcance",
+                                                                 "Entorno despejado e iluminado",
+                                                                 "Supervisión activa en traslados e higiene"
+                                                             ]
+                                         }
+                             }
+                         ],
+        "soapie":  {
+                       "S":  "Masculino de 27 años refiere dolor punzante persistente en hombro y rodilla derecha (EVA 8/10), fatiga, temor a la cirugía y preocupación por su apariencia y recuperación.",
+                       "O":  "Consciente, alerta y orientado. Herida en rodilla con bordes inflamados y secreción purulenta; marcha limitada. Durante el turno: T° 36.8 °C, FC 88 lpm, FR 20 rpm, PA 110/70 mmHg, SpO₂ 96 %. Sin caídas ni incidentes.",
+                       "A":  "Dolor agudo, integridad tisular deteriorada, movilidad física deteriorada, ansiedad, autogestión de la fatiga ineficaz, riesgo de infección y riesgo de caídas en adultos.",
+                       "P":  "Controlar dolor, proteger herida, facilitar movilidad segura, reducir ansiedad, conservar energía y prevenir infecciones y caídas.",
+                       "I":  "Analgesia prescrita, curación estéril de rodilla, asistencia ergonómica en higiene, educación prequirúrgica, alternancia actividad-reposo, bioseguridad y entorno seguro con timbre.",
+                       "E":  "Dolor reducido a EVA 3–4/10, herida con menor eritema sin progresión infecciosa, signos vitales estables, menor ansiedad y sin caídas durante el turno."
+                   },
+        "teorias":  [
+                        "Teoría del Confort de Katharine Kolcaba",
+                        "Teoría del Déficit de Autocuidado de Dorothea Orem"
+                    ],
+        "nota_revision":  "Anonimizado y se corrigió la lectura de 38.2 °C como fiebre."
+    },
+    {
+        "id":  "PAE-055",
+        "titulo":  "Postoperatorio de mastectomía radical derecha por carcinoma ductal invasivo",
+        "area":  "Cirugía",
+        "servicio":  "Hospitalización – Ginecología / Cirugía",
+        "etapa":  "Postoperatorio",
+        "paciente":  {
+                         "perfil":  "Paciente femenina de 51 años, sin antecedentes patológicos crónicos ni cáncer familiar, sin alergias",
+                         "diagnostico_medico":  "Carcinoma ductal invasivo de mama derecha – postoperada de mastectomía radical derecha",
+                         "estancia":  "Hospitalización – Ginecología / Cirugía (anonimizado)"
+                     },
+        "situacion_problema":  "Paciente femenina de 51 años sometida a mastectomía radical derecha bajo anestesia general (aprox. 1 h 20 min) sin complicaciones intraoperatorias, quedando con vendaje compresivo estéril y drenaje Hemovac axilar derecho (20 mL inicial; 40–50 mL/24 h serosanguinolento). Presenta dolor torácico moderado (EVA 6/10 → 4/10), limitación para mover el brazo derecho, temor a tocar la herida, verbalización «Me siento incompleta», falta de apetito, dificultad para dormir y sin deposición en el primer día postoperatorio.",
+        "valoracion":  {
+                           "datos_subjetivos":  [
+                                                    "«Estoy nerviosa», «tengo miedo de perder mi mama» (preoperatorio).",
+                                                    "«Me siento incompleta» (afectación de autoimagen y feminidad).",
+                                                    "«No tengo ganas de comer, se me cierra el estómago», «no quiero tocarme la herida, me da miedo».",
+                                                    "«Me cuesta dormir, me duele cuando me muevo».",
+                                                    "Refiere náuseas leves, boca seca, limitación del brazo derecho y ausencia de deposiciones en el primer día."
+                                                ],
+                           "datos_objetivos":  [
+                                                   "Femenina de 51 años, alerta, orientada y cooperativa (somnolienta en posoperatorio inmediato).",
+                                                   "Vendaje compresivo estéril en tórax derecho, herida limpia y seca sin signos de infección.",
+                                                   "Drenaje Hemovac axilar derecho permeable: 20 mL inicial → 40–50 mL/24 h serosanguinolento.",
+                                                   "EVA 6/10 en postoperatorio inmediato → 4/10 al segundo día.",
+                                                   "Ingesta hídrica 1500 mL/24 h y diuresis 1300 mL/24 h (ámbar clara, sin disuria)."
+                                               ],
+                           "signos_vitales":  {
+                                                  "T":  "36.5–36.7 °C",
+                                                  "FC":  "80–84 lpm",
+                                                  "FR":  "18 rpm",
+                                                  "PA":  "118/80 → 120/80 → 118/78 mmHg",
+                                                  "SpO2":  "98 %"
+                                              },
+                           "laboratorio":  [
+                                               {
+                                                   "examen":  "WBC (Leucocitos)",
+                                                   "valor":  "9.06 ×10³/μL",
+                                                   "referencia":  "4.0–10.0",
+                                                   "interpretacion":  "Límite alto-normal, respuesta inflamatoria posquirúrgica"
+                                               },
+                                               {
+                                                   "examen":  "Hemoglobina (HGB)",
+                                                   "valor":  "11.3 g/dL",
+                                                   "referencia":  "12.0–15.0",
+                                                   "interpretacion":  "Anemia leve"
+                                               },
+                                               {
+                                                   "examen":  "Hematocrito (HCT)",
+                                                   "valor":  "34.2 %",
+                                                   "referencia":  "36.0–47.0",
+                                                   "interpretacion":  "Disminuido, acompaña anemia leve"
+                                               },
+                                               {
+                                                   "examen":  "VCM / MCH",
+                                                   "valor":  "76.9 fL / 25.5 pg",
+                                                   "referencia":  "82–95 / 27–32",
+                                                   "interpretacion":  "Anemia microcítica con hipocromía leve"
+                                               },
+                                               {
+                                                   "examen":  "Plaquetas",
+                                                   "valor":  "229 ×10³/μL",
+                                                   "referencia":  "150–450",
+                                                   "interpretacion":  "Normal"
+                                               },
+                                               {
+                                                   "examen":  "Neutrófilos absolutos",
+                                                   "valor":  "6.66 ×10³/μL",
+                                                   "referencia":  "1.2–3.5",
+                                                   "interpretacion":  "Elevado, respuesta inflamatoria aguda"
+                                               },
+                                               {
+                                                   "examen":  "Coagulación / Sangría",
+                                                   "valor":  "5.00 min / 2.00 min",
+                                                   "referencia":  "3–14 / 1–4",
+                                                   "interpretacion":  "Normales"
+                                               }
+                                           ]
+                       },
+        "tratamiento":  [
+                            "NaCl 0.9 % 1000 cc EV a 30 gts/min (02 frascos)",
+                            "Cefazolina 1 g EV c/8 h (03 dosis)",
+                            "Metamizol sódico 1 g EV c/8 h (03 dosis)",
+                            "Tramadol 100 mg SC según dolor intenso (01 dosis)",
+                            "NaCl 0.9 % 200 cc + Hierro sacarato 2 ampollas EV lento dosis única",
+                            "Control de gasto de dren Hemovac 2 veces/día y CFV periódico"
+                        ],
+        "diagnosticos":  [
+                             {
+                                 "nanda":  "00132",
+                                 "etiqueta":  "Dolor agudo",
+                                 "dominio":  "Dominio 12 – Confort",
+                                 "clase":  "Clase 1 – Confort físico",
+                                 "rc":  "agentes lesivos físicos (mastectomía radical derecha)",
+                                 "ep":  "EVA 6/10 inmediato / 4/10 segundo día, limitación del brazo derecho, insomnio y postura rígida",
+                                 "noc":  {
+                                             "codigo":  "2102",
+                                             "resultado":  "Nivel del dolor",
+                                             "indicadores":  [
+                                                                 "210201 Intensidad del dolor referido",
+                                                                 "210208 Inquietud",
+                                                                 "210206 Expresiones faciales de dolor"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1410",
+                                             "intervencion":  "Manejo del dolor: agudo",
+                                             "actividades":  [
+                                                                 "Valorar EVA cada 4 h",
+                                                                 "Administrar metamizol EV c/8 h y tramadol SC de rescate",
+                                                                 "Posición semi-Fowler con brazo derecho elevado en almohada",
+                                                                 "Respiración profunda y relajación progresiva"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00497",
+                                 "etiqueta":  "Imagen corporal alterada",
+                                 "dominio":  "Dominio 6 – Autopercepción",
+                                 "clase":  "Clase 3 – Imagen corporal",
+                                 "rc":  "cambio en la estructura corporal (extirpación mamaria derecha)",
+                                 "ep":  "«me siento incompleta», temor a tocar la herida, conducta de evitación",
+                                 "noc":  {
+                                             "codigo":  "1200",
+                                             "resultado":  "Imagen corporal",
+                                             "indicadores":  [
+                                                                 "120019 Actitud ante la descripción de los cambios en el cuerpo",
+                                                                 "120020 Actitud hacia la parte del cuerpo afectada"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "5220",
+                                             "intervencion":  "Mejora de la imagen corporal",
+                                             "actividades":  [
+                                                                 "Fomentar verbalización de sentimientos sin juicio",
+                                                                 "Brindar información objetiva sobre cirugía y curaciones",
+                                                                 "Estimular visualización gradual según disposición",
+                                                                 "Remitir a consejería psicológica si es necesario"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00337",
+                                 "etiqueta":  "Patrón de sueño ineficaz",
+                                 "dominio":  "Dominio 4 – Actividad / Reposo",
+                                 "clase":  "Clase 1 – Sueño / Descanso",
+                                 "rc":  "dolor postoperatorio y posición supina prolongada",
+                                 "ep":  "dificultad para dormir, somnolencia diurna, insomnio primera noche",
+                                 "noc":  {
+                                             "codigo":  "0004",
+                                             "resultado":  "Sueño",
+                                             "indicadores":  [
+                                                                 "000403 Patrón de sueño",
+                                                                 "000404 Calidad del sueño",
+                                                                 "000405 Eficacia del sueño"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1850",
+                                             "intervencion":  "Mejora del sueño",
+                                             "actividades":  [
+                                                                 "Reducir ruido, luz e interrupciones nocturnas",
+                                                                 "Ajustar horarios de medicamentos",
+                                                                 "Posición semi-Fowler confortable",
+                                                                 "Valorar y tratar el dolor antes de dormir"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00343",
+                                 "etiqueta":  "Ingesta nutricional inadecuada",
+                                 "dominio":  "Dominio 2 – Nutrición",
+                                 "clase":  "Clase 1 – Ingestión",
+                                 "rc":  "náuseas leves y ansiedad postoperatoria",
+                                 "ep":  "falta de apetito, menor ingesta, plenitud gástrica, boca seca y sin deposición día 1",
+                                 "noc":  {
+                                             "codigo":  "1008",
+                                             "resultado":  "Estado nutricional: ingestión alimentaria y de líquidos",
+                                             "indicadores":  [
+                                                                 "100807 Ingesta oral de alimentos",
+                                                                 "100809 Ingesta oral de líquidos"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1100",
+                                             "intervencion":  "Manejo de la nutrición",
+                                             "actividades":  [
+                                                                 "Dieta líquida/blanda progresiva fraccionada",
+                                                                 "Líquidos orales frecuentes",
+                                                                 "Higiene oral antes y después de comidas",
+                                                                 "Educación sobre dieta para cicatrización"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00004",
+                                 "etiqueta":  "Riesgo de infección",
+                                 "dominio":  "Dominio 11 – Seguridad / Protección",
+                                 "clase":  "Clase 1 – Infección",
+                                 "rc":  "herida quirúrgica reciente, drenaje Hemovac axilar y Hb 11.3 g/dL",
+                                 "ep":  null,
+                                 "noc":  {
+                                             "codigo":  "0702",
+                                             "resultado":  "Estado inmune",
+                                             "indicadores":  [
+                                                                 "070207 Temperatura corporal"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6550",
+                                             "intervencion":  "Protección contra las infecciones",
+                                             "actividades":  [
+                                                                 "Observar signos locales y sistémicos de infección",
+                                                                 "Curación diaria estéril",
+                                                                 "Verificar permeabilidad y volumen del Hemovac",
+                                                                 "Control térmico cada 4–6 h",
+                                                                 "Educar higiene de manos"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00324",
+                                 "etiqueta":  "Riesgo de movilidad física deteriorada",
+                                 "dominio":  "Dominio 4 – Actividad / Reposo",
+                                 "clase":  "Clase 2 – Actividad / Ejercicio",
+                                 "rc":  "dolor en región operada, temor a mover el brazo derecho, drenaje y postura rígida",
+                                 "ep":  null,
+                                 "noc":  {
+                                             "codigo":  "0200",
+                                             "resultado":  "Ambular",
+                                             "indicadores":  [
+                                                                 "020019 Camina con marcha eficaz",
+                                                                 "020030 Anda por la habitación"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "0221",
+                                             "intervencion":  "Terapia de ejercicios: ambulación",
+                                             "actividades":  [
+                                                                 "Cambios de posición c/2 h",
+                                                                 "Ejercicios activos de dedos y muñeca desde el día 1",
+                                                                 "Deambulación precoz supervisada",
+                                                                 "Elevación progresiva del brazo según tolerancia"
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "nanda":  "00480",
+                                 "etiqueta":  "Riesgo de autoestima inadecuada crónica",
+                                 "dominio":  "Dominio 6 – Autopercepción",
+                                 "clase":  "Clase 2 – Autoestima",
+                                 "rc":  "alteración visible de la imagen corporal (mastectomía), percepción de pérdida de feminidad",
+                                 "ep":  null,
+                                 "noc":  {
+                                             "codigo":  "1205",
+                                             "resultado":  "Autoestima",
+                                             "indicadores":  [
+                                                                 "120501 Expresión de autoaceptación",
+                                                                 "120519 Sentimientos de autoestima"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "5400",
+                                             "intervencion":  "Mejora de la autoestima",
+                                             "actividades":  [
+                                                                 "Escucha empática y validación emocional",
+                                                                 "Reforzar fortalezas personales y logros",
+                                                                 "Facilitar grupos de apoyo postmastectomía",
+                                                                 "Promover autocuidado desde el día 1",
+                                                                 "Coordinar psicología especializada si procede"
+                                                             ]
+                                         }
+                             }
+                         ],
+        "soapie":  {
+                       "S":  "«Me siento incompleta», «no tengo ganas de comer, se me cierra el estómago», «no quiero tocarme la herida, me da miedo», «me cuesta dormir, me duele cuando me muevo».",
+                       "O":  "EVA 6/10 → 4/10; Hemovac permeable con 40–50 mL/24 h serosanguinolento; herida limpia y seca; T° 36.6–36.7 °C, PA 118/80 mmHg, FC 82–84 lpm, FR 18 rpm, SpO₂ 98 %.",
+                       "A":  "Dolor agudo, imagen corporal alterada, patrón de sueño ineficaz, ingesta nutricional inadecuada, riesgo de infección, riesgo de movilidad física deteriorada y riesgo de autoestima inadecuada crónica.",
+                       "P":  "Disminuir dolor, mejorar aceptación corporal, restablecer sueño y alimentación, prevenir infección, favorecer movilidad del brazo derecho y fortalecer autoestima.",
+                       "I":  "Analgesia prescrita, posición semi-Fowler, apoyo emocional sin juicio, reducción de estímulos nocturnos, dieta ligera fraccionada, curación estéril, vigilancia de Hemovac y ejercicios progresivos del brazo derecho.",
+                       "E":  "Dolor disminuyó a EVA 2–3/10, afebril con herida seca, mejor tolerancia oral, mejor descanso nocturno, recuperación progresiva del brazo derecho y actitud más positiva frente a su imagen corporal."
+                   },
+        "teorias":  [
+                        "Teoría del Déficit de Autocuidado de Dorothea Orem",
+                        "Modelo de Adaptación de Callista Roy"
+                    ],
+        "nota_revision":  "Anonimizado."
     }
 ]
