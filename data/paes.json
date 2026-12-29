@@ -7540,5 +7540,400 @@
         ]
       }
     ]
+  },
+  {
+    "id": "PAE-033",
+    "titulo": "PAE en escolar con crisis asm?tica moderada a severa y probable neumon?a",
+    "patologia": "Crisis asm?tica aguda / dificultad respiratoria aguda y probable neumon?a en estudio",
+    "area": "Pediatr?a",
+    "paciente": "Paciente escolar masculino de 6 a?os (caso anonimizado)",
+    "resumen": "Escolar de 6 a?os con antecedente de rinitis al?rgica al polvo y desnutrici?n leve, referido por dificultad respiratoria de 4 d?as de evoluci?n, fiebre previa de hasta 39 ?C, tos productiva, tiraje intercostal y subcostal, uso de m?sculos accesorios y crepitantes finos bilaterales. Manejo con oxigenoterapia por c?nula binasal, nebulizaciones con salbutamol y budesonida, hidrocortisona IV, antipir?ticos y antibi?ticos de amplio espectro.",
+    "signosVitales": "T? 37.0 ?C ? FC 105 lpm ? FR 24 rpm (previa hasta 38 rpm) ? SpO? 97 % (con O?) ? PA 66/44 mmHg",
+    "diagnosticosMedicos": [
+      "Crisis asm?tica moderada a severa",
+      "Probable neumon?a bacteriana o viral en estudio",
+      "Desnutrici?n leve",
+      "Rinitis al?rgica cr?nica (antecedente)"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00032",
+        "diagnostico": "Patr?n respiratorio ineficaz",
+        "dominio": "Dominio 4: Actividad/reposo",
+        "clase": "Clase 4: Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "relacionadoCon": "Obstrucci?n de las v?as a?reas por hiperreactividad bronquial secundaria a est?mulo al?rgico (polvo), broncoconstricci?n, aumento de secreciones mucosas e inflamaci?n de la mucosa bronquial",
+        "evidenciadoPor": "Tirajes intercostales y subcostales, uso de m?sculos accesorios y frecuencia respiratoria elevada (38 rpm previa)",
+        "noc": [
+          {
+            "codigo": "0410",
+            "resultado": "Funci?n respiratoria: permeabilidad de las v?as respiratorias",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase E: Cardiopulmonar",
+            "indicadores": [
+              "041004 Frecuencia respiratoria",
+              "041005 Ritmo respiratorio",
+              "041018 Uso de m?sculos accesorios"
+            ],
+            "escala": "FR: 2 ? 4 ? Ritmo: 2 ? 4 ? M?sculos accesorios: 2 ? 5"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3390",
+            "intervencion": "Ayuda a la ventilaci?n",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase K: Manejo respiratorio",
+            "actividades": [
+              "Valorar patr?n respiratorio y signos de dificultad cada 2 horas.",
+              "Colocar al paciente en posici?n semi-Fowler o Fowler alta para facilitar la expansi?n pulmonar.",
+              "Supervisar y asegurar el correcto funcionamiento de la oxigenoterapia por c?nula binasal.",
+              "Administrar nebulizaciones con salbutamol y budesonida seg?n prescripci?n m?dica.",
+              "Controlar saturaci?n de ox?geno antes y despu?s de cada intervenci?n respiratoria.",
+              "Minimizar est?mulos ambientales que aumenten el estr?s o la ansiedad."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "diagnostico": "Ingesta nutricional inadecuada",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 1: Ingesti?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "Aumento del requerimiento metab?lico por proceso inflamatorio respiratorio agudo, asociado a hiporexia y reducci?n del apetito",
+        "evidenciadoPor": "Diagn?stico m?dico de desnutrici?n leve, rechazo a s?lidos y l?quidos y mucosas ligeramente secas",
+        "noc": [
+          {
+            "codigo": "1004",
+            "resultado": "Estado nutricional",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase K: Digesti?n y nutrici?n",
+            "indicadores": [
+              "100401 Ingesta de nutrientes",
+              "100402 Ingesta de alimentos",
+              "100408 Ingesta de l?quidos"
+            ],
+            "escala": "Nutrientes: 2 ? 4 ? L?quidos: 2 ? 4"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "intervencion": "Manejo de la nutrici?n",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase D: Apoyo nutricional",
+            "actividades": [
+              "Evaluar patr?n alimentario, preferencias diet?ticas y tolerancia a la v?a oral.",
+              "Registrar tipo, cantidad y frecuencia de alimentos y l?quidos ingeridos en cada turno.",
+              "Coordinar con nutrici?n una dieta hipercal?rica, fraccionada y adaptada a su edad.",
+              "Administrar la alimentaci?n en un entorno tranquilo con acompa?amiento materno.",
+              "Educar a la madre sobre la importancia del aporte cal?rico e h?drico durante la enfermedad."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00380",
+        "diagnostico": "Deterioro del confort f?sico",
+        "dominio": "Dominio 12: Confort",
+        "clase": "Clase 1: Confort f?sico",
+        "prioridad": "Media",
+        "relacionadoCon": "Disnea persistente secundaria a broncoconstricci?n y edema bronquial, aislamiento hospitalario, estr?s e interrupci?n del descanso",
+        "evidenciadoPor": "Irritabilidad constante, dificultad para dormir, necesidad de posici?n ant?lgica y ox?geno suplementario",
+        "noc": [
+          {
+            "codigo": "1212",
+            "resultado": "Nivel de estr?s",
+            "dominio": "Dominio III: Salud psicosocial",
+            "clase": "Clase M: Bienestar psicol?gico",
+            "indicadores": [
+              "121220 Irritabilidad"
+            ],
+            "escala": "1 (Grave) a 5 (Ninguno)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6482",
+            "intervencion": "Manejo del confort",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase E: Favorecimiento del confort f?sico",
+            "actividades": [
+              "Evaluar verbal y no verbalmente el nivel de malestar f?sico y emocional en cada turno.",
+              "Mantener al paciente en posici?n semi-Fowler con soporte lumbar y sin restricci?n tor?cica.",
+              "Proporcionar un ambiente calmado controlando ruido, iluminaci?n y temperatura.",
+              "Permitir la permanencia continua de la madre o familiar significativo.",
+              "Aplicar t?cnicas no farmacol?gicas de relajaci?n (cuentos, juguetes o m?sica suave).",
+              "Coordinar administraci?n de analg?sicos o sedantes suaves si el malestar impide el descanso."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00097",
+        "diagnostico": "Disminuci?n del compromiso de actividad recreativa",
+        "dominio": "Dominio 1: Promoci?n de la salud",
+        "clase": "Clase 1: Toma de conciencia de la salud",
+        "prioridad": "Baja",
+        "relacionadoCon": "Limitaci?n f?sica derivada de disnea, fatiga por esfuerzo m?nimo y hospitalizaci?n prolongada",
+        "evidenciadoPor": "Fatiga con m?nimas actividades, irritabilidad, rechazo a juegos y aislamiento en cama",
+        "noc": [
+          {
+            "codigo": "1501",
+            "resultado": "Desempe?o del rol",
+            "dominio": "Dominio III: Salud psicosocial",
+            "clase": "Clase P: Interacci?n social",
+            "indicadores": [
+              "150125 Cumple las expectativas de su rol",
+              "150134 Se muestra c?modo con los cambios de rol"
+            ],
+            "escala": "1 (Nunca demostrado) a 5 (Siempre demostrado)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4310",
+            "intervencion": "Terapia de actividad",
+            "dominio": "Dominio 3: Conductual",
+            "clase": "Clase O: Terapia conductual",
+            "actividades": [
+              "Evaluar capacidades f?sicas y nivel de fatiga antes de iniciar actividades recreativas.",
+              "Ofrecer juegos tranquilos y no competitivos (rompecabezas, cuentos, bloques).",
+              "Coordinar autorizaci?n para sentar al ni?o fuera de cama en posici?n semi-Fowler seg?n tolerancia.",
+              "Estimular la participaci?n materna en juegos simples (cantar, pintar o leer).",
+              "Registrar la respuesta a cada sesi?n (?nimo, duraci?n, tolerancia f?sica).",
+              "Fomentar ejercicios de respiraci?n guiada y soplo suave con burbujas."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00337",
+        "diagnostico": "Patr?n de sue?o ineficaz",
+        "dominio": "Dominio 4: Actividad/reposo",
+        "clase": "Clase 1: Sue?o/reposo",
+        "prioridad": "Media",
+        "relacionadoCon": "Dificultad respiratoria nocturna, ambiente hospitalario perturbador y ansiedad por hospitalizaci?n",
+        "evidenciadoPor": "Reporte de sue?o interrumpido, irritabilidad matutina y llanto nocturno frecuente",
+        "noc": [
+          {
+            "codigo": "0004",
+            "resultado": "Sue?o",
+            "dominio": "Dominio I: Salud funcional",
+            "clase": "Clase A: Mantenimiento de la energ?a",
+            "indicadores": [
+              "000403 Patr?n de sue?o",
+              "000404 Calidad del sue?o"
+            ],
+            "escala": "Horas: 2 ? 4 ? Continuidad: 2 ? 4 ? Calidad: 2 ? 4"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1850",
+            "intervencion": "Mejora del sue?o",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase F: Facilitaci?n del autocuidado",
+            "actividades": [
+              "Valorar patrones de sue?o previos y actuales identificando factores disruptores.",
+              "Controlar el ambiente: disminuir ruido, bajar iluminaci?n desde las 20:00 h y mantener temperatura templada.",
+              "Realizar rutinas relajantes antes de dormir (cuentos o m?sica suave).",
+              "Organizar medicaci?n y controles evitando interrumpir el descanso salvo urgencia.",
+              "Permitir compa??a materna para brindar seguridad emocional y registrar horas efectivas de sue?o."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00293",
+        "diagnostico": "Disposici?n para mejorar la autogesti?n de la salud",
+        "dominio": "Dominio 1: Promoci?n de la salud",
+        "clase": "Clase 2: Gesti?n de la salud",
+        "prioridad": "Baja",
+        "relacionadoCon": "",
+        "evidenciadoPor": "Manifestaciones de inter?s en aprender sobre el manejo del asma y participaci?n activa durante la hospitalizaci?n",
+        "noc": [
+          {
+            "codigo": "2202",
+            "resultado": "Preparaci?n del cuidador familiar domiciliario",
+            "dominio": "Dominio VI: Salud familiar",
+            "clase": "Clase W: Desempe?o del cuidador familiar",
+            "indicadores": [
+              "220224 Muestra una actitud positiva hacia la persona receptora de los cuidados",
+              "220225 Aprende sobre el papel de cuidador"
+            ],
+            "escala": "1 (Nunca demostrado) a 5 (Siempre demostrado)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5618",
+            "intervencion": "Ense?anza: procedimientos o tratamientos",
+            "dominio": "Dominio 3: Conductual",
+            "clase": "Clase S: Educaci?n para la salud",
+            "actividades": [
+              "Evaluar conocimientos previos de la madre sobre asma, signos de alarma y manejo domiciliario.",
+              "Explicar en lenguaje sencillo signos de alerta (disnea, tirajes, sibilancias).",
+              "Demostrar la t?cnica correcta de uso de inhaladores o nebulizadores con devoluci?n pr?ctica.",
+              "Entregar material educativo ilustrado sobre prevenci?n de crisis en el hogar.",
+              "Orientar sobre control ambiental (evitar polvo, humo, ?caros y ventilar el hogar).",
+              "Verificar comprensi?n mediante preguntas dirigidas."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00270",
+        "diagnostico": "Din?mica de alimentaci?n del preescolar y escolar ineficaz",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 1: Ingesti?n",
+        "prioridad": "Media",
+        "relacionadoCon": "Dificultad del cuidador para estimular ingesta en contexto agudo y falta de estrategias para alimentaci?n fraccionada",
+        "evidenciadoPor": "Rechazo a s?lidos y l?quidos, acompa?amiento inefectivo durante las comidas y disminuci?n de peso",
+        "noc": [
+          {
+            "codigo": "0303",
+            "resultado": "Conducta de autocuidado: comer",
+            "dominio": "Dominio I: Salud funcional",
+            "clase": "Clase D: Autocuidado",
+            "indicadores": [
+              "030326 Se lleva la comida a la boca con un cubierto",
+              "030330 Mastica la comida",
+              "030331 Traga los alimentos con seguridad",
+              "030332 Traga los l?quidos con seguridad",
+              "030333 Finaliza una comida"
+            ],
+            "escala": "1 (Nunca demostrado) a 5 (Siempre demostrado)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1050",
+            "intervencion": "Alimentaci?n",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase D: Apoyo nutricional",
+            "actividades": [
+              "Supervisar la alimentaci?n junto con la madre observando interacciones y respuesta del ni?o.",
+              "Fomentar ambiente tranquilo sin distractores, con postura adecuada y utensilios propios para su edad.",
+              "Indicar porciones peque?as con mayor frecuencia (alimentaci?n fraccionada).",
+              "Solicitar apoyo de nutrici?n para adaptar la dieta a sus gustos y requerimientos energ?ticos.",
+              "Educar sobre acompa?amiento afectivo evitando presiones o castigos durante la comida.",
+              "Registrar cantidad estimada de alimentos y l?quidos ingeridos por turno."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00436",
+        "diagnostico": "Deterioro de los comportamientos parentales",
+        "dominio": "Dominio 7: Rol/relaciones",
+        "clase": "Clase 1: Roles de cuidador(a)",
+        "prioridad": "Media",
+        "relacionadoCon": "Conocimiento insuficiente sobre el manejo del asma, condiciones precarias y falta de seguimiento m?dico regular",
+        "evidenciadoPor": "Episodios previos sin atenci?n especializada, manejo domiciliario inadecuado con antiparasitarios y hospitalizaci?n tard?a",
+        "noc": [
+          {
+            "codigo": "2211",
+            "resultado": "Desempe?o del rol de padres",
+            "dominio": "Dominio VI: Salud familiar",
+            "clase": "Clase DD: Ser padre",
+            "indicadores": [
+              "221130 Proporciona atenci?n sanitaria preventiva",
+              "221117 Muestra una relaci?n cari?osa"
+            ],
+            "escala": "1 (Nunca demostrado) a 5 (Siempre demostrado)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5566",
+            "intervencion": "Educaci?n parental: crianza familiar de los ni?os",
+            "dominio": "Dominio 3: Conductual",
+            "clase": "Clase S: Educaci?n para la salud",
+            "actividades": [
+              "Evaluar conocimientos, actitudes y pr?cticas previas respecto a controles m?dicos y medicaci?n.",
+              "Brindar sesiones sobre crecimiento, desarrollo infantil y prevenci?n de infecciones respiratorias.",
+              "Orientar sobre crianza positiva, refuerzo afectivo y estimulaci?n adecuada.",
+              "Ense?ar a identificar signos tempranos de alarma conductuales (irritabilidad, letargo, rechazo alimentario).",
+              "Establecer rutinas estructuradas en casa (alimentaci?n, descanso, juego) y motivar asistencia a controles."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "diagnostico": "Riesgo de infecci?n",
+        "dominio": "Dominio 11: Seguridad/protecci?n",
+        "clase": "Clase 1: Infecci?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "Inmunocompromiso funcional transitorio por infecci?n respiratoria activa, integridad mucosa alterada y uso de dispositivos (c?nula binasal, nebulizaciones)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase H: Respuesta inmune",
+            "indicadores": [
+              "070207 Temperatura corporal"
+            ],
+            "escala": "1 (Gravemente comprometido) a 5 (No comprometido)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protecci?n contra las infecciones",
+            "dominio": "Dominio 4: Seguridad",
+            "clase": "Clase V: Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos rigurosa antes y despu?s de todo contacto con el paciente.",
+              "Asegurar limpieza y desinfecci?n diaria de cama, objetos personales y equipos m?dicos.",
+              "Observar y registrar signos tempranos de infecci?n (fiebre, secreci?n purulenta, irritabilidad inusual).",
+              "Mantener circuitos de oxigenoterapia, nebulizadores y c?nulas en condiciones higi?nicas ?ptimas.",
+              "Limitar visitantes, reforzar uso de mascarilla y educar a la madre sobre normas de higiene."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00492",
+        "diagnostico": "Riesgo de desequilibrio del volumen de l?quidos",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 5: Hidrataci?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "Aumento de p?rdidas insensibles por fiebre y taquipnea, reducci?n de ingesta h?drica por anorexia, mucosas secas y PA baja (66/44 mmHg)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0602",
+            "resultado": "Hidrataci?n",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase G: L?quidos y electr?litos",
+            "indicadores": [
+              "060236 Signos vitales",
+              "060201 Turgencia cut?nea"
+            ],
+            "escala": "Turgencia cut?nea: 3 ? 5"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4130",
+            "intervencion": "Monitorizaci?n de l?quidos",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase N: Manejo de la perfusi?n tisular",
+            "actividades": [
+              "Registrar diariamente ingesta y eliminaci?n l?quida en la hoja de balance h?drico.",
+              "Valorar signos cl?nicos de deshidrataci?n: mucosas secas, turgencia cut?nea y llenado capilar.",
+              "Vigilar presi?n arterial, frecuencia card?aca y temperatura cada 4 horas.",
+              "Supervisar apariencia, volumen y frecuencia de la orina.",
+              "Estimular ingesta oral fraccionada seg?n tolerancia e informar de inmediato hipotensi?n sostenida o signos de shock."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
