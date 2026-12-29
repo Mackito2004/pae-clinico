@@ -7935,5 +7935,627 @@
         ]
       }
     ]
+  },
+  {
+    "id": "PAE-034",
+    "titulo": "PAE en preescolar con infecci?n respiratoria aguda, bradicardia y probable intoxicaci?n medicamentosa",
+    "patologia": "Infecci?n respiratoria aguda (IRA), bradicardia secundaria y probable intoxicaci?n por medicamentos",
+    "area": "Pediatr?a",
+    "paciente": "Paciente preescolar masculino de 5 a?os (caso anonimizado)",
+    "resumen": "Preescolar de 5 a?os con cuadro de 6 d?as de v?mitos alimentarios frecuentes (aprox. 8 episodios), rinorrea, tos seca, fiebre intermitente (hasta 38.3 ?C) y decaimiento, con antecedente de automedicaci?n ambulatoria (eritromicina, paracetamol y bromhexina + fenilefrina). Ingresa con palidez (+++), deshidrataci?n leve, somnolencia y bradicardia sinusal (hasta 55 lpm). Manejo con oxigenoterapia PRN, nebulizaciones con salbutamol, hidrataci?n parenteral con ClNa 0.9 % y antipir?ticos.",
+    "signosVitales": "T? 37.5 ?C (pico previo 38.5 ?C) ? FC 82 lpm (bradicardia nocturna previa 55 lpm) ? FR 23 rpm ? SpO? 95 % (aire ambiental)",
+    "diagnosticosMedicos": [
+      "Infecci?n respiratoria aguda (IRA)",
+      "Bradicardia secundaria",
+      "Probable intoxicaci?n por medicamentos (automedicaci?n)"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00032",
+        "diagnostico": "Patr?n respiratorio ineficaz",
+        "dominio": "Dominio 4: Actividad/reposo",
+        "clase": "Clase 4: Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "relacionadoCon": "Obstrucci?n bronquial secundaria a inflamaci?n de v?as respiratorias inferiores",
+        "evidenciadoPor": "FR 24?26 rpm, tos seca persistente, ruidos respiratorios an?malos (roncus), SpO? 94?95 % y dificultad para eliminar secreciones",
+        "noc": [
+          {
+            "codigo": "0415",
+            "resultado": "Estado respiratorio: intercambio gaseoso",
+            "dominio": "Dominio 3: Fisiol?gico complejo",
+            "clase": "Clase A: Funci?n respiratoria/pulmonar",
+            "indicadores": [
+              "041501 Frecuencia respiratoria dentro del rango normal",
+              "041504 Disnea presente",
+              "041506 Sonidos respiratorios normales",
+              "041507 Saturaci?n de ox?geno adecuada (SpO? > 95 %)",
+              "041510 Patr?n respiratorio efectivo"
+            ],
+            "escala": "1 (Grave deterioro) a 5 (Dentro de l?mites normales)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3390",
+            "intervencion": "Ayuda a la ventilaci?n",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase K: Manejo respiratorio",
+            "actividades": [
+              "Valorar signos de dificultad respiratoria: frecuencia, ritmo, uso de m?sculos accesorios y ruidos respiratorios.",
+              "Colocar al paciente en posici?n semi-Fowler o Fowler alta seg?n tolerancia.",
+              "Administrar ox?geno suplementario si la SpO? es < 95 % seg?n indicaci?n m?dica.",
+              "Asegurar adecuada hidrataci?n para favorecer la fluidez de secreciones.",
+              "Brindar cuidados durante y despu?s de la nebulizaci?n con broncodilatadores.",
+              "Educar a la madre sobre signos de alarma respiratoria y contenci?n emocional durante episodios de disnea."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00420",
+        "diagnostico": "Riesgo de volumen de l?quido inadecuado",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 1: Ingesta de l?quidos",
+        "prioridad": "Alta",
+        "relacionadoCon": "P?rdidas gastrointestinales activas (v?mitos), fiebre, intolerancia a la v?a oral e hiponatremia (132 mEq/L)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio h?drico",
+            "dominio": "Dominio 2: Fisiol?gico b?sico",
+            "clase": "Clase D: Regulaci?n hidroelectrol?tica",
+            "indicadores": [
+              "060101 Ingesta de l?quidos adecuada",
+              "060104 Balance h?drico dentro de los l?mites normales",
+              "060106 Hidrataci?n de las mucosas",
+              "060110 Turgencia de la piel"
+            ],
+            "escala": "1 (Grave deterioro) a 5 (Dentro de l?mites normales)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4130",
+            "intervencion": "Monitorizaci?n de l?quidos",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase N: Manejo de la perfusi?n tisular",
+            "actividades": [
+              "Registrar minuciosamente el balance h?drico: ingresos (VO, EV) y egresos (diuresis, v?mitos).",
+              "Monitorear signos cl?nicos de deshidrataci?n: mucosas secas, turgencia cut?nea y llenado capilar.",
+              "Valorar caracter?sticas de la diuresis: frecuencia, color y volumen.",
+              "Vigilar signos vitales, especialmente presi?n arterial, frecuencia card?aca y temperatura.",
+              "Revisar permeabilidad y tipo de soluciones administradas por v?a intravenosa (ClNa 0.9 %).",
+              "Educar a la madre sobre el registro de ingresos/egresos y signos de alerta por deshidrataci?n."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "diagnostico": "Ingesta nutricional inadecuada",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 2: Ingesta de nutrientes",
+        "prioridad": "Alta",
+        "relacionadoCon": "Intolerancia oral e inapetencia secundaria a infecci?n aguda",
+        "evidenciadoPor": "Ayuno > 24 h, IMC 13.6, peso bajo, v?mitos alimentarios y decaimiento general",
+        "noc": [
+          {
+            "codigo": "1004",
+            "resultado": "Estado nutricional: ingesti?n alimentaria",
+            "dominio": "Dominio 2: Fisiol?gico b?sico",
+            "clase": "Clase B: Nutrici?n",
+            "indicadores": [
+              "100401 Cantidad de alimentos consumidos",
+              "100403 Patr?n de apetito",
+              "100405 Ingesti?n oral adecuada de l?quidos",
+              "100408 N?useas al comer",
+              "100409 V?mitos despu?s de comer",
+              "100414 Dificultad para ingerir alimentos"
+            ],
+            "escala": "1 (Desviaci?n grave) a 5 (Sin desviaci?n)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "intervencion": "Manejo de la nutrici?n",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase D: Apoyo nutricional",
+            "actividades": [
+              "Valorar patr?n de alimentaci?n previo y h?bitos diet?ticos del entorno familiar.",
+              "Coordinar con el equipo m?dico y nutricional un plan progresivo de reinicio de v?a oral seg?n tolerancia.",
+              "Observar y registrar signos de intolerancia alimentaria (n?useas, v?mitos, distensi?n abdominal).",
+              "Administrar la alimentaci?n prescrita en un ambiente tranquilo y en posici?n adecuada.",
+              "Estimular ingestas peque?as y frecuentes respetando su ritmo y apetito.",
+              "Reforzar con la madre recomendaciones nutricionales para el post-alta."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00007",
+        "diagnostico": "Hipertermia",
+        "dominio": "Dominio 11: Seguridad/protecci?n",
+        "clase": "Clase 1: Termorregulaci?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "Respuesta inflamatoria sist?mica por infecci?n respiratoria",
+        "evidenciadoPor": "Temperatura axilar de 38.3 ?C, piel caliente, sudoraci?n, inquietud y taquipnea leve",
+        "noc": [
+          {
+            "codigo": "0800",
+            "resultado": "Estado t?rmico",
+            "dominio": "Dominio 2: Fisiol?gico b?sico",
+            "clase": "Clase A: Regulaci?n de la temperatura",
+            "indicadores": [
+              "080001 Temperatura corporal dentro del rango normal",
+              "080002 P?rdida de calor adecuada"
+            ],
+            "escala": "1 (Desviaci?n grave) a 5 (Sin desviaci?n)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3786",
+            "intervencion": "Manejo de la hipertermia",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase M: Termorregulaci?n",
+            "actividades": [
+              "Controlar y registrar temperatura corporal cada 4 horas o seg?n indicaci?n m?dica.",
+              "Administrar antipir?ticos prescritos (paracetamol) oportunamente y vigilar su efecto.",
+              "Aplicar medios f?sicos con pa?os h?medos tibios en axilas, frente y cuello.",
+              "Valorar signos de malestar asociados a fiebre (escalofr?os, diaforesis, irritabilidad, letargo).",
+              "Mantener ropa ligera y ambiente ventilado evitando sobreabrigo.",
+              "Educar a la madre sobre signos de alarma febril (convulsiones, decaimiento extremo)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00132",
+        "diagnostico": "Dolor agudo",
+        "dominio": "Dominio 12: Confort",
+        "clase": "Clase 1: Confort f?sico",
+        "prioridad": "Media",
+        "relacionadoCon": "Irritaci?n tisular por proceso infeccioso y procedimientos invasivos",
+        "evidenciadoPor": "Expresi?n facial de dolor, llanto intermitente, irritabilidad y rigidez postural",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel de dolor",
+            "dominio": "Dominio II: Fisiol?gico b?sico",
+            "clase": "Clase A: Respuestas f?sicas",
+            "indicadores": [
+              "210201 Informe del dolor",
+              "210202 Se?ales no verbales de dolor",
+              "210203 Respuesta fisiol?gica al dolor"
+            ],
+            "escala": "1 (Ning?n dolor) a 5 (Dolor muy intenso)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase E: Favorecimiento del confort f?sico",
+            "actividades": [
+              "Valorar intensidad, localizaci?n y duraci?n del dolor usando escala FLACC.",
+              "Administrar analg?sicos prescritos (paracetamol) seg?n peso y horario pautado.",
+              "Favorecer un ambiente tranquilo reduciendo est?mulos sonoros y visuales.",
+              "Aplicar medidas no farmacol?gicas: contacto materno, juegos distractores y cuentos.",
+              "Evaluar respuesta post-analgesia y ajustar medidas seg?n evoluci?n.",
+              "Educar a la madre para comunicar oportunamente signos de dolor o llanto persistente."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-035",
+    "titulo": "PAE en preescolar con estatus epil?ptico refractario resuelto y encefalitis no especificada",
+    "patologia": "Estatus epil?ptico refractario resuelto, encefalitis no especificada y retraso del desarrollo psicomotor",
+    "area": "Pediatr?a",
+    "paciente": "Paciente pedi?trica femenina de 2 a?os (caso anonimizado)",
+    "resumen": "Paciente de 2 a?os (12.8 kg) ingresada por episodios convulsivos repetitivos con movimientos t?nicos, hiperextensi?n cervical, desviaci?n de la mirada y sialorrea. Diagn?sticos de estatus epil?ptico refractario, encefalitis no especificada y retraso del desarrollo psicomotor. Presenta somnolencia, hiperton?a, hiperreflexia y Babinski bilateral positivo, alimentaci?n por SNG y politerapia anticonvulsivante (fenito?na, levetiracetam, clobazam, ?cido valproico, midazolam PRN) junto con ceftriaxona, vancomicina y aciclovir.",
+    "signosVitales": "T? 37.5?37.6 ?C ? FC 87?123 lpm ? FR 22?36 rpm ? SpO? 97?99 %",
+    "diagnosticosMedicos": [
+      "Estatus epil?ptico refractario resuelto",
+      "Encefalitis no especificada",
+      "Retraso del desarrollo psicomotor"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00128",
+        "diagnostico": "Confusi?n aguda",
+        "dominio": "Dominio 5: Percepci?n/cognici?n",
+        "clase": "Clase 4: Cognici?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "Proceso inflamatorio cerebral (encefalitis) y actividad convulsiva (estado epil?ptico)",
+        "evidenciadoPor": "Alteraci?n del estado de conciencia, pobre conexi?n con el entorno, respuesta disminuida a est?mulos, hiperton?a e hiperreflexia",
+        "noc": [
+          {
+            "codigo": "0909",
+            "resultado": "Funci?n neurol?gica",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase J: Neurocognitiva",
+            "indicadores": [
+              "090901 Conciencia",
+              "090924 Estado cognitivo"
+            ],
+            "escala": "1 (Gravemente comprometido) a 5 (No comprometido)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "2620",
+            "intervencion": "Monitorizaci?n neurol?gica",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase I: Manejo neurol?gico",
+            "actividades": [
+              "Monitorizar continuamente el estado neurol?gico (respuesta a est?mulos, nivel de conciencia, irritabilidad o letargo).",
+              "Implementar precauciones ante convulsiones: barandas acolchadas, cama baja y equipo de aspiraci?n disponible.",
+              "Colocar a la paciente en posici?n lateral durante y posterior a una convulsi?n.",
+              "Administrar anticonvulsivantes prescritos (fenito?na, levetiracetam, midazolam) y vigilar respuesta terap?utica.",
+              "Monitorizar signos vitales y SpO?, administrando ox?geno suplementario si es necesario."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00103",
+        "diagnostico": "Deterioro de la degluci?n (trago afectado)",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 1: Ingesti?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "Alteraci?n neurol?gica secundaria a encefalitis",
+        "evidenciadoPor": "Uso de sonda nasog?strica y dificultad para alimentaci?n oral",
+        "noc": [
+          {
+            "codigo": "1008",
+            "resultado": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase K: Digesti?n y nutrici?n",
+            "indicadores": [
+              "100808 Alimentaci?n por sonda"
+            ],
+            "escala": "1 (Desviaci?n grave) a 5 (Sin desviaci?n)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1860",
+            "intervencion": "Terapia de degluci?n",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase D: Apoyo nutricional",
+            "actividades": [
+              "Evaluar capacidad de degluci?n antes de iniciar alimentaci?n oral (tos, disfagia, dificultad para tragar).",
+              "Administrar alimentaci?n enteral por SNG seg?n indicaci?n m?dica verificando posici?n y tolerancia.",
+              "Mantener posici?n semi-Fowler (30?45?) durante y despu?s de la alimentaci?n.",
+              "Aplicar precauciones de aspiraci?n y vigilar signos como cianosis, tos o dificultad respiratoria.",
+              "Coordinar con fonoaudiolog?a para rehabilitaci?n progresiva de la degluci?n."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00085",
+        "diagnostico": "Deterioro de la movilidad f?sica",
+        "dominio": "Dominio 4: Actividad/reposo",
+        "clase": "Clase 2: Actividad/ejercicio",
+        "prioridad": "Media",
+        "relacionadoCon": "Compromiso neurol?gico y alteraci?n del tono muscular",
+        "evidenciadoPor": "Hiperton?a, limitaci?n de movimientos voluntarios y dependencia para movilizaci?n",
+        "noc": [
+          {
+            "codigo": "0208",
+            "resultado": "Movilidad",
+            "dominio": "Dominio I: Salud funcional",
+            "clase": "Clase C: Movilidad",
+            "indicadores": [
+              "020803 Movimiento muscular",
+              "020805 Realizaci?n del traslado"
+            ],
+            "escala": "1 (Gravemente comprometido) a 5 (No comprometido)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0740",
+            "intervencion": "Cuidados del paciente encamado",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase C: Manejo de la inmovilidad",
+            "actividades": [
+              "Realizar cambios de posici?n cada 2 horas manteniendo alineaci?n corporal adecuada.",
+              "Evaluar tono muscular, fuerza y capacidad motora peri?dicamente.",
+              "Realizar ejercicios pasivos de las extremidades seg?n tolerancia.",
+              "Facilitar movilizaci?n progresiva seg?n evoluci?n cl?nica.",
+              "Prevenir complicaciones de la inmovilidad (?lceras por presi?n, rigidez, deterioro circulatorio)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00039",
+        "diagnostico": "Riesgo de aspiraci?n",
+        "dominio": "Dominio 11: Seguridad/protecci?n",
+        "clase": "Clase 2: Lesi?n f?sica",
+        "prioridad": "Alta",
+        "relacionadoCon": "Disminuci?n del nivel de conciencia, convulsiones recurrentes y alteraci?n del reflejo de degluci?n",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1935",
+            "resultado": "Control del riesgo: aspiraci?n",
+            "dominio": "Dominio IV: Conocimiento y conducta de salud",
+            "clase": "Clase T: Control del riesgo",
+            "indicadores": [
+              "193502 Identifica los factores de riesgo de aspiraci?n",
+              "193509 Se coloca en posici?n vertical para comer y beber"
+            ],
+            "escala": "1 (Nunca demostrado) a 5 (Siempre demostrado)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3200",
+            "intervencion": "Precauciones en la aspiraci?n",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase K: Manejo respiratorio / V: Manejo del riesgo",
+            "actividades": [
+              "Mantener posici?n semi-Fowler (30?45?) continua, especialmente durante y despu?s de la alimentaci?n.",
+              "Evaluar constantemente signos de aspiraci?n: tos, cianosis, dificultad respiratoria o desaturaci?n.",
+              "Mantener equipo de aspiraci?n disponible y aspirar secreciones seg?n necesidad.",
+              "Evitar alimentaci?n oral durante periodos de somnolencia o alteraci?n del estado de conciencia.",
+              "Colocar en posici?n lateral durante episodios convulsivos o estado postictal."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00201",
+        "diagnostico": "Riesgo de perfusi?n tisular cerebral ineficaz",
+        "dominio": "Dominio 4: Actividad/reposo",
+        "clase": "Clase 4: Respuestas cardiovasculares/pulmonares",
+        "prioridad": "Alta",
+        "relacionadoCon": "Estado epil?ptico reciente y proceso inflamatorio cerebral (encefalitis)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0406",
+            "resultado": "Perfusi?n tisular: cerebral",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase E: Cardiopulmonar",
+            "indicadores": [
+              "040621 Presi?n de perfusi?n cerebral",
+              "040619 Disminuci?n del nivel de conciencia"
+            ],
+            "escala": "1 (Desviaci?n grave) a 5 (Sin desviaci?n)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "2550",
+            "intervencion": "Favorecimiento de la perfusi?n cerebral",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase I: Manejo neurol?gico / N: Manejo de la perfusi?n tisular",
+            "actividades": [
+              "Monitorizar continuamente estado neurol?gico (nivel de conciencia, reflejos, respuesta motora).",
+              "Controlar signos vitales (FC, FR, SpO?) de forma continua.",
+              "Administrar oxigenoterapia seg?n indicaci?n m?dica.",
+              "Administrar tratamiento anticonvulsivante seg?n prescripci?n.",
+              "Mantener reposo y ambiente tranquilo para reducir estimulaci?n neurol?gica."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PAE-036",
+    "titulo": "PAE en lactante de 1 a?o con neumon?a viral y sospecha de sepsis",
+    "patologia": "Neumon?a viral con sospecha de sepsis",
+    "area": "Pediatr?a",
+    "paciente": "Paciente lactante femenina de 1 a?o (caso anonimizado)",
+    "resumen": "Lactante femenina de 1 a?o ingresada por 3 d?as de dificultad respiratoria progresiva, fiebre persistente (38 ?C) y tos sin mejor?a tras paracetamol y metilprednisolona ambulatorios. Presenta taquipnea (45 rpm), uso de m?sculos accesorios, crepitantes en hemit?rax derecho, SpO? 90 % en aire ambiente, palidez distal e irritabilidad. Manejo con O? por c?nula nasal (3 L/min), antipir?ticos, medidas f?sicas, hidrataci?n oral progresiva y apoyo materno.",
+    "signosVitales": "T? 38.0 ?C ? FC 130 lpm ? FR 45 rpm ? PA 90/60 mmHg ? SpO? 90 % (aire ambiente)",
+    "diagnosticosMedicos": [
+      "Neumon?a viral",
+      "Sospecha de sepsis"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00030",
+        "diagnostico": "Intercambio de gases deteriorado",
+        "dominio": "Dominio 3: Eliminaci?n e intercambio",
+        "clase": "Clase 4: Funci?n respiratoria",
+        "prioridad": "Alta",
+        "relacionadoCon": "Proceso infeccioso pulmonar (neumon?a viral) y alteraci?n en la relaci?n ventilaci?n-perfusi?n",
+        "evidenciadoPor": "SpO? 90 % en aire ambiente, taquipnea (45 rpm), uso de m?sculos accesorios, crepitantes en hemit?rax derecho y palidez distal",
+        "noc": [
+          {
+            "codigo": "0402",
+            "resultado": "Funci?n respiratoria: intercambio gaseoso",
+            "dominio": "Dominio 2: Salud fisiol?gica",
+            "clase": "Clase E: Cardiopulmonar",
+            "indicadores": [
+              "040211 Saturaci?n de ox?geno",
+              "040214 Equilibrio entre perfusi?n y ventilaci?n"
+            ],
+            "escala": "1 (Desviaci?n grave) a 5 (Sin desviaci?n)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3350",
+            "intervencion": "Monitorizaci?n respiratoria",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase K: Manejo respiratorio",
+            "actividades": [
+              "Valorar frecuencia, ritmo y profundidad respiratoria cada 2?4 horas.",
+              "Controlar SpO? con pulsiox?metro de manera continua o intermitente.",
+              "Observar signos de dificultad respiratoria (retracciones, aleteo nasal, quejido espiratorio).",
+              "Posicionar en semi-Fowler o dec?bito lateral para favorecer la expansi?n pulmonar.",
+              "Verificar permeabilidad y limpieza de la c?nula nasal (3 L/min) cada turno.",
+              "Evaluar respuesta cl?nica a la oxigenoterapia (saturaci?n, coloraci?n de piel y alerta)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00007",
+        "diagnostico": "Hipertermia",
+        "dominio": "Dominio 11: Seguridad/protecci?n",
+        "clase": "Clase 6: Termorregulaci?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "Proceso infeccioso sist?mico y respuesta inflamatoria del organismo",
+        "evidenciadoPor": "Fiebre persistente de 38 ?C, piel caliente, llanto irritativo, fatiga y malestar general",
+        "noc": [
+          {
+            "codigo": "0800",
+            "resultado": "Estado t?rmico",
+            "dominio": "Dominio 2: Fisiol?gico b?sico",
+            "clase": "Clase A: Regulaci?n de la temperatura",
+            "indicadores": [
+              "080001 Temperatura corporal dentro del rango normal",
+              "080002 P?rdida de calor adecuada"
+            ],
+            "escala": "1 (Desviaci?n grave) a 5 (Sin desviaci?n)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3786",
+            "intervencion": "Manejo de la hipertermia",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase M: Termorregulaci?n",
+            "actividades": [
+              "Controlar y registrar temperatura corporal cada 4 horas o seg?n indicaci?n m?dica.",
+              "Aplicar compresas tibias en frente, axilas e ingles para favorecer disipaci?n del calor.",
+              "Administrar antipir?ticos prescritos (paracetamol) y vigilar efecto cl?nico.",
+              "Favorecer adecuada ventilaci?n ambiental.",
+              "Fomentar ingesta de l?quidos en peque?as cantidades para prevenir deshidrataci?n.",
+              "Observar signos de descompensaci?n (irritabilidad, somnolencia, diaforesis excesiva)."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "diagnostico": "Ingesta nutricional inadecuada",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 1: Ingesti?n",
+        "prioridad": "Media",
+        "relacionadoCon": "Disminuci?n del apetito secundaria al malestar respiratorio y fiebre",
+        "evidenciadoPor": "Rechazo de alimentos s?lidos, ingesta m?nima de l?quidos e irritabilidad que interfiere con la alimentaci?n",
+        "noc": [
+          {
+            "codigo": "1008",
+            "resultado": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
+            "dominio": "Dominio 2: Salud fisiol?gica",
+            "clase": "Clase K: Digesti?n y nutrici?n",
+            "indicadores": [
+              "100807 Ingesta oral de alimentos",
+              "100809 Ingesta oral de l?quidos"
+            ],
+            "escala": "1 (Desviaci?n grave) a 5 (Sin desviaci?n)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "intervencion": "Manejo de la nutrici?n",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase D: Apoyo nutricional",
+            "actividades": [
+              "Valorar patr?n de alimentaci?n previo y actual seg?n lo referido por la madre.",
+              "Ofrecer l?quidos por v?a oral en peque?as cantidades seg?n tolerancia.",
+              "Estimular alimentaci?n en periodos de menor irritabilidad y posici?n incorporada.",
+              "Registrar volumen y tipo de ingesta diaria, tolerancia y rechazos.",
+              "Coordinar con nutrici?n o pediatr?a la adecuaci?n del plan alimentario.",
+              "Educar a cuidadores sobre hidrataci?n y alimentaci?n progresiva seg?n tolerancia."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00132",
+        "diagnostico": "Dolor agudo",
+        "dominio": "Dominio 12: Confort",
+        "clase": "Clase 1: Confort f?sico",
+        "prioridad": "Media",
+        "relacionadoCon": "Inflamaci?n del tejido pulmonar e irritaci?n pleural",
+        "evidenciadoPor": "Llanto persistente, postura inc?moda, irritabilidad marcada y rechazo al contacto durante procedimientos",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel de dolor",
+            "dominio": "Dominio II: Fisiol?gico b?sico",
+            "clase": "Clase A: Respuestas f?sicas",
+            "indicadores": [
+              "210201 Informe del dolor",
+              "210202 Se?ales no verbales de dolor",
+              "210203 Respuesta fisiol?gica al dolor"
+            ],
+            "escala": "1 (Ning?n dolor) a 5 (Dolor muy intenso)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase E: Favorecimiento del confort f?sico",
+            "actividades": [
+              "Evaluar presencia de dolor con escala FLACC en cada turno.",
+              "Administrar analgesia prescrita (paracetamol) y vigilar eficacia y tolerancia.",
+              "Colocar en posici?n de confort evitando presi?n tor?cica y permitiendo expansi?n pulmonar.",
+              "Proporcionar estimulaci?n t?ctil suave y contacto f?sico con la madre.",
+              "Reducir estimulaci?n ambiental (luz intensa, ruidos fuertes) durante el llanto.",
+              "Registrar localizaci?n, duraci?n, factores agravantes y signos no verbales."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00400",
+        "diagnostico": "Ansiedad",
+        "dominio": "Dominio 9: Afrontamiento/tolerancia al estr?s",
+        "clase": "Clase 2: Respuestas emocionales",
+        "prioridad": "Baja",
+        "relacionadoCon": "Hospitalizaci?n, separaci?n del entorno familiar y est?mulos desconocidos",
+        "evidenciadoPor": "Llanto frecuente, inquietud ante personal de salud, evitaci?n al contacto y apego excesivo a la madre",
+        "noc": [
+          {
+            "codigo": "1211",
+            "resultado": "Nivel de ansiedad",
+            "dominio": "Dominio 3: Salud psicosocial",
+            "clase": "Clase M: Bienestar psicol?gico",
+            "indicadores": [
+              "121101 Inquietud",
+              "121104 Angustia"
+            ],
+            "escala": "1 (Grave) a 5 (Ninguno)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "5820",
+            "intervencion": "Disminuci?n de la ansiedad",
+            "dominio": "Dominio 3: Conductual",
+            "clase": "Clase T: Favorecimiento del confort psicol?gico",
+            "actividades": [
+              "Favorecer presencia continua de la madre o cuidador principal.",
+              "Establecer rutinas previsibles para procedimientos y alimentaci?n.",
+              "Reducir est?mulos ambientales estresantes (ruidos, luces, manipulaci?n innecesaria).",
+              "Utilizar voz suave, contacto visual y lenguaje corporal tranquilo.",
+              "Permitir que la madre realice actividades b?sicas de confort.",
+              "Observar y registrar signos conductuales de ansiedad (llanto, agitaci?n, rechazo)."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
