@@ -1,6 +1,7 @@
 "use client";
 
 import LienzoPae from "./LienzoPae";
+import MiCuenta from "./MiCuenta";
 import PremiumPlanes from "./PremiumPlanes";
 import { crearSupabaseBrowser } from "../lib/supabase-ssr-browser";
 import { FormEvent, useMemo, useState, useEffect } from "react";
@@ -191,7 +192,7 @@ export default function PaeBuscador({
   paes,
   estadoPremium = { esPremium: false, plan: null, vence: null },
 }: PaeBuscadorProps) {
-  const [vista, setVista] = useState<"inicio" | "buscador" | "premium">("inicio");
+  const [vista, setVista] = useState<"inicio" | "buscador" | "premium" | "cuenta">("inicio");
   const [sala, setSala] = useState<SalaId>("planes");
   const [correo, setCorreo] = useState("");
   const [clave, setClave] = useState("");
@@ -719,6 +720,27 @@ export default function PaeBuscador({
     }
   }
 
+  if (vista === "cuenta") {
+    return (
+      <MiCuenta
+        correo={usuarioCorreo}
+        estadoPremium={estadoPremium}
+        onVolver={() => setVista("buscador")}
+        onVerPlanes={() => setVista("premium")}
+        onAbrirLienzo={() => {
+          setSala("lienzo");
+          setVista("buscador");
+        }}
+        onCerrarSesion={async () => {
+          await supabase.auth.signOut();
+          setUsuarioCorreo(null);
+          setVista("inicio");
+          window.location.reload();
+        }}
+      />
+    );
+  }
+
   if (vista === "premium") {
     return (
       <PremiumPlanes
@@ -775,26 +797,6 @@ export default function PaeBuscador({
               </p>
             </div>
           </div>
-            {estadoPremium.esPremium ? (
-              <span
-                title={
-                  estadoPremium.vence
-                    ? `Vence: ${new Date(estadoPremium.vence).toLocaleDateString("es-PE")}`
-                    : "Suscripci?n activa"
-                }
-                className="rounded-full border border-[#1E433A] bg-[#152924] px-3 py-1 text-xs font-semibold text-[#FAF8F4]"
-              >
-                ? Premium activo
-              </span>
-            ) : (
-              <button
-                type="button"
-                onClick={() => setVista("premium")}
-                className="rounded-full border border-[#D8D0C1] bg-[#FAF8F4] px-3 py-1 text-xs font-medium text-[#645C4E] transition hover:border-[#1E433A] hover:text-[#152924]"
-              >
-                Plan gratuito
-              </button>
-            )}
 
 
           <button
@@ -967,7 +969,7 @@ export default function PaeBuscador({
                 </button>
 
                 <p className="mt-5 text-center text-[11px] leading-relaxed text-[#7D7465]">
-                  Acceso protegido con Supabase. Tus datos est\u00e1n seguros.
+                  Acceso protegido con Supabase. Tus datos est?n seguros.
                 </p>
               </div>
             </div>
@@ -1042,6 +1044,36 @@ export default function PaeBuscador({
               {nandaBiblioteca.length} NANDA · {nocCatalogo.length} NOC ·{" "}
               {nicCatalogo.length} NIC
             </span>
+            {estadoPremium.esPremium ? (
+              <span
+                title={
+                  estadoPremium.vence
+                    ? `Vence: ${new Date(estadoPremium.vence).toLocaleDateString("es-PE")}`
+                    : "Suscripci?n activa"
+                }
+                className="rounded-full border border-[#1E433A] bg-[#152924] px-3 py-1 text-xs font-semibold text-[#FAF8F4]"
+              >
+                ? Premium activo
+              </span>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setVista("premium")}
+                className="rounded-full border border-[#D8D0C1] bg-[#FAF8F4] px-3 py-1 text-xs font-medium text-[#645C4E] transition hover:border-[#1E433A] hover:text-[#152924]"
+              >
+                Plan gratuito
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setVista("cuenta")}
+              className="flex items-center gap-1.5 rounded-full border border-[#1E433A] bg-white px-3 py-1 text-xs font-semibold text-[#152924] transition hover:bg-[#EFEAE0]"
+              title={usuarioCorreo ?? "Abrir opciones de cuenta"}
+            >
+              <span className="max-w-[140px] truncate">
+                {usuarioCorreo ?? "Mi cuenta"}
+              </span>
+            </button>
             <button
               type="button"
               onClick={() => setVista("inicio")}

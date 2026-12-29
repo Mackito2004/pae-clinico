@@ -6,6 +6,8 @@ import { verificarPremium, type EstadoPremium } from "../lib/verificar-premium";
 
 export const instant = false;
 
+const PAES_GRATUITOS = new Set(["PAE-001", "PAE-002", "PAE-003"]);
+
 export default async function Home() {
   let estadoPremium: EstadoPremium = {
     esPremium: false,
@@ -26,12 +28,24 @@ export default async function Home() {
     console.error("No se pudo verificar el estado Premium en servidor:", err);
   }
 
+  const todosLosPaes = paesData as PaeRecord[];
+
+  const paesParaCliente: PaeRecord[] = estadoPremium.esPremium
+    ? todosLosPaes
+    : todosLosPaes.map((pae) =>
+        PAES_GRATUITOS.has(pae.id)
+          ? pae
+          : {
+              ...pae,
+              signosVitales: "Disponible en el plan Premium.",
+              diagnosticosMedicos: [],
+              diagnosticos: [],
+            }
+      );
+
   return (
     <Suspense fallback={null}>
-      <PaeBuscador
-        paes={paesData as PaeRecord[]}
-        estadoPremium={estadoPremium}
-      />
+      <PaeBuscador paes={paesParaCliente} estadoPremium={estadoPremium} />
     </Suspense>
   );
 }
