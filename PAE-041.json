@@ -1,0 +1,15 @@
+﻿{
+    "id":  "PAE-041",
+    "nivel_acceso":  "premium",
+    "resumen":  "Lactante masculino de 1 año (11.8 kg) con vómitos frecuentes (~10 episodios/24 h, incluido vómito bilioso), diarrea líquida amarillenta \u003e24 h (rotavirus positivo, leucocitos 8–10/campo), fiebre previa, irritabilidad y mala tolerancia oral (T° 36.7 °C, FC 98 lpm, FR 30 rpm, SpO₂ 98 %, llenado capilar \u003c2 s). Manejo con solución polielectrolítica EV a 33 cc/h, ondansetrón 1.8 mg EV PRN, Biorgan 5 mL VO c/12 h y sulfato de zinc 20 mg VO c/24 h.",
+    "patologia":  "Gastroenteritis aguda por rotavirus y síndrome emético",
+    "area":  "Pediatría",
+    "diagnosticos":  [
+                         "00421 Volumen de líquidos inadecuado",
+                         "00344 Eliminación intestinal deteriorada",
+                         "00298 Tolerancia a la actividad disminuida",
+                         "00004 Riesgo de infección",
+                         "00491 Riesgo de desequilibrio en la regulación de agua y electrolitos"
+                     ],
+    "titulo":  "Gastroenteritis por rotavirus y síndrome emético en lactante"
+}

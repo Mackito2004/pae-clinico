@@ -1,0 +1,18 @@
+﻿{
+    "id":  "PAE-040",
+    "nivel_acceso":  "premium",
+    "resumen":  "Preescolar femenina de 4 años (18.8 kg) con caída de roca sobre tórax anterior y clavícula. Presenta dolor intenso, limitación funcional del MSD, equimosis torácicas y claviculares, fiebre intermitente y ansiedad ante la movilización (T° 36.0–38.7 °C, FC 110–143 lpm, FR 20–30 rpm, PA 96/60–100/60 mmHg, SpO₂ 96–99 %). Manejo con D5% + NaCl 20% + KCl 20% a 68 cc/h EV, metoclopramida 1.4 mg EV c/12 h y clorhexidina 0.12% tópica.",
+    "patologia":  "Politraumatismo por aplastamiento, traumatismo torácico cerrado y lesión del plexo braquial derecho",
+    "area":  "Pediatría",
+    "diagnosticos":  [
+                         "00132 Dolor agudo",
+                         "00085 Movilidad física deteriorada",
+                         "00008 Termorregulación ineficaz",
+                         "00298 Tolerancia a la actividad disminuida",
+                         "00004 Riesgo de infección",
+                         "00047 Riesgo de integridad cutánea deteriorada",
+                         "00492 Riesgo de desequilibrio en el volumen de fluidos",
+                         "00145 Riesgo de síndrome post-trauma"
+                     ],
+    "titulo":  "Politraumatismo por aplastamiento y trauma torácico en pediatría"
+}
