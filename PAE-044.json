@@ -1,0 +1,21 @@
+﻿{
+    "id":  "PAE-044",
+    "nivel_acceso":  "premium",
+    "resumen":  "Adulto mayor masculino de 70 años con bajo peso severo (40 kg, 1.55 m), antecedente de HTA, fibrosis pulmonar e IRA tipo 2. Ingresa por disnea progresiva, trastorno leve del sensorio, dolor torácico derecho, hiporexia, náuseas, vómitos y sudoración; crépitos bibasales, roncus, sibilancias y MV disminuido en base derecha (PA 122/74–132/79 mmHg, FC 103–106 lpm, FR 32–38 rpm, T° 36.3–36.5 °C, SpO₂ 94–95 % con CBN, FiO₂ 24–28 %). Laboratorio: leucocitos 12,500/mm³, Hb 14.7 g/dL, plaquetas 186,000/μL, glucosa 158 mg/dL, TGP 158 U/L, bilirrubina total 2.36 mg/dL, LDH 631 U/L. Manejo con cabecera 30°, oxigenoterapia CBN, ceftriaxona 2 g EV c/12 h, clindamicina 600 mg EV c/8 h, bromuro de ipratropio + salbutamol c/8 h, dexametasona EV, enoxaparina 40 mg SC c/24 h, reto de KCl EV, omeprazol 40 mg EV y NaCl 0.9 % EV 85 ml/h.",
+    "patologia":  "Sepsis de probable origen pulmonar, neumonía adquirida en la comunidad, exacerbación de EPID, fibrosis pulmonar y SICA",
+    "area":  "Medicina Interna",
+    "diagnosticos":  [
+                         "00032 Patrón respiratorio ineficaz",
+                         "00343 Ingesta nutricional inadecuada",
+                         "00085 Deterioro de la movilidad física",
+                         "00380 Deterioro del confort físico",
+                         "00338 Autoeficacia en salud inadecuada",
+                         "00047 Riesgo de deterioro de la integridad cutánea",
+                         "00004 Riesgo de infección",
+                         "00303 Riesgo de caídas",
+                         "00337 Deterioro del patrón del sueño",
+                         "00400 Ansiedad"
+                     ],
+    "titulo":  "Sepsis pulmonar, NAC, EPID exacerbada y SICA en adulto mayor"
+}
+

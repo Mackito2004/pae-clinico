@@ -1,0 +1,16 @@
+﻿{
+    "id":  "PAE-043",
+    "nivel_acceso":  "premium",
+    "resumen":  "Escolar femenina de 10 años (31 kg, 1.38 m) con antecedente de asma no controlada y alergia a AINEs. Ingresa tras ingesta de ibuprofeno con dificultad respiratoria progresiva, voz bitonal, uso de músculos accesorios, sibilancias bilaterales, urticaria generalizada, prurito intenso, edema localizado y dolor epigástrico (FC 127 lpm, FR 26 rpm, PA 110/60 mmHg, T° 37.5 °C, SpO₂ 90–94 % con O₂, Glasgow 15/15). Manejo con adrenalina nebulizada (4 ampollas 1 mg/mL dosis única), hidrocortisona 300 mg EV c/12 h, clorfenamina 10 mg EV c/12 h, omeprazol 30 mg EV c/24 h, budesonida 2 puff (100 mcg/puff) c/12 h y oxigenoterapia.",
+    "patologia":  "Anafilaxia moderada a severa, asma no controlada, IRA y reacción alérgica por AINEs",
+    "area":  "Pediatría",
+    "diagnosticos":  [
+                         "00030 Patrón respiratorio ineficaz",
+                         "00132 Dolor agudo",
+                         "00214 Deterioro del confort",
+                         "00179 Riesgo de reacción alérgica",
+                         "00004 Riesgo de infección"
+                     ],
+    "titulo":  "Anafilaxia moderada a severa por AINEs y asma no controlada en pediatría"
+}
+

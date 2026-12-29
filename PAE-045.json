@@ -1,0 +1,15 @@
+﻿{
+    "id":  "PAE-045",
+    "nivel_acceso":  "premium",
+    "resumen":  "Puérpera femenina de 29 años (gestación 39 4/7 semanas, RPM de 16 h), postoperada de cesárea segmentaria de emergencia bajo anestesia raquídea (RN vivo de 3720 g, Apgar 8/9). En URPA ventila espontáneamente (FiO₂ 21 %), Aldrete 8→10, EVA 0/10, útero contraído, herida operatoria Pfannenstiel con apósito seco y limpio, y loquios hemáticos regulares con pérdida operatoria estimada de 400 cc (PA 98/45–104/58 mmHg, FC 72–82 lpm, FR 18–19 rpm, T° 37.1–37.4 °C). Manejo con NPO 6 h, NaCl 0.9 % 1000 cc + oxitocina 30 UI EV a XXX gts/min, ampicilina 1 g EV c/8 h, omeprazol 40 mg EV c/24 h, metoclopramida 10 mg EV c/8 h, tramadol 100 mg, metamizol 2 g y dimenhidrinato 50 mg c/8 h, masaje uterino y deambulación asistida a las 6 h.",
+    "patologia":  "Postoperatorio inmediato de cesárea segmentaria por ruptura prematura de membranas (RPM) de 16 h",
+    "area":  "Gineco-Obstetricia",
+    "diagnosticos":  [
+                         "00374 Riesgo de hemorragia excesiva",
+                         "00085 Movilidad física deteriorada",
+                         "00044 Integridad tisular deteriorada",
+                         "00500 Riesgo de infección de la herida quirúrgica"
+                     ],
+    "titulo":  "Postoperatorio inmediato de cesárea por RPM a término"
+}
+
