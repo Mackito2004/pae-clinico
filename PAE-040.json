@@ -1,18 +1,15 @@
 ﻿{
     "id":  "PAE-040",
     "nivel_acceso":  "premium",
-    "resumen":  "Preescolar femenina de 4 años (18.8 kg) con caída de roca sobre tórax anterior y clavícula. Presenta dolor intenso, limitación funcional del MSD, equimosis torácicas y claviculares, fiebre intermitente y ansiedad ante la movilización (T° 36.0–38.7 °C, FC 110–143 lpm, FR 20–30 rpm, PA 96/60–100/60 mmHg, SpO₂ 96–99 %). Manejo con D5% + NaCl 20% + KCl 20% a 68 cc/h EV, metoclopramida 1.4 mg EV c/12 h y clorhexidina 0.12% tópica.",
-    "patologia":  "Politraumatismo por aplastamiento, traumatismo torácico cerrado y lesión del plexo braquial derecho",
+    "resumen":  "Escolar femenina de 10 años (31 kg, 1.38 m) con antecedente de asma no controlada y alergia a AINEs. Ingresa tras ingesta de ibuprofeno con dificultad respiratoria progresiva, voz bitonal, uso de músculos accesorios, sibilancias bilaterales, urticaria generalizada, prurito intenso, edema localizado y dolor epigástrico (FC 127 lpm, FR 26 rpm, PA 110/60 mmHg, T° 37.5 °C, SpO₂ 90–94 % con O₂, Glasgow 15/15). Manejo con adrenalina nebulizada (4 ampollas 1 mg/mL dosis única), hidrocortisona 300 mg EV c/12 h, clorfenamina 10 mg EV c/12 h, omeprazol 30 mg EV c/24 h, budesonida 2 puff (100 mcg/puff) c/12 h y oxigenoterapia.",
+    "patologia":  "Anafilaxia moderada a severa, asma no controlada, IRA y reacción alérgica por AINEs",
     "area":  "Pediatría",
     "diagnosticos":  [
+                         "00030 Patrón respiratorio ineficaz",
                          "00132 Dolor agudo",
-                         "00085 Movilidad física deteriorada",
-                         "00008 Termorregulación ineficaz",
-                         "00298 Tolerancia a la actividad disminuida",
-                         "00004 Riesgo de infección",
-                         "00047 Riesgo de integridad cutánea deteriorada",
-                         "00492 Riesgo de desequilibrio en el volumen de fluidos",
-                         "00145 Riesgo de síndrome post-trauma"
+                         "00214 Deterioro del confort",
+                         "00179 Riesgo de reacción alérgica",
+                         "00004 Riesgo de infección"
                      ],
-    "titulo":  "Politraumatismo por aplastamiento y trauma torácico en pediatría"
+    "titulo":  "Anafilaxia moderada a severa por AINEs y asma no controlada en pediatría"
 }
