@@ -10426,5 +10426,588 @@
                                  "codigo":  "00303"
                              }
                          ]
+    },
+    {
+        "id":  "PAE-049",
+        "titulo":  "Postoperatorio de histerectomía abdominal total con apendicectomía profiláctica",
+        "patologia":  "Lesión intraepitelial de alto grado (NIC III) — Postoperatorio HAT + AP",
+        "area":  "Cirugía",
+        "perfilPaciente":  "Paciente femenina de 58 años, procedente de Pacayzapa, G5P4004, menopausia a los 49 años, hospitalizada en el servicio de ginecología/cirugía tras histerectomía abdominal total más apendicectomía profiláctica bajo anestesia epidural.",
+        "signosVitales":  "FC 71 lpm, FR 18 rpm, PA 110/70 mmHg, T° 36.6 °C, SpO₂ 98 %.",
+        "resumen":  "Mujer de 58 años operada de histerectomía abdominal total más apendicectomía profiláctica (HAT + AP) por NIC III. En el postoperatorio inmediato se encuentra LOTEP (Glasgow 15/15), hemodinámicamente estable, con herida quirúrgica tipo Pfannenstiel limpia y seca, dolor leve en hipogastrio (EVA 3/10), movilidad lenta asistida y ansiedad leve. Tratamiento EV: NaCl 0.9% 1000 ml c/12 h, metamizol 1 g c/8 h, tramadol 50 mg c/8 h y cefazolina 1 g c/8 h.",
+        "diagnosticosMedicos":  [
+                                    "Lesión intraepitelial de alto grado (NIC III)",
+                                    "Postoperatorio de histerectomía abdominal total + apendicectomía profiláctica"
+                                ],
+        "palabrasClave":  [
+                              "histerectomía",
+                              "NIC III",
+                              "Pfannenstiel",
+                              "cirugía",
+                              "ginecología",
+                              "postoperatorio",
+                              "cefazolina",
+                              "tramadol",
+                              "metamizol"
+                          ],
+        "nivel_acceso":  "premium",
+        "diagnosticos":  [
+                             {
+                                 "codigo":  "00046",
+                                 "etiqueta":  "Integridad de la piel comprometida",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "2. Lesión física",
+                                 "formulacion":  "Integridad de la piel comprometida R/C intervención quirúrgica abdominal reciente e incisión tipo Pfannenstiel E/P alteración visible en la continuidad de la piel, herida quirúrgica cubierta con apósito estéril y dolor localizado a la palpación.",
+                                 "noc":  {
+                                             "codigo":  "1102",
+                                             "resultado":  "Curación de heridas: por primera intención",
+                                             "indicadores":  [
+                                                                 "110201 - Aproximación cutánea",
+                                                                 "110213 - Aproximación de los bordes de la herida",
+                                                                 "110214 - Formación de cicatriz"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "3440",
+                                             "intervencion":  "Cuidados del sitio de incisión",
+                                             "actividades":  [
+                                                                 "Valorar el sitio quirúrgico cada 4 horas, observando coloración, aproximación de bordes, temperatura local y presencia de exudado.",
+                                                                 "Mantener el apósito estéril, limpio y seco; cambiar solo si se humedece, ensucia o según protocolo institucional.",
+                                                                 "Ejecutar técnica de asepsia estricta en cada procedimiento de curación.",
+                                                                 "Instruir a la paciente a no manipular el apósito ni rascarse la herida.",
+                                                                 "Estimular la movilización gradual asistida evitando estiramientos bruscos del abdomen."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00132",
+                                 "etiqueta":  "Dolor agudo",
+                                 "dominio":  "12. Confort",
+                                 "clase":  "1. Confort físico",
+                                 "formulacion":  "Dolor agudo R/C manipulación de tejidos blandos y estructuras abdominales durante la cirugía ginecológica mayor E/P verbalización de dolor en hipogastrio EVA 3/10, movimientos lentos de protección y expresión facial de molestia.",
+                                 "noc":  {
+                                             "codigo":  "2102",
+                                             "resultado":  "Nivel del dolor",
+                                             "indicadores":  [
+                                                                 "210221 - Dolor referido",
+                                                                 "210209 - Tensión muscular",
+                                                                 "210224 - Expresiones faciales de dolor"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1410",
+                                             "intervencion":  "Manejo del dolor: agudo",
+                                             "actividades":  [
+                                                                 "Valorar la localización, intensidad y características del dolor con escala EVA cada 4 horas.",
+                                                                 "Administrar analgésicos pautados (metamizol 1 g EV y tramadol 50 mg EV) en dosis y horario seguro.",
+                                                                 "Promover una posición cómoda (semifowler) que relaje la tensión abdominal.",
+                                                                 "Utilizar intervenciones no farmacológicas como respiración profunda y relajación guiada.",
+                                                                 "Fomentar la movilización progresiva asistida.",
+                                                                 "Instruir a la paciente a solicitar analgesia antes de actividades que intensifiquen el dolor."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00085",
+                                 "etiqueta":  "Movilidad física deteriorada",
+                                 "dominio":  "4. Actividad/Reposo",
+                                 "clase":  "2. Actividad/Ejercicio",
+                                 "formulacion":  "Movilidad física deteriorada R/C dolor postoperatorio y restricción temporal de movimientos E/P marcha lenta y asistida, dificultad para incorporarse sin apoyo y disminución de la amplitud de movimientos.",
+                                 "noc":  {
+                                             "codigo":  "0200",
+                                             "resultado":  "Ambular",
+                                             "indicadores":  [
+                                                                 "020018 - Soporta el peso",
+                                                                 "020019 - Camina con marcha eficaz",
+                                                                 "020030 - Anda por la habitación"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "0221",
+                                             "intervencion":  "Terapia de ejercicios: ambulación",
+                                             "actividades":  [
+                                                                 "Valorar la capacidad funcional basal antes de la deambulación.",
+                                                                 "Ayudar a girarse en cama al borde con movimientos lentos para prevenir hipotensión ortostática.",
+                                                                 "Iniciar deambulación progresiva en distancias cortas dentro de la habitación.",
+                                                                 "Vigilar la marcha corrigiendo postura y brindando soporte.",
+                                                                 "Promover descansos cortos entre periodos de ambulación.",
+                                                                 "Instruir en respiración profunda durante la ambulación."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00500",
+                                 "etiqueta":  "Riesgo de infección de la herida quirúrgica",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "1. Infección",
+                                 "formulacion":  "Riesgo de infección de la herida quirúrgica R/C incisión abdominal reciente, manipulación de tejidos profundos y presencia de vía venosa periférica.",
+                                 "noc":  {
+                                             "codigo":  "1101",
+                                             "resultado":  "Integridad tisular: piel y membranas mucosas",
+                                             "indicadores":  [
+                                                                 "110101 - Temperatura de la piel",
+                                                                 "110113 - Integridad de la piel"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6550",
+                                             "intervencion":  "Protección contra las infecciones",
+                                             "actividades":  [
+                                                                 "Realizar lavado de manos estricto antes y después de manipular la herida o vía venosa.",
+                                                                 "Vigilar temperatura de la piel, color, calor local, exudado, eritema o separación de bordes.",
+                                                                 "Mantener la herida limpia y cubierta con apósitos estériles.",
+                                                                 "Controlar la permeabilidad y estado de la vía venosa periférica en busca de signos de flebitis.",
+                                                                 "Garantizar la administración de cefazolina 1 g IV cada 8 horas.",
+                                                                 "Instruir a la paciente sobre signos de alarma de infección."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00303",
+                                 "etiqueta":  "Riesgo de caídas en adultos",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "2. Lesión física",
+                                 "formulacion":  "Riesgo de caídas en adultos R/C movilidad limitada secundaria al dolor postoperatorio, efectos residuales de la anestesia y presencia de vía venosa periférica.",
+                                 "noc":  {
+                                             "codigo":  "1909",
+                                             "resultado":  "Conducta de prevención de caídas",
+                                             "indicadores":  [
+                                                                 "190923 - Pide ayuda",
+                                                                 "190928 - Presta atención al entorno",
+                                                                 "190931 - Valora el nivel de movilidad"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6490",
+                                             "intervencion":  "Prevención de caídas",
+                                             "actividades":  [
+                                                                 "Valorar movilidad y estabilidad antes de la deambulación.",
+                                                                 "Garantizar que la paciente pida ayuda para levantarse o caminar.",
+                                                                 "Mantener cama baja, frenos puestos y barandillas laterales elevadas.",
+                                                                 "Despejar obstáculos alrededor de la cama y baño.",
+                                                                 "Asegurar uso de calzado cerrado y antideslizante.",
+                                                                 "Vigilar la primera deambulación brindando apoyo físico."
+                                                             ]
+                                         }
+                             }
+                         ]
+    },
+    {
+        "id":  "PAE-050",
+        "titulo":  "Postoperatorio de colecistectomía laparoscópica por litiasis vesicular",
+        "patologia":  "Litiasis vesicular sintomática — Postoperatorio de colecistectomía laparoscópica",
+        "area":  "Cirugía",
+        "perfilPaciente":  "Paciente femenina de 51 años, procedente de Nueva Cajamarca, ingresada en hospitalización de cirugía tras colecistectomía laparoscópica bajo anestesia general balanceada.",
+        "signosVitales":  "PA 80/60 mmHg, FC 66 lpm, FR 20 rpm, T° 36.8 °C, SpO₂ 96 % (FiO₂ 21 %).",
+        "resumen":  "Mujer de 51 años en postoperatorio inmediato de colecistectomía laparoscópica. Presenta somnolencia reactiva, palidez leve, piel fría, hipotensión leve (80/60 mmHg), dolor en hipocondrio derecho (EVA 7/10), náuseas y vómitos en NPO, ansiedad y dificultad para conciliar el sueño. Apósito limpio y seco. Laboratorio: Hb 11.2 g/dL, leucocitos 13,500/mm³, glucosa 142 mg/dL. Tratamiento EV: NaCl 0.9% 1000 ml, ceftriaxona 2 g c/24 h, metamizol 2 g c/8 h, dimenhidrinato 50 mg c/8 h y ranitidina 50 mg c/8 h.",
+        "diagnosticosMedicos":  [
+                                    "Litiasis vesicular sintomática",
+                                    "Postoperatorio de colecistectomía laparoscópica"
+                                ],
+        "palabrasClave":  [
+                              "colecistectomía",
+                              "colelap",
+                              "litiasis vesicular",
+                              "cirugía",
+                              "postoperatorio",
+                              "hipotensión",
+                              "ceftriaxona",
+                              "metamizol",
+                              "dimenhidrinato"
+                          ],
+        "nivel_acceso":  "premium",
+        "diagnosticos":  [
+                             {
+                                 "codigo":  "00132",
+                                 "etiqueta":  "Dolor agudo",
+                                 "dominio":  "12. Confort",
+                                 "clase":  "1. Confort físico",
+                                 "formulacion":  "Dolor agudo R/C agentes lesivos físicos (colecistectomía laparoscópica) E/P verbalización del dolor (EVA 7/10), expresión facial de molestia, quejumbrosa y movilidad limitada.",
+                                 "noc":  {
+                                             "codigo":  "1211",
+                                             "resultado":  "Nivel del dolor",
+                                             "indicadores":  [
+                                                                 "121120 - Dolor referido",
+                                                                 "121108 - Expresiones verbales del dolor"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1410",
+                                             "intervencion":  "Manejo del dolor: agudo",
+                                             "actividades":  [
+                                                                 "Valorar sistemáticamente el dolor cada 2–4 horas con escala EVA.",
+                                                                 "Colocar en posición semi-Fowler o decúbito lateral derecho según tolerancia.",
+                                                                 "Administrar metamizol EV 2 g cada 8 h y evaluar efectividad posterior.",
+                                                                 "Aplicar medidas no farmacológicas complementarias según indicación.",
+                                                                 "Educar a la paciente sobre la importancia de reportar el dolor oportunamente."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00085",
+                                 "etiqueta":  "Deterioro de la movilidad física",
+                                 "dominio":  "4. Actividad/Reposo",
+                                 "clase":  "2. Actividad/Ejercicio",
+                                 "formulacion":  "Deterioro de la movilidad física R/C dolor postoperatorio y debilidad generalizada E/P requiere asistencia para movilización en cama, evita deambulación por incomodidad y rigidez corporal.",
+                                 "noc":  {
+                                             "codigo":  "0208",
+                                             "resultado":  "Movilidad",
+                                             "indicadores":  [
+                                                                 "020810 - Marcha",
+                                                                 "020805 - Realización del traslado"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1806",
+                                             "intervencion":  "Ayuda con el autocuidado: transferencia",
+                                             "actividades":  [
+                                                                 "Valorar capacidad funcional antes de iniciar cualquier traslado.",
+                                                                 "Colaborar en el primer cambio de posición en cama de manera suave y progresiva.",
+                                                                 "Asistir en la transferencia cama-sillón en turnos programados.",
+                                                                 "Utilizar dispositivos de ayuda (barandas, almohadas de soporte).",
+                                                                 "Registrar tolerancia al traslado y síntomas asociados."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00046",
+                                 "etiqueta":  "Integridad de la piel comprometida",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "2. Lesión física",
+                                 "formulacion":  "Integridad de la piel comprometida R/C incisión quirúrgica en hipocondrio derecho E/P presencia de herida quirúrgica con apósito limpio y seco, piel fría, palidez y restricción de movilidad.",
+                                 "noc":  {
+                                             "codigo":  "1101",
+                                             "resultado":  "Integridad tisular: piel y membranas mucosas",
+                                             "indicadores":  [
+                                                                 "110113 - Integridad de la piel",
+                                                                 "110104 - Hidratación"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "3440",
+                                             "intervencion":  "Cuidados del sitio de incisión",
+                                             "actividades":  [
+                                                                 "Valorar diariamente el sitio quirúrgico en busca de eritema, secreción, edema o dehiscencia.",
+                                                                 "Mantener apósito limpio, seco y correctamente fijado.",
+                                                                 "Realizar higiene de manos estricta antes y después de manipular el área quirúrgica.",
+                                                                 "Aplicar técnica aséptica rigurosa durante el cambio de apósito.",
+                                                                 "Educar a la paciente sobre signos de alarma en la incisión."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00400",
+                                 "etiqueta":  "Ansiedad",
+                                 "dominio":  "9. Afrontamiento/Tolerancia al estrés",
+                                 "clase":  "2. Respuestas de afrontamiento",
+                                 "formulacion":  "Ansiedad R/C intervención quirúrgica reciente e incertidumbre sobre evolución E/P expresión de preocupación verbal, rostro tenso e inquietud por síntomas postoperatorios.",
+                                 "noc":  {
+                                             "codigo":  "1211",
+                                             "resultado":  "Nivel de ansiedad",
+                                             "indicadores":  [
+                                                                 "121104 - Angustia"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "5820",
+                                             "intervencion":  "Disminución de la ansiedad",
+                                             "actividades":  [
+                                                                 "Informar en términos sencillos sobre la evolución postoperatoria esperada.",
+                                                                 "Fomentar la expresión verbal de temores y dudas en ambiente de confianza.",
+                                                                 "Crear un entorno físico tranquilo controlando ruido e iluminación.",
+                                                                 "Brindar compañía activa durante los primeros turnos postoperatorios.",
+                                                                 "Involucrar a la paciente en decisiones simples sobre su autocuidado."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00337",
+                                 "etiqueta":  "Patrón de sueño ineficaz",
+                                 "dominio":  "4. Actividad/Reposo",
+                                 "clase":  "1. Sueño/Descanso",
+                                 "formulacion":  "Patrón de sueño ineficaz R/C dolor agudo y ambiente hospitalario E/P dificultad para iniciar el sueño, somnolencia diurna e interrupción frecuente del descanso nocturno.",
+                                 "noc":  {
+                                             "codigo":  "0004",
+                                             "resultado":  "Sueño",
+                                             "indicadores":  [
+                                                                 "000403 - Patrón de sueño",
+                                                                 "000404 - Calidad del sueño",
+                                                                 "000405 - Eficacia del sueño"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1850",
+                                             "intervencion":  "Mejora del sueño",
+                                             "actividades":  [
+                                                                 "Fomentar un ambiente propicio disminuyendo ruido y luz nocturna.",
+                                                                 "Asegurar control adecuado del dolor antes de dormir.",
+                                                                 "Evitar procedimientos invasivos o interrupciones innecesarias de noche.",
+                                                                 "Ofrecer medidas no farmacológicas relajantes previas al sueño.",
+                                                                 "Orientar sobre rutinas saludables de sueño."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00004",
+                                 "etiqueta":  "Riesgo de infección",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "1. Infección",
+                                 "formulacion":  "Riesgo de infección R/C herida quirúrgica reciente, vía venosa periférica y respuesta inflamatoria postoperatoria.",
+                                 "noc":  {
+                                             "codigo":  "1924",
+                                             "resultado":  "Control del riesgo: proceso infeccioso",
+                                             "indicadores":  [
+                                                                 "051924 - Identifica signos y síntomas de infección",
+                                                                 "111924 - Mantiene un entorno limpio"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6550",
+                                             "intervencion":  "Protección contra las infecciones",
+                                             "actividades":  [
+                                                                 "Observar diariamente sitio quirúrgico y zona pericatéter.",
+                                                                 "Mantener técnica aséptica rigurosa en apósitos y vía EV.",
+                                                                 "Educar sobre higiene de manos y no manipulación del acceso venoso.",
+                                                                 "Administrar ceftriaxona 2 g/24 h EV y vigilar reacciones adversas.",
+                                                                 "Realizar higiene bucal y control de vómitos para evitar aspiración."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00286",
+                                 "etiqueta":  "Riesgo de lesión por presión en el adulto",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "2. Lesión física",
+                                 "formulacion":  "Riesgo de lesión por presión en el adulto R/C disminución de la movilidad física, hipotensión arterial, somnolencia y permanencia prolongada en cama.",
+                                 "noc":  {
+                                             "codigo":  "1101",
+                                             "resultado":  "Integridad tisular: piel y membranas mucosas",
+                                             "indicadores":  [
+                                                                 "110113 - Integridad de la piel"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "0840",
+                                             "intervencion":  "Cambio de posición",
+                                             "actividades":  [
+                                                                 "Cambiar posición cada 2 horas según tolerancia.",
+                                                                 "Colocar almohadas o cojines entre prominencias óseas (codos, sacro, talones).",
+                                                                 "Valorar integridad cutánea en zonas de apoyo por turno.",
+                                                                 "Mantener ropa de cama limpia, seca y sin arrugas.",
+                                                                 "Educar sobre la importancia de los cambios posturales."
+                                                             ]
+                                         }
+                             }
+                         ]
+    },
+    {
+        "id":  "PAE-051",
+        "titulo":  "Preoperatorio de fístula recto-vaginal con anemia moderada",
+        "patologia":  "Fístula recto-vaginal (etiología en estudio) y anemia moderada",
+        "area":  "Cirugía",
+        "perfilPaciente":  "Paciente femenina de 73 años, procedente de Rioja, con antecedente de laparotomía exploratoria por obstrucción intestinal, hospitalizada en sala de observación en fase preoperatoria por fístula recto-vaginal.",
+        "signosVitales":  "PA 130/70 mmHg, FC 102 lpm, FR 18 rpm, T° 36.4 °C, SpO₂ 92 % (aire ambiente).",
+        "resumen":  "Adulta mayor de 73 años ingresada por flujo vaginal marrón maloliente de características fecaloides, dolor hipogástrico, debilidad generalizada, mucosas ligeramente secas, desnutrición leve y palidez cutáneo-mucosa. Hemoglobina 8.6 g/dL (anemia moderada). En espera de cirugía reparadora. Tratamiento: transfusión programada de 2 paquetes globulares, metronidazol 500 mg VO c/8 h, hidratación oral fraccionada y paracetamol 500–750 mg VO c/8 h PRN.",
+        "diagnosticosMedicos":  [
+                                    "Fístula recto-vaginal (etiología en estudio)",
+                                    "Anemia moderada (Hb 8.6 g/dL)",
+                                    "Probable neoplasia"
+                                ],
+        "palabrasClave":  [
+                              "fístula recto-vaginal",
+                              "preoperatorio",
+                              "cirugía",
+                              "anemia moderada",
+                              "metronidazol",
+                              "transfusión",
+                              "adulto mayor"
+                          ],
+        "nivel_acceso":  "premium",
+        "diagnosticos":  [
+                             {
+                                 "codigo":  "00421",
+                                 "etiqueta":  "Volumen de líquidos inadecuado",
+                                 "dominio":  "2. Nutrición",
+                                 "clase":  "5. Hidratación",
+                                 "formulacion":  "Volumen de líquidos inadecuado R/C disminución de la ingesta oral y pérdida anormal por fístula recto-vaginal E/P mucosas secas, palidez, sed y debilidad general.",
+                                 "noc":  {
+                                             "codigo":  "0602",
+                                             "resultado":  "Hidratación",
+                                             "indicadores":  [
+                                                                 "060202 - Membranas mucosas húmedas",
+                                                                 "060230 - Hidratación de la piel"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "4120",
+                                             "intervencion":  "Manejo de líquidos",
+                                             "actividades":  [
+                                                                 "Valorar signos clínicos de deshidratación por turno.",
+                                                                 "Monitorear y registrar balance hídrico cada 8 horas.",
+                                                                 "Administrar líquidos por vía oral fraccionados según tolerancia.",
+                                                                 "Vigilar signos vitales buscando hipovolemia (taquicardia, hipotensión postural).",
+                                                                 "Preparar transfusión de 2 paquetes globulares verificando compatibilidad y vía permeable.",
+                                                                 "Educar sobre signos de alarma de deshidratación."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00343",
+                                 "etiqueta":  "Ingesta nutricional inadecuada",
+                                 "dominio":  "2. Nutrición",
+                                 "clase":  "1. Ingestión",
+                                 "formulacion":  "Ingesta nutricional inadecuada R/C disminución del apetito y condición clínica E/P signos de desnutrición leve, palidez, fatiga y debilidad generalizada.",
+                                 "noc":  {
+                                             "codigo":  "1004",
+                                             "resultado":  "Estado nutricional",
+                                             "indicadores":  [
+                                                                 "100401 - Ingesta de nutrientes",
+                                                                 "100402 - Ingesta de alimentos"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1100",
+                                             "intervencion":  "Manejo de la nutrición",
+                                             "actividades":  [
+                                                                 "Valorar estado nutricional mediante inspección física.",
+                                                                 "Controlar tolerancia digestiva a alimentación fraccionada.",
+                                                                 "Fomentar dieta hipercalórica e hiperproteica de fácil digestión.",
+                                                                 "Registrar cantidad y tipo de alimentos consumidos.",
+                                                                 "Coordinar con nutrición para suplementos orales si es necesario.",
+                                                                 "Educar sobre la importancia nutricional para la cicatrización."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00132",
+                                 "etiqueta":  "Dolor agudo",
+                                 "dominio":  "12. Confort",
+                                 "clase":  "1. Confort físico",
+                                 "formulacion":  "Dolor agudo R/C proceso inflamatorio asociado a fístula recto-vaginal E/P manifestación verbal de molestia, expresión facial de incomodidad y conducta protectora en hipogastrio.",
+                                 "noc":  {
+                                             "codigo":  "2102",
+                                             "resultado":  "Nivel de dolor",
+                                             "indicadores":  [
+                                                                 "210201 - Informe del dolor",
+                                                                 "210202 - Señales no verbales de dolor",
+                                                                 "210203 - Respuesta fisiológica al dolor"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "1410",
+                                             "intervencion":  "Manejo del dolor: agudo",
+                                             "actividades":  [
+                                                                 "Valorar intensidad, localización y características del dolor con EVA por turno.",
+                                                                 "Administrar paracetamol VO c/8 h según prescripción.",
+                                                                 "Aplicar medidas no farmacológicas (cambios de posición, relajación, ambiente tranquilo).",
+                                                                 "Evaluar efectividad analgésica 30–60 minutos post-administración.",
+                                                                 "Educar a la paciente para reportar el dolor oportunamente."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00046",
+                                 "etiqueta":  "Integridad de la piel comprometida",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "2. Lesión física",
+                                 "formulacion":  "Integridad de la piel comprometida R/C secreción fecaloide por vía vaginal y humedad constante E/P irritación local perineal y riesgo de maceración en genitales externos.",
+                                 "noc":  {
+                                             "codigo":  "1101",
+                                             "resultado":  "Integridad tisular: piel y membranas mucosas",
+                                             "indicadores":  [
+                                                                 "110113 - Integridad de la piel"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "3590",
+                                             "intervencion":  "Vigilancia de la piel",
+                                             "actividades":  [
+                                                                 "Valorar diariamente la piel perineal y genital externa.",
+                                                                 "Mantener piel limpia y seca usando agua tibia y jabón neutro tras cada secreción.",
+                                                                 "Aplicar barrera protectora tópica (óxido de zinc o pantenol).",
+                                                                 "Cambiar ropa interior, sábanas o apósitos cada vez que estén húmedos.",
+                                                                 "Evaluar signos locales de infección y reportar cambios."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00400",
+                                 "etiqueta":  "Ansiedad",
+                                 "dominio":  "9. Afrontamiento/Tolerancia al estrés",
+                                 "clase":  "2. Respuestas de afrontamiento",
+                                 "formulacion":  "Ansiedad R/C cambio en el estado de salud, hospitalización y cirugía inminente E/P expresión verbal de preocupación, inquietud y alteración del sueño.",
+                                 "noc":  {
+                                             "codigo":  "1211",
+                                             "resultado":  "Nivel de ansiedad",
+                                             "indicadores":  [
+                                                                 "121101 - Inquietud",
+                                                                 "121104 - Angustia"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "2930",
+                                             "intervencion":  "Preparación quirúrgica",
+                                             "actividades":  [
+                                                                 "Informar con lenguaje claro sobre el procedimiento quirúrgico propuesto.",
+                                                                 "Fomentar la expresión libre de temores y preocupaciones.",
+                                                                 "Establecer relación terapéutica basada en empatía y escucha activa.",
+                                                                 "Instruir sobre ingreso a quirófano y preparación física previa.",
+                                                                 "Facilitar visita de familiar significativo previo a la cirugía."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00004",
+                                 "etiqueta":  "Riesgo de infección",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "1. Infección",
+                                 "formulacion":  "Riesgo de infección R/C comunicación anormal recto-vaginal, presencia de contenido fecaloide vaginal e integridad mucosa comprometida.",
+                                 "noc":  {
+                                             "codigo":  "0702",
+                                             "resultado":  "Estado inmune",
+                                             "indicadores":  [
+                                                                 "070212 - Títulos de anticuerpos",
+                                                                 "070225 - Nivel de energía",
+                                                                 "070207 - Temperatura corporal"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6550",
+                                             "intervencion":  "Protección contra las infecciones",
+                                             "actividades":  [
+                                                                 "Realizar higiene perineal por turno con técnica aséptica.",
+                                                                 "Observar signos de infección genital (eritema, calor, exudado purulento, mal olor).",
+                                                                 "Administrar metronidazol VO respetando dosis e intervalos.",
+                                                                 "Controlar signos vitales cada 6–8 h para detectar SIRS precoz.",
+                                                                 "Educar sobre lavado de manos y cuidado perineal."
+                                                             ]
+                                         }
+                             },
+                             {
+                                 "codigo":  "00303",
+                                 "etiqueta":  "Riesgo de caídas en adultos",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "clase":  "2. Lesión física",
+                                 "formulacion":  "Riesgo de caídas en adultos R/C edad mayor de 65 años, debilidad generalizada, anemia y disminución de la movilidad física.",
+                                 "noc":  {
+                                             "codigo":  "1909",
+                                             "resultado":  "Conducta de prevención de caídas",
+                                             "indicadores":  [
+                                                                 "190923 - Pide ayuda"
+                                                             ]
+                                         },
+                                 "nic":  {
+                                             "codigo":  "6490",
+                                             "intervencion":  "Prevención de caídas",
+                                             "actividades":  [
+                                                                 "Evaluar riesgo de caída mediante escala Morse o Downton.",
+                                                                 "Mantener barandas laterales elevadas especialmente de noche.",
+                                                                 "Asegurar iluminación adecuada en habitación y trayecto al baño.",
+                                                                 "Colocar objetos personales y timbre al alcance.",
+                                                                 "Supervisar traslados y fomentar calzado cerrado antideslizante."
+                                                             ]
+                                         }
+                             }
+                         ]
     }
 ]
