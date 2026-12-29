@@ -9771,5 +9771,660 @@
                              }
                          ],
         "nivel_acceso":  "premium"
+    },
+    {
+        "id":  "PAE-046",
+        "titulo":  "Esquizofrenia paranoide y psicosis tóxica en salud mental",
+        "patologia":  "Esquizofrenia paranoide (F20.0) y psicosis tóxica",
+        "area":  "Salud Mental",
+        "perfilPaciente":  "Paciente femenina de 22 años (60 kg, 1.58 m), soltera, estudiante, internada desde noviembre de 2019 en casa de salud mental por cuadro psicótico asociado a consumo compulsivo de sustancias psicoactivas.",
+        "signosVitales":  "PA 90/60 mmHg, FC 86 lpm, FR 20 rpm, T° 36.0 °C.",
+        "resumen":  "Mujer de 22 años con diagnóstico de esquizofrenia paranoide (F20.0) y psicosis tóxica. Presenta antecedentes de alucinaciones auditivas persistentes, delirios persecutorios y de grandeza, agresividad y descontrol de impulsos. Actualmente en fase de estabilidad parcial, persisten alteraciones del sueño, desconfianza interpersonal, inseguridad social y efectos secundarios motores leves (\u0027caminar raro\u0027). Tratamiento: risperidona 2 mg, valproato de sodio 500 mg, clonazepam 2 mg, levomepromazina 100 mg y biperideno.",
+        "diagnosticosMedicos":  [
+                                    "Esquizofrenia paranoide (F20.0)",
+                                    "Psicosis tóxica"
+                                ],
+        "palabrasClave":  [
+                              "esquizofrenia paranoide",
+                              "psicosis tóxica",
+                              "salud mental",
+                              "alucinaciones auditivas",
+                              "risperidona",
+                              "valproato",
+                              "clonazepam",
+                              "levomepromazina"
+                          ],
+        "nivel_acceso":  "premium",
+        "diagnosticos":  [
+                             {
+                                 "noc":  {
+                                             "resultado":  "Control del pensamiento distorsionado",
+                                             "codigo":  "1403",
+                                             "indicadores":  [
+                                                                 "041403 - Disminución de pensamientos distorsionados",
+                                                                 "061403 - Mantenimiento de la concentración en tareas específicas",
+                                                                 "071403 - Coherencia en el discurso"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Proceso alterado de pensamiento",
+                                 "formulacion":  "Proceso alterado de pensamiento R/C alteraciones neuroquímicas y antecedentes de sustancias psicoactivas E/P discurso incoherente, dificultad para concentrarse y cambios abruptos de tema.",
+                                 "clase":  "4. Cognición",
+                                 "dominio":  "5. Percepción/Cognición",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Proporcionar información sobre la fecha, hora y ubicación de manera regular.",
+                                                                 "Utilizar ayudas visuales, como relojes y calendarios, para reforzar la orientación.",
+                                                                 "Corregir suavemente cualquier malinterpretación de la realidad.",
+                                                                 "Involucrar a la paciente en actividades que promuevan el pensamiento lógico, como juegos de mesa o rompecabezas.",
+                                                                 "Fomentar la participación en conversaciones sobre temas de interés para la paciente.",
+                                                                 "Proporcionar tareas que desafíen la memoria y la atención, adaptadas al nivel de la paciente."
+                                                             ],
+                                             "codigo":  "4820",
+                                             "intervencion":  "Orientación de la realidad"
+                                         },
+                                 "codigo":  "00279"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Nivel de delirio",
+                                             "codigo":  "0916",
+                                             "indicadores":  [
+                                                                 "040916 - Grado de desorientación",
+                                                                 "050916 - Capacidad para reconocer personas y lugares",
+                                                                 "080916 - Claridad del pensamiento"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Confusión aguda",
+                                 "formulacion":  "Confusión aguda R/C deprivación sensorial y desequilibrio neuroquímico E/P informes de alucinaciones auditivas y respuestas a estímulos no presentes.",
+                                 "clase":  "4. Cognición",
+                                 "dominio":  "5. Percepción/Cognición",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Proporcionar un ambiente tranquilo y bien iluminado.",
+                                                                 "Reorientar a la paciente periódicamente sobre el tiempo, lugar y persona.",
+                                                                 "Limitar el número de cuidadores para reducir la confusión.",
+                                                                 "Utilizar relojes y calendarios visibles para ayudar en la orientación temporal.",
+                                                                 "Hablar con la paciente sobre eventos actuales y familiares.",
+                                                                 "Corregir suavemente cualquier malinterpretación de la realidad."
+                                                             ],
+                                             "codigo":  "6440",
+                                             "intervencion":  "Manejo del delirio"
+                                         },
+                                 "codigo":  "00128"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Afrontamiento de problemas",
+                                             "codigo":  "1302",
+                                             "indicadores":  [
+                                                                 "011302 - Identifica patrones de afrontamiento efectivos",
+                                                                 "031302 - Utiliza estrategias de resolución de problemas",
+                                                                 "051302 - Busca apoyo social cuando es necesario"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Afrontamiento ineficaz",
+                                 "formulacion":  "Afrontamiento ineficaz R/C déficit de habilidades de afrontamiento y estrés crónico E/P conductas de evitación y expresiones de incapacidad para manejar el estrés.",
+                                 "clase":  "2. Respuestas de afrontamiento",
+                                 "dominio":  "9. Afrontamiento/Tolerancia al estrés",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Ayudar a la paciente a identificar situaciones estresantes y sus respuestas habituales.",
+                                                                 "Enseñar técnicas de relajación y manejo del estrés.",
+                                                                 "Fomentar la expresión de sentimientos y pensamientos en un ambiente seguro.",
+                                                                 "Proporcionar un espacio para que la paciente exprese sus preocupaciones.",
+                                                                 "Guiar en la exploración de opciones y toma de decisiones.",
+                                                                 "Ofrecer retroalimentación constructiva sobre comportamientos y pensamientos."
+                                                             ],
+                                             "codigo":  "5230",
+                                             "intervencion":  "Mejora del afrontamiento"
+                                         },
+                                 "codigo":  "00069"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Autoestima",
+                                             "codigo":  "1205",
+                                             "indicadores":  [
+                                                                 "021205 - Verbaliza autoaceptación",
+                                                                 "041205 - Reconoce cualidades personales positivas",
+                                                                 "071205 - Demuestra confianza en la toma de decisiones"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Baja autoestima situacional",
+                                 "formulacion":  "Baja autoestima situacional R/C rechazo social y percepción negativa de sí misma E/P evitación de interacciones sociales y falta de confianza en habilidades personales.",
+                                 "clase":  "2. Autoestima",
+                                 "dominio":  "6. Autopercepción",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Fomentar la expresión de sentimientos y pensamientos en un ambiente de apoyo.",
+                                                                 "Ayudar a la paciente a identificar fortalezas y logros personales.",
+                                                                 "Proporcionar retroalimentación positiva y reconocimiento de sus esfuerzos.",
+                                                                 "Involucrar a la familia en el proceso de cuidado, promoviendo su apoyo y comprensión.",
+                                                                 "Educar a la familia sobre la importancia de reforzar positivamente los logros de la paciente.",
+                                                                 "Facilitar la comunicación abierta entre la paciente y sus familiares."
+                                                             ],
+                                             "codigo":  "5400",
+                                             "intervencion":  "Mejora de la autoestima"
+                                         },
+                                 "codigo":  "00120"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Implicación social",
+                                             "codigo":  "1503",
+                                             "indicadores":  [
+                                                                 "031503 - Participa en actividades grupales",
+                                                                 "071503 - Inicia interacciones con otros",
+                                                                 "091503 - Expresa satisfacción con las relaciones sociales"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Aislamiento social",
+                                 "formulacion":  "Aislamiento social R/C desconfianza hacia los demás y miedo al rechazo E/P evita actividades grupales, se mantiene sola en espacios comunes y muestra falta de interés en establecer relaciones.",
+                                 "clase":  "3. Confort social",
+                                 "dominio":  "12. Confort",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Determinar el grado de apoyo familiar y otros sistemas de apoyo con los que cuenta la paciente.",
+                                                                 "Fomentar las relaciones con personas que tengan ideas y metas afines.",
+                                                                 "Proporcionar los servicios con una actitud de aprecio y apoyo.",
+                                                                 "Animar a la paciente a desarrollar relaciones con intereses en común.",
+                                                                 "Incentivar la sinceridad al presentarse y el respeto por los demás.",
+                                                                 "Promover la implicación en intereses nuevos."
+                                                             ],
+                                             "codigo":  "5440",
+                                             "intervencion":  "Aumentar los sistemas de apoyo"
+                                         },
+                                 "codigo":  "00053"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Autocuidados: comer",
+                                             "codigo":  "0303",
+                                             "indicadores":  [
+                                                                 "050303 - Selecciona alimentos adecuados",
+                                                                 "070303 - Prepara los alimentos de manera segura",
+                                                                 "100303 - Consume la cantidad necesaria de alimentos"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Déficit de autocuidado: alimentación",
+                                 "formulacion":  "Déficit de autocuidado: alimentación R/C falta de motivación y percepción negativa del entorno E/P ingesta insuficiente de alimentos y desinterés en la preparación de comidas.",
+                                 "clase":  "3. Confort social",
+                                 "dominio":  "12. Confort",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Determinar el grado de ayuda necesario para la alimentación.",
+                                                                 "Proporcionar asistencia durante las comidas, según sea necesario.",
+                                                                 "Fomentar la participación activa de la paciente en la alimentación.",
+                                                                 "Evaluar los hábitos alimentarios y preferencias de la paciente.",
+                                                                 "Proporcionar información sobre la importancia de una dieta equilibrada.",
+                                                                 "Establecer metas realistas para mejorar la ingesta nutricional."
+                                                             ],
+                                             "codigo":  "1803",
+                                             "intervencion":  "Ayuda con los autocuidados: alimentación"
+                                         },
+                                 "codigo":  "00102"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Sueño",
+                                             "codigo":  "0004",
+                                             "indicadores":  [
+                                                                 "030004 - Horas de sueño",
+                                                                 "040004 - Patrón de sueño",
+                                                                 "050004 - Calidad del sueño"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Insomnio",
+                                 "formulacion":  "Insomnio R/C ansiedad y alteraciones del estado de ánimo E/P dificultad para conciliar el sueño, despertares frecuentes durante la noche y fatiga durante el día.",
+                                 "clase":  "1. Sueño/Reposo",
+                                 "dominio":  "4. Actividad/Reposo",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Animar a la paciente a establecer una rutina para la hora de acostarse.",
+                                                                 "Ajustar el ambiente (luz, ruido, temperatura) para favorecer el sueño.",
+                                                                 "Limitar la ingesta de cafeína y otros estimulantes antes de acostarse.",
+                                                                 "Ayudar a identificar situaciones que generan ansiedad.",
+                                                                 "Enseñar técnicas de relajación, como respiración profunda o meditación.",
+                                                                 "Proporcionar información sobre la relación entre ansiedad y patrones de sueño."
+                                                             ],
+                                             "codigo":  "1850",
+                                             "intervencion":  "Mejorar el sueño"
+                                         },
+                                 "codigo":  "00095"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Autocontrol de la agresión",
+                                             "codigo":  "1406",
+                                             "indicadores":  [
+                                                                 "021406 - Reconoce señales de advertencia de la agresión",
+                                                                 "041406 - Utiliza técnicas de relajación para manejar la ira",
+                                                                 "061406 - Evita conductas agresivas"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Control de impulsos ineficaz",
+                                 "formulacion":  "Control de impulsos ineficaz R/C impulsividad y frustración no gestionada E/P amenazas verbales e intentos de agresión física.",
+                                 "clase":  "4. Cognición",
+                                 "dominio":  "5. Percepción/Cognición",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Establecer una relación terapéutica basada en la confianza.",
+                                                                 "Identificar con la paciente los desencadenantes de su agresión.",
+                                                                 "Enseñar técnicas de manejo de la ira, como respiración profunda o tiempo fuera.",
+                                                                 "Reforzar positivamente las conductas no agresivas.",
+                                                                 "Establecer límites claros y consistentes respecto a las conductas aceptables.",
+                                                                 "Proporcionar retroalimentación inmediata sobre las conductas impulsivas."
+                                                             ],
+                                             "codigo":  "4920",
+                                             "intervencion":  "Manejo de la agresión"
+                                         },
+                                 "codigo":  "00222"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Habilidades de interacción social",
+                                             "codigo":  "1502",
+                                             "indicadores":  [
+                                                                 "031502 - Inicia conversaciones de manera apropiada",
+                                                                 "041502 - Mantiene contacto visual durante las interacciones",
+                                                                 "061502 - Responde adecuadamente en situaciones sociales"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Deterioro de la interacción social",
+                                 "formulacion":  "Deterioro de la interacción social R/C ansiedad social y habilidades sociales deficientes E/P dificultad para iniciar conversaciones, respuestas inapropiadas en interacciones y evitación de contacto visual.",
+                                 "clase":  "3. Desempeño del rol",
+                                 "dominio":  "7. Rol/Relaciones",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Animar a la paciente a participar en actividades grupales que le resulten de interés.",
+                                                                 "Proporcionar retroalimentación positiva sobre sus esfuerzos en interacciones sociales.",
+                                                                 "Enseñar técnicas de comunicación efectiva, como mantener contacto visual y escuchar activamente.",
+                                                                 "Realizar sesiones de práctica de habilidades sociales en un entorno seguro.",
+                                                                 "Modelar comportamientos sociales apropiados para que la paciente los observe.",
+                                                                 "Proporcionar oportunidades para practicar nuevas habilidades en situaciones reales."
+                                                             ],
+                                             "codigo":  "5100",
+                                             "intervencion":  "Potenciación de la socialización"
+                                         },
+                                 "codigo":  "00052"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Conocimiento: proceso de la enfermedad",
+                                             "codigo":  "1803",
+                                             "indicadores":  [
+                                                                 "031803 - Descripción de la enfermedad",
+                                                                 "051803 - Reconocimiento de los síntomas",
+                                                                 "071803 - Comprensión de las causas y factores de riesgo"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Conocimientos deficientes sobre el manejo de la enfermedad",
+                                 "formulacion":  "Conocimientos deficientes sobre el manejo de la enfermedad R/C falta de información y comprensión sobre el trastorno mental E/P preguntas frecuentes sobre la enfermedad y malinterpretación de los síntomas.",
+                                 "clase":  "4. Cognición",
+                                 "dominio":  "5. Percepción/Cognición",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Proporcionar información clara y comprensible sobre el trastorno mental.",
+                                                                 "Utilizar materiales educativos adecuados al nivel de comprensión de la paciente.",
+                                                                 "Responder a las preguntas de manera honesta y precisa.",
+                                                                 "Explicar la finalidad de cada medicamento, su dosificación y posibles efectos secundarios.",
+                                                                 "Instruir sobre la importancia de la adherencia al régimen farmacológico.",
+                                                                 "Proporcionar estrategias para manejar efectos secundarios comunes."
+                                                             ],
+                                             "codigo":  "5602",
+                                             "intervencion":  "Enseñanza: proceso de enfermedad"
+                                         },
+                                 "codigo":  "00126"
+                             }
+                         ]
+    },
+    {
+        "id":  "PAE-047",
+        "titulo":  "Fractura expuesta por proyectil de arma de fuego en adolescente",
+        "patologia":  "Fractura expuesta por proyectil de arma de fuego (PAF) en pierna izquierda",
+        "area":  "Cirugía",
+        "perfilPaciente":  "Adolescente masculino de 13 años (D.C.A.) hospitalizado en servicio de cirugía acompañado de su madre por fractura expuesta por PAF en extremidad inferior izquierda.",
+        "signosVitales":  "T° 36.0 °C, FR 20 rpm, FC 79 lpm, SpO₂ 98 % sin oxígeno suplementario.",
+        "resumen":  "Adolescente de 13 años con fractura expuesta por proyectil de arma de fuego (PAF) en pierna izquierda. Se encuentra lúcido, orientado, ventilando espontáneamente (SpO₂ 98 %), hemodinámicamente estable, pero con facies de dolor intenso, ansiedad y temor frente a una posible reintervención quirúrgica. Tratamiento EV: ceftriaxona 500 mg c/12 h, clindamicina 300 mg c/8 h y metamizol 500 mg PRN.",
+        "diagnosticosMedicos":  [
+                                    "Fractura expuesta por proyectil de arma de fuego (PAF) en pierna izquierda"
+                                ],
+        "palabrasClave":  [
+                              "fractura expuesta",
+                              "PAF",
+                              "arma de fuego",
+                              "cirugía",
+                              "traumatología",
+                              "adolescente",
+                              "ceftriaxona",
+                              "clindamicina",
+                              "metamizol"
+                          ],
+        "nivel_acceso":  "premium",
+        "diagnosticos":  [
+                             {
+                                 "noc":  {
+                                             "resultado":  "Nivel del dolor",
+                                             "codigo":  "2102",
+                                             "indicadores":  [
+                                                                 "071202 - Expresiones faciales de dolor",
+                                                                 "081202 - Inquietud"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Dolor agudo",
+                                 "formulacion":  "Dolor agudo R/C agentes lesivos físicos (fractura expuesta) E/P expresión de facies de dolor y verbalización de dolor intenso.",
+                                 "clase":  "1. Confort físico",
+                                 "dominio":  "12. Confort",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Determinar el nivel actual de comodidad y el nivel deseado utilizando una escala de medición del dolor apropiada.",
+                                                                 "Comprobar las órdenes médicas en cuanto al medicamento, dosis y frecuencia del analgésico prescrito.",
+                                                                 "Asegurar que se mantenga la dosis precisa las 24 horas.",
+                                                                 "Controlar los signos vitales antes y después de la administración de los analgésicos.",
+                                                                 "Instruir al paciente y a su familia sobre el uso de analgésicos y estrategias para disminuir los efectos secundarios."
+                                                             ],
+                                             "codigo":  "2210",
+                                             "intervencion":  "Administración de analgésicos"
+                                         },
+                                 "codigo":  "00132"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Integridad tisular: piel y membranas mucosas",
+                                             "codigo":  "1101",
+                                             "indicadores":  [
+                                                                 "111101 - Lesiones cutáneas",
+                                                                 "141101 - Tejido cicatricial"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Deterioro de la integridad tisular",
+                                 "formulacion":  "Deterioro de la integridad tisular R/C factores externos (traumatismo - fractura) E/P exposición del tejido debajo de la epidermis.",
+                                 "clase":  "2. Lesión física",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Monitorizar las características de la herida, incluyendo drenaje, color, tamaño y olor.",
+                                                                 "Administrar cuidados del sitio de incisión, según sea necesario.",
+                                                                 "Mantener una técnica de vendaje estéril al realizar los cuidados de la herida.",
+                                                                 "Inspeccionar la herida cada vez que se realiza el cambio de vendaje.",
+                                                                 "Cambiar de posición al paciente como mínimo cada 2 horas, según corresponda."
+                                                             ],
+                                             "codigo":  "3660",
+                                             "intervencion":  "Cuidados de las heridas"
+                                         },
+                                 "codigo":  "00044"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Nivel de miedo",
+                                             "codigo":  "1210",
+                                             "indicadores":  [
+                                                                 "021210 - Temor verbalizado"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Temor",
+                                 "formulacion":  "Temor R/C reintervención quirúrgica E/P expresa tensión y temor.",
+                                 "clase":  "2. Respuestas de afrontamiento",
+                                 "dominio":  "9. Afrontamiento/Tolerancia al estrés",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Informar al paciente y a la familia acerca de la fecha, hora y lugar programados para la cirugía.",
+                                                                 "Evaluar la ansiedad del paciente y de la familia respecto a la cirugía.",
+                                                                 "Reforzar la confianza del paciente en el personal involucrado.",
+                                                                 "Corregir las expectativas poco realistas de la cirugía.",
+                                                                 "Dar tiempo al paciente para que practique y se prepare para los acontecimientos que sucederán."
+                                                             ],
+                                             "codigo":  "5610",
+                                             "intervencion":  "Enseñanza: prequirúrgica"
+                                         },
+                                 "codigo":  "00148"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Control del riesgo: proceso infeccioso",
+                                             "codigo":  "1924",
+                                             "indicadores":  [
+                                                                 "041924 - Identifica el riesgo de infección en las actividades diarias",
+                                                                 "121924 - Mantiene un entorno limpio",
+                                                                 "131924 - Utiliza estrategias para desinfectar suministros"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Riesgo de infección de la herida quirúrgica",
+                                 "formulacion":  "Riesgo de infección de la herida quirúrgica R/C procedimientos invasivos e implante quirúrgico.",
+                                 "clase":  "1. Infección",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Verificar la integridad del embalaje estéril.",
+                                                                 "Abrir los suministros y los instrumentos estériles utilizando técnicas asépticas.",
+                                                                 "Administrar la antibioterapia apropiada (ceftriaxona y clindamicina EV).",
+                                                                 "Aplicar y fijar los vendajes quirúrgicos."
+                                                             ],
+                                             "codigo":  "6545",
+                                             "intervencion":  "Control de infecciones: perioperatorio"
+                                         },
+                                 "codigo":  "00266"
+                             }
+                         ]
+    },
+    {
+        "id":  "PAE-048",
+        "titulo":  "Postoperatorio de apendicitis aguda complicada en cirugía",
+        "patologia":  "Apendicitis aguda complicada con riesgo de peritonitis (postapendicectomía)",
+        "area":  "Cirugía",
+        "perfilPaciente":  "Paciente masculino de 28 años, procedente de Moyobamba, postoperado inmediato de apendicectomía de urgencia bajo anestesia general por apendicitis aguda complicada con riesgo de peritonitis.",
+        "signosVitales":  "T° 36.5 °C, FR 20 rpm, FC 76 lpm, PA 100/60 mmHg, SpO₂ 97 % (FiO₂ 21 %).",
+        "resumen":  "Varón de 28 años ingresado por dolor abdominal migratorio de 48 h hacia fosa ilíaca derecha, náuseas, fiebre, leucocitosis (15,800/mm³, neutrófilos 82 %, PCR 48 mg/L) y signo de McBurney positivo. Intervenido de apendicectomía de urgencia. En URPA ventila espontáneamente con herida quirúrgica limpia y escaso drenaje serohemático, abdomen doloroso a la palpación profunda, ausencia de ruidos hidroaéreos, movilidad limitada por dolor y ansiedad postoperatoria. Tratamiento EV: metronidazol 500 mg c/8 h, ceftriaxona 1 g c/12 h, paracetamol 1 g c/8 h, ketorolaco 30 mg c/12 h y ondansetrón 4 mg c/8 h PRN.",
+        "diagnosticosMedicos":  [
+                                    "Apendicitis aguda complicada",
+                                    "Postoperatorio de apendicectomía"
+                                ],
+        "palabrasClave":  [
+                              "apendicitis aguda",
+                              "apendicectomía",
+                              "postoperatorio",
+                              "cirugía",
+                              "URPA",
+                              "íleo reflejo",
+                              "metronidazol",
+                              "ceftriaxona",
+                              "ketorolaco"
+                          ],
+        "nivel_acceso":  "premium",
+        "diagnosticos":  [
+                             {
+                                 "noc":  {
+                                             "resultado":  "Nivel de ansiedad",
+                                             "codigo":  "1211",
+                                             "indicadores":  [
+                                                                 "121120 - Aumento de la frecuencia del pulso",
+                                                                 "121121 - Aumento de la frecuencia respiratoria",
+                                                                 "121123 - Sudoración"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Dolor agudo",
+                                 "formulacion":  "Dolor agudo R/C agentes lesivos físicos (traumatismo quirúrgico) E/P expresión verbal del dolor, conducta protectora, calificación EVA 7/10 y movilidad limitada.",
+                                 "clase":  "1. Confort físico",
+                                 "dominio":  "12. Confort",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Valorar el dolor con escala EVA antes y después de administrar analgesia.",
+                                                                 "Administrar analgésicos prescritos (paracetamol, ketorolaco) respetando dosis, horarios y vía.",
+                                                                 "Observar signos no verbales de dolor (facies de molestia, rigidez, conductas defensivas).",
+                                                                 "Aplicar técnicas no farmacológicas como respiración profunda y relajación progresiva.",
+                                                                 "Brindar educación al paciente sobre el manejo del dolor y el uso seguro de los analgésicos.",
+                                                                 "Favorecer un entorno tranquilo, reduciendo ruidos y estímulos molestos en la unidad."
+                                                             ],
+                                             "codigo":  "1410",
+                                             "intervencion":  "Manejo del dolor: agudo"
+                                         },
+                                 "codigo":  "00132"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Nivel de ansiedad",
+                                             "codigo":  "1211",
+                                             "indicadores":  [
+                                                                 "121117 - Ansiedad verbalizada",
+                                                                 "121104 - Angustia"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Ansiedad",
+                                 "formulacion":  "Ansiedad R/C amenaza a la integridad física (cirugía reciente) y percepción de la situación de salud E/P expresión verbal de temor, inquietud, tensión facial y preocupación por complicaciones.",
+                                 "clase":  "2. Respuestas de afrontamiento",
+                                 "dominio":  "9. Afrontamiento/Tolerancia al estrés",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Realizar entrevista estructurada con el paciente para explorar sus miedos e inquietudes.",
+                                                                 "Informar detalladamente sobre el procedimiento, cuidados, tiempos de recuperación y sensaciones postoperatorias.",
+                                                                 "Fomentar el acompañamiento de familiares durante la atención perioperatoria temprana.",
+                                                                 "Enseñar técnicas básicas de respiración diafragmática para controlar la ansiedad.",
+                                                                 "Evaluar sistemáticamente signos físicos asociados a ansiedad (taquicardia, agitación, tensión).",
+                                                                 "Crear un ambiente tranquilo en la unidad, minimizando ruidos y estimulando el descanso."
+                                                             ],
+                                             "codigo":  "5820",
+                                             "intervencion":  "Disminución de la ansiedad"
+                                         },
+                                 "codigo":  "00400"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Movilidad",
+                                             "codigo":  "0208",
+                                             "indicadores":  [
+                                                                 "020801 - Mantenimiento del equilibrio",
+                                                                 "020810 - Marcha",
+                                                                 "020805 - Realización del traslado"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Deterioro de la movilidad física",
+                                 "formulacion":  "Deterioro de la movilidad física R/C dolor postoperatorio, debilidad y restricción por incisión abdominal E/P dificultad para cambiar de posición y necesidad de ayuda para incorporarse o caminar.",
+                                 "clase":  "2. Actividad/Ejercicio",
+                                 "dominio":  "4. Actividad/Reposo",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Establecer conversación cordial antes de iniciar la movilización, explicando paso a paso el procedimiento.",
+                                                                 "Evaluar el nivel de dolor y movilidad antes de iniciar la transferencia, ajustando la técnica.",
+                                                                 "Ofrecer apoyo físico seguro durante el traslado cama-silla empleando mecánica corporal adecuada.",
+                                                                 "Involucrar al paciente en la medida de lo posible indicándole cómo colocar manos y peso corporal.",
+                                                                 "Asegurar alineación corporal, comodidad y accesibilidad al timbre al finalizar la transferencia."
+                                                             ],
+                                             "codigo":  "1806",
+                                             "intervencion":  "Ayuda con el autocuidado: transferencia"
+                                         },
+                                 "codigo":  "00085"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Integridad tisular: piel y membranas mucosas",
+                                             "codigo":  "1101",
+                                             "indicadores":  [
+                                                                 "110113 - Integridad de la piel",
+                                                                 "110115 - Lesiones cutáneas",
+                                                                 "110104 - Hidratación"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Integridad de la piel comprometida",
+                                 "formulacion":  "Integridad de la piel comprometida R/C agente mecánico (incisión quirúrgica abdominal) y disminución de la movilidad E/P presencia de herida quirúrgica con apósito y drenaje serohemático escaso.",
+                                 "clase":  "2. Lesión física",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Inspeccionar diariamente la herida para evaluar color, eritema, edema, calor, secreción o signos de dehiscencia.",
+                                                                 "Limpiar alrededor de la incisión con solución antiséptica (povidona yodada) usando técnica limpia de dentro hacia afuera.",
+                                                                 "Cambiar el apósito según la cantidad de exudado o si está húmedo, contaminado o saturado.",
+                                                                 "Registrar características de secreciones (cantidad, color, olor) y notificar cambios anormales.",
+                                                                 "Enseñar al paciente y familiar el cuidado básico de la herida y signos de alarma.",
+                                                                 "Evaluar factores que puedan retrasar la cicatrización en cada turno."
+                                                             ],
+                                             "codigo":  "3440",
+                                             "intervencion":  "Cuidados del sitio de incisión"
+                                         },
+                                 "codigo":  "00046"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Función gastrointestinal",
+                                             "codigo":  "1015",
+                                             "indicadores":  [
+                                                                 "101508 - Ruidos intestinales",
+                                                                 "101525 - Tiempo de vaciado gástrico",
+                                                                 "101503 - Frecuencia de las deposiciones"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Movilidad gastrointestinal deteriorada",
+                                 "formulacion":  "Movilidad gastrointestinal deteriorada R/C efecto de la anestesia general y manipulación intestinal durante la cirugía E/P ausencia de ruidos hidroaéreos, distensión abdominal y falta de eliminación intestinal.",
+                                 "clase":  "2. Función gastrointestinal",
+                                 "dominio":  "3. Eliminación e intercambio",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Promover la deambulación temprana asistida para estimular el peristaltismo.",
+                                                                 "Auscultar ruidos hidroaéreos y valorar distensión abdominal por turno.",
+                                                                 "Iniciar dieta progresiva (líquidos a dieta blanda) según tolerancia oral e indicación médica.",
+                                                                 "Monitorizar eliminación de flatos y primera deposición postoperatoria.",
+                                                                 "Verificar que dispositivos de drenaje y vía venosa estén asegurados y sin tracción."
+                                                             ],
+                                             "codigo":  "2920",
+                                             "intervencion":  "Precauciones quirúrgicas"
+                                         },
+                                 "codigo":  "00423"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Severidad de la infección",
+                                             "codigo":  "0703",
+                                             "indicadores":  [
+                                                                 "070302 - Presencia de enrojecimiento en el sitio de la herida",
+                                                                 "070305 - Presencia de secreción purulenta",
+                                                                 "070308 - Aumento de la temperatura corporal"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Riesgo de infección de la herida quirúrgica",
+                                 "formulacion":  "Riesgo de infección de la herida quirúrgica R/C incisión quirúrgica abdominal, presencia de drenaje y disminución de defensas locales.",
+                                 "clase":  "1. Infección",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Observar diariamente la herida quirúrgica para detectar signos de infección local (eritema, calor, exudado, mal olor).",
+                                                                 "Vigilar signos sistémicos de infección como fiebre, taquicardia y malestar general.",
+                                                                 "Mantener técnica aséptica rigurosa al manipular la herida, apósitos y drenajes.",
+                                                                 "Limitar el número de visitas o restringir el acceso en caso de sospecha de contagio.",
+                                                                 "Fomentar la respiración y tos profunda para prevenir infecciones respiratorias secundarias.",
+                                                                 "Enseñar al paciente y a la familia sobre signos de infección y cuándo comunicarlos."
+                                                             ],
+                                             "codigo":  "6550",
+                                             "intervencion":  "Protección contra las infecciones"
+                                         },
+                                 "codigo":  "00500"
+                             },
+                             {
+                                 "noc":  {
+                                             "resultado":  "Control del riesgo: caídas",
+                                             "codigo":  "1939",
+                                             "indicadores":  [
+                                                                 "193902 - Identifica los factores de riesgo de caídas",
+                                                                 "193909 - Utiliza dispositivos de ayuda para reducir el riesgo de caídas",
+                                                                 "193914 - Realiza ejercicios regulares para mantener la fuerza y el equilibrio"
+                                                             ]
+                                         },
+                                 "etiqueta":  "Riesgo de caídas en adultos",
+                                 "formulacion":  "Riesgo de caídas en adultos R/C movilidad limitada, dolor postoperatorio y debilidad física.",
+                                 "clase":  "2. Lesión física",
+                                 "dominio":  "11. Seguridad/Protección",
+                                 "nic":  {
+                                             "actividades":  [
+                                                                 "Identificar al paciente como de alto riesgo mediante señalización visual junto a la cama.",
+                                                                 "Mantener la cama en posición baja, con barandas elevadas y ruedas bloqueadas.",
+                                                                 "Asegurar que el entorno esté libre de obstáculos (cables, objetos, derrames).",
+                                                                 "Proporcionar calzado antideslizante al paciente.",
+                                                                 "Fomentar el uso del botón de llamada y asistir durante los cambios de posición o traslado.",
+                                                                 "Educar al paciente y acompañante sobre el riesgo de caídas y medidas preventivas básicas."
+                                                             ],
+                                             "codigo":  "6490",
+                                             "intervencion":  "Prevención de caídas"
+                                         },
+                                 "codigo":  "00303"
+                             }
+                         ]
     }
 ]
