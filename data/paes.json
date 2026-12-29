@@ -7098,5 +7098,244 @@
         ]
       }
     ]
+  },
+  {
+    "id": "PAE-031",
+    "titulo": "PAE en reci?n nacido a t?rmino con SDR, sepsis probable y riesgo metab?lico",
+    "patologia": "S?ndrome de dificultad respiratoria (probable TTRN), sepsis neonatal probable y riesgo metab?lico",
+    "area": "Neonatolog?a / Intermedios",
+    "paciente": "Reci?n nacido masculino de 4 d?as de vida, EG 39 4/7 semanas, AEG (caso anonimizado)",
+    "resumen": "Neonato a t?rmino producto de ces?rea, con antecedente de dificultad respiratoria y ox?geno en hood, ruptura de membranas de ~24 h, hemocultivo pendiente, leucocitos 15,50 ?10?/?L, abastonados 6 %, antibioticoterapia EV (ampicilina + gentamicina), p?rdida ponderal de 8,18 % y succi?n en mejor?a progresiva.",
+    "signosVitales": "T? 37,1 ?C ? FC 148 lpm ? FR 44 rpm ? SpO? 99 % ? Peso nacer: 3385 g ? Peso actual: 3108 g (?8,18 %) ? HGT: 142 mg/dL ? Flujo urinario: 5,3 mL/kg/h ? BH: ?52,71 mL",
+    "diagnosticosMedicos": [
+      "Reci?n nacido a t?rmino (39 semanas) adecuado para la edad gestacional",
+      "S?ndrome de dificultad respiratoria por probable taquipnea transitoria del reci?n nacido tratada",
+      "Sepsis neonatal probable",
+      "Riesgo metab?lico"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00032",
+        "diagnostico": "Patr?n respiratorio ineficaz",
+        "dominio": "Dominio 4: Actividad/reposo",
+        "clase": "Clase 4: Respuestas cardiovasculares y pulmonares",
+        "prioridad": "Alta",
+        "relacionadoCon": "Proceso de adaptaci?n pulmonar neonatal y retenci?n transitoria de l?quido pulmonar",
+        "evidenciadoPor": "Dificultad respiratoria desde el nacimiento, necesidad de oxigenoterapia mediante hood e intolerancia inicial al retiro del ox?geno",
+        "noc": [
+          {
+            "codigo": "0403",
+            "resultado": "Funci?n respiratoria: ventilaci?n",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase E: Cardiopulmonar",
+            "indicadores": [
+              "040301 Frecuencia respiratoria",
+              "040302 Ritmo respiratorio",
+              "040303 Profundidad de la inspiraci?n"
+            ],
+            "escala": "Inicial: 2 (Desviaci?n sustancial del rango normal) ? Diana: 4 (+2) ? Final: 4"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3350",
+            "intervencion": "Monitorizaci?n respiratoria",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase K: Manejo respiratorio",
+            "actividades": [
+              "Valorar y registrar la frecuencia, profundidad, ritmo y regularidad respiratoria durante un minuto completo y en reposo.",
+              "Observar continuamente signos de dificultad respiratoria (aleteo nasal, quejido espiratorio, tiraje intercostal o subcostal, retracci?n xifoidea, cianosis o apnea).",
+              "Monitorizar la saturaci?n perif?rica de ox?geno y correlacionarla con coloraci?n, FR, FC y estado de respuesta.",
+              "Auscultar bilateralmente los campos pulmonares valorando entrada de aire, simetr?a del murmullo vesicular y ruidos agregados.",
+              "Mantener posici?n supina con cabeza y cuello en alineaci?n neutra; agrupar cuidados para evitar manipulaci?n innecesaria."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00295",
+        "diagnostico": "Respuesta ineficaz de succi?n-degluci?n en el lactante",
+        "dominio": "Dominio 13: Crecimiento/desarrollo",
+        "clase": "Clase 2: Desarrollo",
+        "prioridad": "Alta",
+        "relacionadoCon": "Alteraci?n transitoria de la coordinaci?n succi?n-degluci?n-respiraci?n",
+        "evidenciadoPor": "Succi?n inicialmente disminuida, necesidad de administrar alimentaci?n mediante succi?n, goteo o gavage y mejor?a progresiva de la succi?n",
+        "noc": [
+          {
+            "codigo": "1012",
+            "resultado": "Estado de degluci?n: fase oral",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase K: Digesti?n y nutrici?n",
+            "indicadores": [
+              "101211 Eficacia de la succi?n"
+            ],
+            "escala": "Inicial: 3 (Moderadamente comprometido) ? Diana: 4 (+1) ? Final: 4 (Levemente comprometido)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1860",
+            "intervencion": "Terapia de degluci?n",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase D: Apoyo nutricional",
+            "actividades": [
+              "Valorar antes de cada alimentaci?n la capacidad de iniciar y mantener la succi?n y el reflejo de b?squeda.",
+              "Colocar al reci?n nacido en posici?n semincorporada con cabeza y cuello en alineaci?n neutra.",
+              "Proporcionar estimulaci?n oral suave y succi?n no nutritiva antes de la alimentaci?n.",
+              "Controlar durante la alimentaci?n la FR, SpO?, coloraci?n y presencia de tos o atragantamiento.",
+              "Administrar la alimentaci?n lentamente respetando las pausas espont?neas; suspender ante signos de fatiga o desorganizaci?n."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "diagnostico": "Ingesta nutricional inadecuada",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 1: Ingesti?n",
+        "prioridad": "Media",
+        "relacionadoCon": "Respuesta ineficaz de succi?n-degluci?n y dificultad para completar la alimentaci?n exclusivamente por succi?n",
+        "evidenciadoPor": "P?rdida ponderal acumulada de 277 g (8,18 % del peso de nacimiento), succi?n inicialmente disminuida y necesidad de complementar con gavage",
+        "noc": [
+          {
+            "codigo": "1020",
+            "resultado": "Estado nutricional del lactante",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase K: Digesti?n y nutrici?n",
+            "indicadores": [
+              "102026 Ingesta oral de l?quidos",
+              "102046 Crecimiento"
+            ],
+            "escala": "Inicial: 2 (Desviaci?n sustancial del rango normal) ? Diana: 4 (+2) ? Final: 4 (Desviaci?n leve)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1160",
+            "intervencion": "Monitorizaci?n nutricional",
+            "dominio": "Dominio 1: Fisiol?gico b?sico",
+            "clase": "Clase D: Apoyo nutricional",
+            "actividades": [
+              "Controlar y registrar diariamente el peso utilizando la misma balanza, a la misma hora y sin ropa ni pa?al.",
+              "Registrar en cada toma el tipo de leche, volumen prescrito, volumen ofrecido, cantidad ingerida y v?a utilizada.",
+              "Valorar tolerancia alimentaria observando distensi?n abdominal, v?mitos o regurgitaci?n.",
+              "Favorecer leche materna directa o extra?da (45 a 48 mL cada 3 horas).",
+              "Controlar el balance h?drico registrando ingresos, diuresis, deposiciones y otras p?rdidas."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00004",
+        "diagnostico": "Riesgo de infecci?n",
+        "dominio": "Dominio 11: Seguridad/protecci?n",
+        "clase": "Clase 1: Infecci?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "Inmadurez de las defensas inmunol?gicas neonatal, ruptura prolongada de membranas (~24 h), v?a venosa perif?rica y exposici?n a procedimientos invasivos",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0702",
+            "resultado": "Estado inmune",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase H: Respuesta inmune",
+            "indicadores": [
+              "070212 T?tulos de anticuerpos",
+              "070223 Resistencia a las infecciones"
+            ],
+            "escala": "Inicial: 4 (Levemente comprometido) ? Diana: 5 (+1) ? Final: 5 (No comprometido)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6550",
+            "intervencion": "Protecci?n contra las infecciones",
+            "dominio": "Dominio 4: Seguridad",
+            "clase": "Clase V: Manejo del riesgo",
+            "actividades": [
+              "Realizar higiene de manos antes y despu?s de todo contacto con el reci?n nacido, su unidad y dispositivos.",
+              "Aplicar t?cnica as?ptica al manipular la v?a venosa perif?rica, administrar medicamentos EV y cambiar conexiones.",
+              "Valorar el sitio de inserci?n de la v?a perif?rica en cada turno buscando eritema, calor, edema o induraci?n.",
+              "Monitorizar y registrar T?, FC, FR, SpO?, coloraci?n, perfusi?n, actividad y tolerancia alimentaria.",
+              "Vigilar resultados de hemograma y hemocultivo, y administrar ampicilina y gentamicina seg?n prescripci?n."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00039",
+        "diagnostico": "Riesgo de aspiraci?n",
+        "dominio": "Dominio 11: Seguridad/protecci?n",
+        "clase": "Clase 2: Lesi?n f?sica",
+        "prioridad": "Media",
+        "relacionadoCon": "Respuesta inicialmente ineficaz de succi?n-degluci?n, alteraci?n transitoria de la coordinaci?n succi?n-degluci?n-respiraci?n y alimentaci?n por gavage",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "1935",
+            "resultado": "Control del riesgo: aspiraci?n",
+            "dominio": "Dominio IV: Conocimiento y conducta de salud",
+            "clase": "Clase T: Control del riesgo",
+            "indicadores": [
+              "193502 Identifica los factores de riesgo de aspiraci?n",
+              "193509 Se coloca en posici?n vertical para alimentaci?n"
+            ],
+            "escala": "Inicial: 4 (Frecuentemente demostrado) ? Diana: 5 (+1) ? Final: 5 (Siempre demostrado)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "3200",
+            "intervencion": "Precauciones en la aspiraci?n",
+            "dominio": "Dominio 4: Seguridad",
+            "clase": "Clase V: Manejo del riesgo",
+            "actividades": [
+              "Valorar antes de cada toma el estado de alerta, reflejo de b?squeda y succi?n, degluci?n y FR.",
+              "Colocar al reci?n nacido en posici?n semincorporada con cabeza y cuello en alineaci?n neutra.",
+              "Administrar la alimentaci?n lentamente respetando el ritmo y las pausas respiratorias.",
+              "Vigilar durante y despu?s de la toma tos, atragantamiento, cianosis, salida de leche por boca/nariz, apnea o bradicardia.",
+              "Si se utiliza gavage, comprobar ubicaci?n y permeabilidad de la sonda antes de administrar el alimento."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00420",
+        "diagnostico": "Riesgo de volumen de l?quido inadecuado",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 5: Hidrataci?n",
+        "prioridad": "Media",
+        "relacionadoCon": "P?rdida ponderal neonatal (8,18 %), ingesta oral inicialmente limitada por succi?n disminuida y balance h?drico negativo (?52,71 mL)",
+        "evidenciadoPor": "",
+        "noc": [
+          {
+            "codigo": "0601",
+            "resultado": "Equilibrio h?drico",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase G: L?quidos y electr?litos",
+            "indicadores": [
+              "060107 Balance de entradas y salidas en 24 horas",
+              "060127 Diuresis"
+            ],
+            "escala": "Inicial: 4 (Levemente comprometido) ? Diana: 5 (+1) ? Final: 4"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4130",
+            "intervencion": "Monitorizaci?n de l?quidos",
+            "dominio": "Dominio 2: Fisiol?gico complejo",
+            "clase": "Clase N: Manejo de la perfusi?n tisular",
+            "actividades": [
+              "Registrar estrictamente los ingresos especificando tipo y volumen de leche por succi?n o gavage.",
+              "Cuantificar egresos mediante pesaje de pa?ales y registrar frecuencia y caracter?sticas de diuresis, deposiciones y v?mitos.",
+              "Controlar diariamente el peso con la misma balanza, antes de la alimentaci?n y sin ropa ni pa?al.",
+              "Valorar en cada turno mucosas, fontanelas, elasticidad cut?nea y llenado capilar.",
+              "Calcular balance h?drico y flujo urinario (mL/kg/h) al finalizar el turno compar?ndolo con registros previos."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
