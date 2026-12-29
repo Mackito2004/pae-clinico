@@ -7337,5 +7337,208 @@
         ]
       }
     ]
+  },
+  {
+    "id": "PAE-032",
+    "titulo": "PAE en adolescente con ITU y probable pielonefritis aguda",
+    "patologia": "Infecci?n del tracto urinario (ITU) en resoluci?n con probable pielonefritis aguda",
+    "area": "Pediatr?a",
+    "paciente": "Paciente adolescente femenina de 14 a?os (caso anonimizado)",
+    "resumen": "Adolescente de 14 a?os con cuadro de 5 d?as de dolor abdominal y lumbar (EVA 5/10), n?useas, v?mitos postprandiales, hiporexia e intolerancia oral inicial. Laboratorio con leucocitosis leve (10.90 ?10?/L), neutrofilia (71 %), PCR 2.19 mg/dL y examen de orina con aspecto turbio, leucocitos 20?25/campo, bacterias regulares, hemat?es 4?6/campo, prote?nas (+) y cetonas 2++. Manejo con NaCl 0.9 % EV, amikacina, metamizol y ondansetr?n.",
+    "signosVitales": "FC 90?120 lpm ? FR 20 rpm ? PA 90/60 mmHg ? T? 36.2?37 ?C ? SpO? 96?97 % (FiO? 21 %) ? Glasgow 15/15 ? PPL derecha positiva",
+    "diagnosticosMedicos": [
+      "Infecci?n del tracto urinario en resoluci?n",
+      "Probable pielonefritis aguda (pendiente de ecograf?a renal)",
+      "Dolor abdominal/lumbar asociado a proceso infeccioso urinario",
+      "N?useas y v?mitos con intolerancia inicial a la v?a oral"
+    ],
+    "diagnosticos": [
+      {
+        "codigo": "00132",
+        "diagnostico": "Dolor agudo",
+        "dominio": "Dominio 12: Confort",
+        "clase": "Clase 1: Confort f?sico",
+        "prioridad": "Alta",
+        "relacionadoCon": "Proceso inflamatorio e infeccioso del tracto urinario, probable compromiso renal y respuesta inflamatoria local",
+        "evidenciadoPor": "Verbalizaci?n de dolor abdominal y lumbar, EVA 5/10, dolor a la palpaci?n abdominal, pu?o percusi?n lumbar derecha positiva y facies de malestar",
+        "noc": [
+          {
+            "codigo": "2102",
+            "resultado": "Nivel del dolor",
+            "dominio": "Dominio V: Salud y calidad de vida",
+            "clase": "Clase V: Sintomatolog?a",
+            "indicadores": [
+              "210201 Intensidad del dolor referido",
+              "210206 Expresiones faciales de dolor"
+            ],
+            "escala": "Inicio: 3 (Moderado) ? T?rmino: 4 (Leve)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1410",
+            "intervencion": "Manejo del dolor: agudo",
+            "dominio": "Dominio 1: Fisiol?gico: b?sico",
+            "clase": "Clase E: Favorecimiento del confort f?sico",
+            "actividades": [
+              "Valorar el dolor mediante escala EVA, identificando localizaci?n, intensidad y caracter?sticas antes y despu?s de administrar analgesia.",
+              "Administrar metamizol 800 mg EV seg?n indicaci?n m?dica, verificando los correctos de administraci?n segura.",
+              "Reevaluar la intensidad del dolor entre 30 y 60 minutos despu?s de administrar el analg?sico EV.",
+              "Colocar a la paciente en posici?n c?moda y realizar cambios de posici?n seg?n tolerancia, evitando presi?n sobre la zona lumbar dolorosa.",
+              "Mantener un ambiente tranquilo."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00421",
+        "diagnostico": "Volumen de l?quidos inadecuado",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 5: Hidrataci?n",
+        "prioridad": "Alta",
+        "relacionadoCon": "P?rdidas gastrointestinales secundarias a v?mitos persistentes y disminuci?n de la ingesta oral",
+        "evidenciadoPor": "Mucosas semihidratadas, n?useas y v?mitos posteriores a la ingesta, intolerancia inicial a dieta blanda y cetonas 2++ en orina",
+        "noc": [
+          {
+            "codigo": "0602",
+            "resultado": "Hidrataci?n",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase G: L?quidos y electr?litos",
+            "indicadores": [
+              "060202 Membranas mucosas h?medas",
+              "060215 Ingesta de l?quidos en los niveles recomendados"
+            ],
+            "escala": "Inicio: 3 (Moderadamente comprometido) ? T?rmino: 4 (Levemente comprometido)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "4120",
+            "intervencion": "Manejo de l?quidos",
+            "dominio": "Dominio 2: Fisiol?gico: complejo",
+            "clase": "Clase N: Manejo de la perfusi?n tisular",
+            "actividades": [
+              "Controlar funciones vitales durante el turno (FC, PA, T?, FR y SpO?).",
+              "Mantener la hidrataci?n endovenosa indicada con NaCl 0.9 % a 78 cc/h.",
+              "Verificar la permeabilidad de la v?a venosa perif?rica y observar signos de infiltraci?n, dolor, edema o enrojecimiento.",
+              "Registrar ingresos y egresos durante el turno (l?quidos EV, ingesta oral, diuresis y episodios de v?mito).",
+              "Vigilar tolerancia a l?quidos y dieta blanda, registrando n?useas o v?mitos posteriores a la ingesta."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00343",
+        "diagnostico": "Ingesta nutricional inadecuada",
+        "dominio": "Dominio 2: Nutrici?n",
+        "clase": "Clase 1: Ingesti?n",
+        "prioridad": "Media",
+        "relacionadoCon": "N?useas, v?mitos, disminuci?n del apetito e intolerancia inicial a la dieta",
+        "evidenciadoPor": "Rechazo o baja tolerancia a dieta blanda, v?mitos posteriores a la ingesta, apetito disminuido, cetonuria 2++ y palidez",
+        "noc": [
+          {
+            "codigo": "1008",
+            "resultado": "Estado nutricional: ingesti?n alimentaria y de l?quidos",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase K: Digesti?n y nutrici?n",
+            "indicadores": [
+              "100807 Ingesta oral de alimentos",
+              "100809 Ingesta oral de l?quidos"
+            ],
+            "escala": "Inicio: 2 (Desviaci?n sustancial del rango normal) ? T?rmino: 4 (Desviaci?n leve)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "1100",
+            "intervencion": "Manejo de la nutrici?n",
+            "dominio": "Dominio 1: Fisiol?gico: b?sico",
+            "clase": "Clase D: Apoyo nutricional",
+            "actividades": [
+              "Valorar la tolerancia a la dieta blanda observando aceptaci?n, rechazo, n?useas o v?mitos posteriores.",
+              "Ofrecer la dieta indicada en peque?as cantidades, respetando el ritmo y tolerancia de la paciente.",
+              "Administrar ondansetr?n 6 mg EV seg?n indicaci?n m?dica si presenta n?useas o v?mitos.",
+              "Registrar la cantidad aproximada de alimentos y l?quidos tolerados durante el turno.",
+              "Mantener a la paciente en posici?n semifowler durante y despu?s de la alimentaci?n."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00016",
+        "diagnostico": "Eliminaci?n urinaria deficiente",
+        "dominio": "Dominio 3: Eliminaci?n e intercambio",
+        "clase": "Clase 1: Funci?n urinaria",
+        "prioridad": "Alta",
+        "relacionadoCon": "Proceso infeccioso del tracto urinario y probable compromiso de v?as urinarias altas",
+        "evidenciadoPor": "Diagn?stico m?dico de infecci?n del tracto urinario, orina turbia, leucocitos 20?25/campo, bacterias regulares y hemat?es 4?6/campo",
+        "noc": [
+          {
+            "codigo": "0503",
+            "resultado": "Eliminaci?n urinaria",
+            "dominio": "Dominio II: Salud fisiol?gica",
+            "clase": "Clase F: Eliminaci?n",
+            "indicadores": [
+              "050304 Color de la orina",
+              "050303 Cantidad de orina"
+            ],
+            "escala": "Inicio: 3 (Moderadamente comprometido) ? T?rmino: 4 (Levemente comprometido)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "0590",
+            "intervencion": "Manejo de la eliminaci?n urinaria",
+            "dominio": "Dominio 1: Fisiol?gico: b?sico",
+            "clase": "Clase B: Manejo de la evacuaci?n",
+            "actividades": [
+              "Controlar y registrar la frecuencia de micci?n verificando diuresis espont?nea.",
+              "Observar caracter?sticas de la orina: color, aspecto, olor y presencia de turbidez.",
+              "Vigilar presencia de dolor lumbar, dolor abdominal, disuria, fiebre o malestar durante la micci?n.",
+              "Administrar amikacina 500 mg EV cada 12 horas seg?n indicaci?n m?dica y observar tolerancia.",
+              "Favorecer la ingesta de l?quidos seg?n tolerancia y prescripci?n m?dica."
+            ]
+          }
+        ]
+      },
+      {
+        "codigo": "00380",
+        "diagnostico": "Confort f?sico deteriorado",
+        "dominio": "Dominio 12: Confort",
+        "clase": "Clase 1: Confort f?sico",
+        "prioridad": "Media",
+        "relacionadoCon": "Proceso infeccioso agudo, hospitalizaci?n, dolor abdominal/lumbar, n?useas, v?mitos y presencia de v?a venosa perif?rica",
+        "evidenciadoPor": "Paciente deca?da, poco animada, somnolienta por momentos, en reposo y con necesidad de cambios de posici?n",
+        "noc": [
+          {
+            "codigo": "2010",
+            "resultado": "Estado de comodidad: f?sica",
+            "dominio": "Dominio V: Salud y calidad de vida",
+            "clase": "Clase U: Salud y situaci?n vital percibidas",
+            "indicadores": [
+              "201002 Bienestar f?sico",
+              "201004 Posici?n c?moda",
+              "201009 Nivel de energ?a"
+            ],
+            "escala": "Inicio: 3 (Moderadamente comprometido) ? T?rmino: 4 (Levemente comprometido)"
+          }
+        ],
+        "nic": [
+          {
+            "codigo": "6482",
+            "intervencion": "Manejo del confort",
+            "dominio": "Dominio 1: Fisiol?gico: b?sico",
+            "clase": "Clase E: Favorecimiento del confort f?sico",
+            "actividades": [
+              "Mantener posici?n c?moda realizando cambios posturales seg?n tolerancia y evitando presi?n lumbar.",
+              "Brindar comodidad en la unidad: cama limpia, ropa seca, ambiente tranquilo y objetos personales al alcance.",
+              "Valorar dolor, n?useas, v?mitos o malestar general durante el turno y registrar respuesta a los cuidados.",
+              "Administrar metamizol u ondansetr?n EV seg?n prescripci?n m?dica y necesidad cl?nica.",
+              "Favorecer el acompa?amiento de la madre y explicar los cuidados de forma sencilla antes de realizarlos."
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
