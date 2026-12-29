@@ -50,8 +50,15 @@ export interface PaeRecord {
   diagnosticos: DiagnosticoItem[];
 }
 
+export interface EstadoPremiumCliente {
+  esPremium: boolean;
+  plan: string | null;
+  vence: string | null;
+}
+
 interface PaeBuscadorProps {
   paes: PaeRecord[];
+  estadoPremium?: EstadoPremiumCliente;
 }
 
 type SalaId = "planes" | "nanda" | "noc" | "nic" | "biblioteca" | "lienzo";
@@ -180,7 +187,10 @@ function estiloBadgeTipo(tipo: SugerenciaItem["tipo"]): string {
   }
 }
 
-export default function PaeBuscador({ paes }: PaeBuscadorProps) {
+export default function PaeBuscador({
+  paes,
+  estadoPremium = { esPremium: false, plan: null, vence: null },
+}: PaeBuscadorProps) {
   const [vista, setVista] = useState<"inicio" | "buscador" | "premium">("inicio");
   const [sala, setSala] = useState<SalaId>("planes");
   const [correo, setCorreo] = useState("");
@@ -765,6 +775,27 @@ export default function PaeBuscador({ paes }: PaeBuscadorProps) {
               </p>
             </div>
           </div>
+            {estadoPremium.esPremium ? (
+              <span
+                title={
+                  estadoPremium.vence
+                    ? `Vence: ${new Date(estadoPremium.vence).toLocaleDateString("es-PE")}`
+                    : "Suscripci?n activa"
+                }
+                className="rounded-full border border-[#1E433A] bg-[#152924] px-3 py-1 text-xs font-semibold text-[#FAF8F4]"
+              >
+                ? Premium activo
+              </span>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setVista("premium")}
+                className="rounded-full border border-[#D8D0C1] bg-[#FAF8F4] px-3 py-1 text-xs font-medium text-[#645C4E] transition hover:border-[#1E433A] hover:text-[#152924]"
+              >
+                Plan gratuito
+              </button>
+            )}
+
 
           <button
             type="button"
